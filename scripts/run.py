@@ -10,7 +10,7 @@ import predict as P
 
 SCHED = "https://api-web.nhle.com/v1/schedule/%s"
 SCORE = "https://api-web.nhle.com/v1/score/%s"
-ODDS = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/?regions=us&markets=h2h"
+ODDS = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/?regions=us&markets=h2h,spreads,totals"
         "&oddsFormat=decimal&dateFormat=iso&apiKey=%s")
 MIN = dt.timedelta(minutes=1)
 
@@ -85,6 +85,19 @@ def outcome_of(g, x):
     return o
 
 
+def pick_odds(g, mk, key):
+    o = g.get("odds") or {}
+    if mk == "two" and o.get("two"):
+        return o["two"].get(key)
+    if mk == "dog" and o.get("dog"):
+        d = o["dog"]
+        if d.get("odds") is not None:
+            return d["odds"]
+        team = ((g.get("m") or {}).get("dog") or {}).get("team")
+        return d.get("home" if team == g.get("home") else "away") if team else None
+    return None
+
+
 def new_hist():
     return {"generated_at": None,
             "log": {"summary": {"note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다."}, "games": []}}
@@ -105,9 +118,7 @@ def settle(pred, hist, scores):
         ai = []
         for p in picks:
             k = "%s:%s" % (p["mk"], p["key"])
-            odds = None
-            if p["mk"] == "two" and g.get("odds") and g["odds"].get("two"):
-                odds = g["odds"]["two"].get(p["key"])
+            odds = pick_odds(g, p["mk"], p["key"])
             if k in out:
                 ai.append({"mk": p["mk"], "key": p["key"], "label": p["label"], "p": p.get("p"),
                            "odds": odds, "res": "win" if out[k] else "lose"})
@@ -122,20 +133,42 @@ def settle(pred, hist, scores):
 
 
 # ---------- 배당 ----------
+def _avg(xs):
+    return round(sum(xs) / len(xs), 2) if xs else None
+
+
 def consensus(ev):
+    """여러 북메이커 값을 평균. two=승패, dog=+1.5 핸디캡(홈/원정 각각), total=경기 총득점 기준선."""
     h, a = [], []
+    dh, da = [], []
+    tot = {}
     for b in ev.get("bookmakers", []):
         for m in b.get("markets", []):
-            if m.get("key") != "h2h":
-                continue
-            pr = {o.get("name"): o.get("price") for o in m.get("outcomes", [])}
-            ho, ao = pr.get(ev.get("home_team")), pr.get(ev.get("away_team"))
-            if ho and ao and ho > 1 and ao > 1:
-                h.append(ho)
-                a.append(ao)
-    if not h:
-        return None
-    return round(sum(h) / len(h), 2), round(sum(a) / len(a), 2), len(h)
+            k = m.get("key")
+            outs = m.get("outcomes", [])
+            if k == "h2h":
+                pr = {o.get("name"): o.get("price") for o in outs}
+                ho, ao = pr.get(ev.get("home_team")), pr.get(ev.get("away_team"))
+                if ho and ao and ho > 1 and ao > 1:
+                    h.append(ho)
+                    a.append(ao)
+            elif k == "spreads":
+                for o in outs:
+                    if o.get("point") == 1.5 and (o.get("price") or 0) > 1:
+                        (dh if o.get("name") == ev.get("home_team") else da).append(o["price"])
+            elif k == "totals":
+                ov = {o.get("name"): o for o in outs}
+                o_, u_ = ov.get("Over"), ov.get("Under")
+                if o_ and u_ and o_.get("point") == u_.get("point") and (o_.get("price") or 0) > 1 and (u_.get("price") or 0) > 1:
+                    tot.setdefault(o_["point"], []).append((o_["price"], u_["price"]))
+    out = {"two": (_avg(h), _avg(a), len(h)) if h else None, "dog": None, "total": None}
+    if dh or da:
+        out["dog"] = {"home": _avg(dh), "away": _avg(da), "odds": None, "line": 1.5}
+    if tot:
+        pt = max(tot, key=lambda x: len(tot[x]))
+        v = tot[pt]
+        out["total"] = {"line": pt, "over": _avg([x[0] for x in v]), "under": _avg([x[1] for x in v])}
+    return out
 
 
 def odds_due(state, first_start, now):
@@ -161,15 +194,16 @@ def fetch_odds(pred, state, now, key):
     for ev in j:
         c = consensus(ev)
         h, a = C.tricode(ev.get("home_team", "")), C.tricode(ev.get("away_team", ""))
-        if c and h and a:
+        if c["two"] and h and a:
             by[(h, a)] = c
     t = now.astimezone(C.KST).isoformat(timespec="seconds")
     n = 0
     for g in pred["games"]:
         c = by.get((g["home"], g["away"]))
         if c:
-            g["odds"] = {"book": "평균 %d곳" % c[2], "t": t, "two": {"home": c[0], "away": c[1]},
-                         "three": None, "t25": None, "t35": None, "dog": None}
+            two = c["two"]
+            g["odds"] = {"book": "평균 %d곳" % two[2], "t": t, "two": {"home": two[0], "away": two[1]},
+                         "three": None, "t25": None, "t35": None, "dog": c["dog"], "total": c["total"]}
             n += 1
     state["odds_calls"].append(now.astimezone(C.UTC).isoformat(timespec="seconds"))
     return n
