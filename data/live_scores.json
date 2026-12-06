@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:27:05+09:00",
+ "generated_at": "2026-12-07T05:33:19+09:00",
  "games": [
   {
    "id": 2026020476,
@@ -11,7 +11,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -20,8 +20,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:11",
-    "secondsRemaining": 551,
+    "timeRemaining": "05:22",
+    "secondsRemaining": 322,
     "running": false,
     "inIntermission": false
    },

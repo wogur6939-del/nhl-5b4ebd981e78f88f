@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-07T05:27:05+09:00",
+ "generated_at": "2026-12-07T05:33:19+09:00",
  "model": {
   "name": "예측 준비 중"
  },
@@ -14,7 +14,18 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 5곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 1.45,
+     "away": 2.82
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   },
   {
    "id": "2026020477",
@@ -25,7 +36,18 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 9곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 1.63,
+     "away": 2.35
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   },
   {
    "id": "2026020478",
@@ -36,7 +58,18 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 9곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 1.83,
+     "away": 2.02
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   },
   {
    "id": "2026020479",
@@ -47,7 +80,18 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 9곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 2.81,
+     "away": 1.46
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   },
   {
    "id": "2026020480",
@@ -58,7 +102,18 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 9곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 1.68,
+     "away": 2.26
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   },
   {
    "id": "2026020481",
@@ -69,7 +124,19 @@
    "m": null,
    "picks": [],
    "full": null,
-   "odds": null
+   "odds": {
+    "book": "평균 9곳",
+    "t": "2026-12-07T05:33:19+09:00",
+    "two": {
+     "home": 2.41,
+     "away": 1.6
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": null
+   }
   }
- ]
+ ],
+ "odds_quota_left": 499
 }
