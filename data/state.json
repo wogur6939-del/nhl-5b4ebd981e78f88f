@@ -1,1 +1,10 @@
-{"day": "2026-12-06", "odds_calls": [], "quota_left": 496, "all_final": false}
+{
+ "day": "2026-12-06",
+ "odds_calls": [
+  "2026-12-06T20:50:44+00:00"
+ ],
+ "quota_left": 488,
+ "all_final": false,
+ "tt_error": null,
+ "tt_games": 5
+}

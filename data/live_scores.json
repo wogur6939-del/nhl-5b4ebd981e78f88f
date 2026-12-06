@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:40:53+09:00",
+ "generated_at": "2026-12-07T05:50:44+09:00",
  "games": [
   {
    "id": 2026020476,
@@ -7,7 +7,7 @@
    "startTimeUTC": "2026-12-06T20:00:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -20,10 +20,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:41",
-    "secondsRemaining": 101,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "09:22",
+    "secondsRemaining": 562,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
