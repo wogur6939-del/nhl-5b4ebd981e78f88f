@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-07T05:50:44+09:00",
+ "generated_at": "2026-12-07T06:04:04+09:00",
  "model": {
   "name": "예측 준비 중"
  },
@@ -277,6 +277,314 @@
      }
     }
    }
+  },
+  {
+   "id": "2026020482",
+   "date": "2026-12-07",
+   "start_kst": "2026-12-08T03:00:00+09:00",
+   "home": "NYI",
+   "away": "COL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020483",
+   "date": "2026-12-07",
+   "start_kst": "2026-12-08T09:00:00+09:00",
+   "home": "TBL",
+   "away": "CBJ",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020484",
+   "date": "2026-12-07",
+   "start_kst": "2026-12-08T09:00:00+09:00",
+   "home": "NYR",
+   "away": "NJD",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020485",
+   "date": "2026-12-07",
+   "start_kst": "2026-12-08T11:00:00+09:00",
+   "home": "VAN",
+   "away": "WSH",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020486",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:00:00+09:00",
+   "home": "MTL",
+   "away": "VGK",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020487",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:00:00+09:00",
+   "home": "OTT",
+   "away": "ANA",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020488",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:00:00+09:00",
+   "home": "FLA",
+   "away": "BOS",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020490",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:00:00+09:00",
+   "home": "CAR",
+   "away": "NYR",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020492",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:00:00+09:00",
+   "home": "WPG",
+   "away": "PHI",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020489",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T09:30:00+09:00",
+   "home": "PIT",
+   "away": "CHI",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020491",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T10:00:00+09:00",
+   "home": "STL",
+   "away": "COL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020493",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T10:00:00+09:00",
+   "home": "CGY",
+   "away": "NSH",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020494",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T10:00:00+09:00",
+   "home": "MIN",
+   "away": "EDM",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020495",
+   "date": "2026-12-08",
+   "start_kst": "2026-12-09T12:00:00+09:00",
+   "home": "SJS",
+   "away": "SEA",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020496",
+   "date": "2026-12-09",
+   "start_kst": "2026-12-10T09:00:00+09:00",
+   "home": "NJD",
+   "away": "DET",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020497",
+   "date": "2026-12-09",
+   "start_kst": "2026-12-10T09:30:00+09:00",
+   "home": "DAL",
+   "away": "TOR",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020498",
+   "date": "2026-12-09",
+   "start_kst": "2026-12-10T11:30:00+09:00",
+   "home": "LAK",
+   "away": "SJS",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020499",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "BUF",
+   "away": "EDM",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020500",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "MTL",
+   "away": "ANA",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020501",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "OTT",
+   "away": "VGK",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020502",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "TBL",
+   "away": "BOS",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020503",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "FLA",
+   "away": "PIT",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020504",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "NYI",
+   "away": "CGY",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020505",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "CBJ",
+   "away": "MIN",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020506",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T09:00:00+09:00",
+   "home": "WPG",
+   "away": "CHI",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020507",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T11:00:00+09:00",
+   "home": "UTA",
+   "away": "STL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020508",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T11:00:00+09:00",
+   "home": "VAN",
+   "away": "NSH",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020509",
+   "date": "2026-12-10",
+   "start_kst": "2026-12-11T11:30:00+09:00",
+   "home": "SEA",
+   "away": "WSH",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
   }
  ],
  "odds_quota_left": 488
