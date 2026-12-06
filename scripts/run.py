@@ -1,0 +1,256 @@
+"""10분마다 실행. 오늘 경기 일정을 보고 할 일만 한다.
+ - 하루가 바뀌면: 어제 경기 채점(기록) -> 오늘 일정으로 predictions 새로 만들기
+ - 경기 시간대: NHL 점수를 받아 live_scores.json 갱신, 끝난 경기 채점
+ - 배당: 하루 2번만(아침 1회, 첫 경기 1~2시간 전 1회), 남은 한도 50 미만이면 멈춤
+일정을 못 받으면 아무 파일도 건드리지 않고 오류로 끝난다(기존 데이터 유지)."""
+import os, sys, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import common as C
+import predict as P
+
+SCHED = "https://api-web.nhle.com/v1/schedule/%s"
+SCORE = "https://api-web.nhle.com/v1/score/%s"
+ODDS = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/?regions=us&markets=h2h"
+        "&oddsFormat=decimal&dateFormat=iso&apiKey=%s")
+MIN = dt.timedelta(minutes=1)
+
+
+# ---------- 일정 / 점수 ----------
+def fetch_schedule(day):
+    j, _ = C.get_json(SCHED % day)
+    games = []
+    for wk in j.get("gameWeek", []):
+        if wk.get("date") != day:
+            continue
+        for g in wk.get("games", []):
+            games.append({"id": str(g["id"]), "start_utc": g["startTimeUTC"],
+                          "home": g["homeTeam"]["abbrev"], "away": g["awayTeam"]["abbrev"]})
+    return games
+
+
+def fetch_scores(day):
+    j, _ = C.get_json(SCORE % day)
+    out = []
+    for g in j.get("games", []):
+        out.append({"id": g["id"], "gameState": g.get("gameState"), "startTimeUTC": g.get("startTimeUTC"),
+                    "awayTeam": {"abbrev": g["awayTeam"]["abbrev"], "score": g["awayTeam"].get("score", 0)},
+                    "homeTeam": {"abbrev": g["homeTeam"]["abbrev"], "score": g["homeTeam"].get("score", 0)},
+                    "period": g.get("period"), "periodDescriptor": g.get("periodDescriptor"),
+                    "clock": g.get("clock"), "gameOutcome": g.get("gameOutcome")})
+    return out
+
+
+def is_final(g):
+    return g.get("gameState") in ("FINAL", "OFF")
+
+
+# ---------- 예측 파일 ----------
+def skeleton(day, sched):
+    return [{"id": g["id"], "date": day, "start_kst": C.kst_iso(g["start_utc"]), "home": g["home"], "away": g["away"],
+             "m": None, "picks": [], "full": None, "odds": None} for g in sched]
+
+
+def build_predictions(day, sched, now):
+    games = skeleton(day, sched)
+    got = P.run(day, games)
+    return {"date": day, "generated_at": now.astimezone(C.KST).isoformat(timespec="seconds"),
+            "model": {"name": "최종 모델 v1" if got else "예측 준비 중"}, "games": got or games}
+
+
+def sync_missing(pred, sched, day):
+    have = {g["id"] for g in pred["games"]}
+    add = [g for g in skeleton(day, sched) if g["id"] not in have]
+    pred["games"].extend(add)
+    return bool(add)
+
+
+def valid_pred(o):
+    if not isinstance(o, dict) or not isinstance(o.get("games"), list) or not o.get("date"):
+        return "predictions 형식 오류"
+    return None
+
+
+# ---------- 채점 ----------
+def outcome_of(g, x):
+    a, h = x["awayTeam"]["score"], x["homeTeam"]["score"]
+    lp = (x.get("gameOutcome") or {}).get("lastPeriodType", "REG")
+    reg = lp == "REG"
+    ha = h - 1 if lp == "SO" and h > a else h   # 슛아웃 득점은 득점 계산에서 뺀다
+    aa = a - 1 if lp == "SO" and a > h else a
+    o = {"two:home": h > a, "two:away": a > h, "three:home": reg and h > a, "three:away": reg and a > h,
+         "three:draw": not reg, "t25:home": ha > 2.5, "t25:away": aa > 2.5, "t35:home": ha > 3.5, "t35:away": aa > 3.5}
+    dog = ((g.get("m") or {}).get("dog") or {}).get("team")
+    if dog:
+        o["dog:dog"] = (ha + 1.5 > aa) if dog == g["home"] else (aa + 1.5 > ha)
+    return o
+
+
+def new_hist():
+    return {"generated_at": None,
+            "log": {"summary": {"note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다."}, "games": []}}
+
+
+def settle(pred, hist, scores):
+    """끝난 경기를 기록에 넣는다(이미 있으면 건너뜀). 바뀌었으면 True."""
+    log = hist["log"]
+    done = {g["id"] for g in log["games"]}
+    by_id = {str(x["id"]): x for x in scores}
+    changed = False
+    for g in pred["games"]:
+        x = by_id.get(g["id"])
+        if not x or not is_final(x) or g["id"] in done:
+            continue
+        out = outcome_of(g, x)
+        picks = (g.get("full") or {}).get("picks") or g.get("picks") or []
+        ai = []
+        for p in picks:
+            k = "%s:%s" % (p["mk"], p["key"])
+            odds = None
+            if p["mk"] == "two" and g.get("odds") and g["odds"].get("two"):
+                odds = g["odds"]["two"].get(p["key"])
+            if k in out:
+                ai.append({"mk": p["mk"], "key": p["key"], "label": p["label"], "p": p.get("p"),
+                           "odds": odds, "res": "win" if out[k] else "lose"})
+        log["games"].append({"id": g["id"], "date": g["date"], "match": "%s @ %s" % (g["away"], g["home"]),
+                             "ai": ai, "outcome": out})
+        changed = True
+    if changed:
+        log["summary"]["n_games"] = len(log["games"])
+        res = [p["res"] for gg in log["games"] for p in gg["ai"]]
+        log["summary"]["hit_model"] = (res.count("win") / len(res)) if res else None
+    return changed
+
+
+# ---------- 배당 ----------
+def consensus(ev):
+    h, a = [], []
+    for b in ev.get("bookmakers", []):
+        for m in b.get("markets", []):
+            if m.get("key") != "h2h":
+                continue
+            pr = {o.get("name"): o.get("price") for o in m.get("outcomes", [])}
+            ho, ao = pr.get(ev.get("home_team")), pr.get(ev.get("away_team"))
+            if ho and ao and ho > 1 and ao > 1:
+                h.append(ho)
+                a.append(ao)
+    if not h:
+        return None
+    return round(sum(h) / len(h), 2), round(sum(a) / len(a), 2), len(h)
+
+
+def odds_due(state, first_start, now):
+    calls = [C.parse_utc(t) for t in state["odds_calls"]]
+    if len(calls) >= 2:
+        return False
+    if not calls:
+        return True                                        # 하루 첫 호출(아침)
+    if now >= first_start - 120 * MIN and now < first_start and now - calls[-1] >= 60 * MIN:
+        return True                                        # 첫 경기 1~2시간 전
+    return False
+
+
+def fetch_odds(pred, state, now, key):
+    j, hdr = C.get_json(ODDS % key)
+    left = hdr.get("x-requests-remaining")
+    if left is not None:
+        try:
+            state["quota_left"] = int(float(left))
+        except ValueError:
+            pass
+    by = {}
+    for ev in j:
+        c = consensus(ev)
+        h, a = C.tricode(ev.get("home_team", "")), C.tricode(ev.get("away_team", ""))
+        if c and h and a:
+            by[(h, a)] = c
+    t = now.astimezone(C.KST).isoformat(timespec="seconds")
+    n = 0
+    for g in pred["games"]:
+        c = by.get((g["home"], g["away"]))
+        if c:
+            g["odds"] = {"book": "평균 %d곳" % c[2], "t": t, "two": {"home": c[0], "away": c[1]},
+                         "three": None, "t25": None, "t35": None, "dog": None}
+            n += 1
+    state["odds_calls"].append(now.astimezone(C.UTC).isoformat(timespec="seconds"))
+    return n
+
+
+# ---------- 메인 ----------
+def main(now=None, key=None):
+    now = now or dt.datetime.now(C.UTC)
+    key = key if key is not None else os.environ.get("ODDS_API_KEY", "")
+    day = C.hockey_day(now)
+    state = C.read_json("state.json", {})
+    if state.get("day") != day:
+        state = {"day": day, "odds_calls": [], "quota_left": state.get("quota_left"), "all_final": False}
+    sched = fetch_schedule(day)                     # 실패하면 여기서 중단(아무것도 쓰지 않음)
+    pred = C.read_json("predictions.json")
+    hist = C.read_json("history_stats.json") or new_hist()
+    changed = {}
+    log = []
+
+    if not pred or pred.get("date") != day:
+        if pred and pred.get("games") and pred.get("date"):
+            try:                                     # 어제 경기 채점
+                old = fetch_scores(pred["date"])
+                if settle(pred, hist, old):
+                    changed["history"] = True
+            except Exception as e:  # noqa
+                log.append("어제 채점 건너뜀: %s" % e)
+        pred = build_predictions(day, sched, now)
+        changed["pred"] = True
+        log.append("오늘(%s) 경기 %d개로 predictions 새로 만듦" % (day, len(sched)))
+    elif sync_missing(pred, sched, day):
+        changed["pred"] = True
+
+    starts = sorted(C.parse_utc(g["start_utc"]) for g in sched)
+    if starts:
+        first, last = starts[0], starts[-1]
+        # 점수
+        if first - 15 * MIN <= now <= last + 4 * 60 * MIN and not state.get("all_final"):
+            sc = fetch_scores(day)
+            if sc:
+                lv = {"generated_at": now.astimezone(C.KST).isoformat(timespec="seconds"), "games": sc}
+                C.write_json_safe("live_scores.json", lv,
+                                  lambda o: None if o["games"] else "점수 목록이 비어 있음")
+                if settle(pred, hist, sc):
+                    changed["history"] = True
+                state["all_final"] = all(is_final(x) for x in sc) and len(sc) >= len(sched)
+                changed["pred"] = True               # generated_at 갱신
+                log.append("점수 %d경기 갱신" % len(sc))
+        # 배당
+        ql = state.get("quota_left")
+        if key and now < last and odds_due(state, first, now) and not (ql is not None and ql < 50):
+            try:
+                n = fetch_odds(pred, state, now, key)
+                changed["pred"] = True
+                log.append("배당 %d경기 갱신 (남은 한도 %s)" % (n, state.get("quota_left")))
+            except Exception as e:  # noqa
+                log.append("배당 실패(기존 값 유지): %s" % e)
+        if state.get("quota_left") is not None:
+            pred["odds_quota_left"] = state["quota_left"]
+        if P.refresh(pred, now):
+            changed["pred"] = True
+
+    if changed.get("pred"):
+        if starts and first - 180 * MIN <= now <= last + 6 * 60 * MIN or "오늘" in " ".join(log):
+            pred["generated_at"] = now.astimezone(C.KST).isoformat(timespec="seconds")
+        C.write_json_safe("predictions.json", pred, valid_pred)
+    if changed.get("history"):
+        hist["generated_at"] = now.astimezone(C.KST).isoformat(timespec="seconds")
+        C.write_json_safe("history_stats.json", hist)
+    C.write_json_safe("state.json", state)
+    # 처음 실행: 페이지가 읽는 파일이 없으면 빈 파일을 만든다
+    if C.read_json("history_stats.json") is None:
+        C.write_json_safe("history_stats.json", hist)
+    if C.read_json("live_scores.json") is None:
+        C.write_json_safe("live_scores.json", {"generated_at": "2000-01-01T00:00:00+09:00", "games": []})
+    print(" | ".join(log) or "할 일 없음 (%s, 경기 %d개)" % (day, len(sched)))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:  # noqa
+        print("실패, 기존 데이터를 유지합니다: %s" % e)
+        sys.exit(1)
