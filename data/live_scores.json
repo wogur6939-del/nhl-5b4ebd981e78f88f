@@ -1,0 +1,116 @@
+{
+ "generated_at": "2026-12-07T05:27:05+09:00",
+ "games": [
+  {
+   "id": 2026020476,
+   "gameState": "LIVE",
+   "startTimeUTC": "2026-12-06T20:00:00Z",
+   "awayTeam": {
+    "abbrev": "SJS",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "PIT",
+    "score": 0
+   },
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "09:11",
+    "secondsRemaining": 551,
+    "running": false,
+    "inIntermission": false
+   },
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020477,
+   "gameState": "FUT",
+   "startTimeUTC": "2026-12-06T22:00:00Z",
+   "awayTeam": {
+    "abbrev": "NSH",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "STL",
+    "score": 0
+   },
+   "period": null,
+   "periodDescriptor": null,
+   "clock": null,
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020478,
+   "gameState": "FUT",
+   "startTimeUTC": "2026-12-07T00:00:00Z",
+   "awayTeam": {
+    "abbrev": "OTT",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "MTL",
+    "score": 0
+   },
+   "period": null,
+   "periodDescriptor": null,
+   "clock": null,
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020479,
+   "gameState": "FUT",
+   "startTimeUTC": "2026-12-07T00:00:00Z",
+   "awayTeam": {
+    "abbrev": "EDM",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "CHI",
+    "score": 0
+   },
+   "period": null,
+   "periodDescriptor": null,
+   "clock": null,
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020480,
+   "gameState": "FUT",
+   "startTimeUTC": "2026-12-07T01:00:00Z",
+   "awayTeam": {
+    "abbrev": "WPG",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "ANA",
+    "score": 0
+   },
+   "period": null,
+   "periodDescriptor": null,
+   "clock": null,
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020481,
+   "gameState": "FUT",
+   "startTimeUTC": "2026-12-07T01:00:00Z",
+   "awayTeam": {
+    "abbrev": "BUF",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "SEA",
+    "score": 0
+   },
+   "period": null,
+   "periodDescriptor": null,
+   "clock": null,
+   "gameOutcome": null
+  }
+ ]
+}

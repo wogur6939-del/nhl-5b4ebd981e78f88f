@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-07T05:27:05+09:00",
+ "model": {
+  "name": "예측 준비 중"
+ },
+ "games": [
+  {
+   "id": "2026020476",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T05:00:00+09:00",
+   "home": "PIT",
+   "away": "SJS",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020477",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T07:00:00+09:00",
+   "home": "STL",
+   "away": "NSH",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020478",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T09:00:00+09:00",
+   "home": "MTL",
+   "away": "OTT",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020479",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T09:00:00+09:00",
+   "home": "CHI",
+   "away": "EDM",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020480",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T10:00:00+09:00",
+   "home": "ANA",
+   "away": "WPG",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  },
+  {
+   "id": "2026020481",
+   "date": "2026-12-06",
+   "start_kst": "2026-12-07T10:00:00+09:00",
+   "home": "SEA",
+   "away": "BUF",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null
+  }
+ ]
+}
