@@ -18,7 +18,7 @@ MIN = dt.timedelta(minutes=1)
 
 
 # ---------- 일정 / 점수 ----------
-DAYS = 5          # 오늘 포함 앞으로 보여 줄 경기일 수
+DAYS = 3          # 오늘 포함 앞으로 보여 줄 경기일 수 (오늘 + 내일 + 모레)
 
 
 def fetch_schedule(day, n=DAYS):
@@ -63,6 +63,25 @@ def build_predictions(day, sched, now):
     got = P.run(day, games)
     return {"date": day, "generated_at": now.astimezone(C.KST).isoformat(timespec="seconds"),
             "model": {"name": "최종 모델 v1" if got else "예측 준비 중"}, "games": got or games}
+
+
+def attach_model(pred):
+    """predict_job 이 만든 data/model_preds.json 의 확률·픽을 경기에 붙인다 (경기 id 로 맞춤). 바뀌면 True."""
+    mp = C.read_json("model_preds.json") or {}
+    gs = mp.get("games") or {}
+    changed = False
+    for g in pred["games"]:
+        x = gs.get(str(g["id"]))
+        if not x or not x.get("m"):
+            continue
+        for k in ("m", "picks", "full"):
+            if g.get(k) != x.get(k):
+                g[k] = x.get(k)
+                changed = True
+    if pred.get("model", {}).get("name") != "최종 모델 v1" and gs:
+        pred["model"] = {"name": "최종 모델 v1"}
+        changed = True
+    return changed
 
 
 def sync_missing(pred, sched, day):
@@ -357,6 +376,9 @@ def main(now=None, key=None):
             if x and C.kst_iso(x["start_utc"]) != g.get("start_kst"):
                 g["start_kst"] = C.kst_iso(x["start_utc"])
                 changed["pred"] = True
+
+    if attach_model(pred):
+        changed["pred"] = True
 
     starts = sorted(C.parse_utc(g["start_utc"]) for g in sched)
     if starts:
