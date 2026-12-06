@@ -1,0 +1,127 @@
+{
+ "n_games": 1786,
+ "features": {
+  "st__lu_ppg_sum": {
+   "n": 3572,
+   "max": 5e-06,
+   "mean": 3.8e-07,
+   "exact_share": 1.0
+  },
+  "st__lu_top6f_ppg": {
+   "n": 3572,
+   "max": 1e-06,
+   "mean": 2.6e-07,
+   "exact_share": 1.0
+  },
+  "st__lu_top4d_ppg": {
+   "n": 3572,
+   "max": 1e-06,
+   "mean": 2.5e-07,
+   "exact_share": 1.0
+  },
+  "st__lu_goals_sum": {
+   "n": 3572,
+   "max": 1e-06,
+   "mean": 2.5e-07,
+   "exact_share": 1.0
+  },
+  "st__lu_sog_sum": {
+   "n": 3572,
+   "max": 7e-06,
+   "mean": 2.54e-06,
+   "exact_share": 1.0
+  }
+ },
+ "worst": [
+  {
+   "ft": "st__lu_ppg_sum",
+   "gid": 2025020039,
+   "side": "away",
+   "diff": 5e-06
+  },
+  {
+   "ft": "st__lu_ppg_sum",
+   "gid": 2025020250,
+   "side": "away",
+   "diff": 5e-06
+  },
+  {
+   "ft": "st__lu_ppg_sum",
+   "gid": 2025020958,
+   "side": "away",
+   "diff": 5e-06
+  },
+  {
+   "ft": "st__lu_top6f_ppg",
+   "gid": 2026020222,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_top6f_ppg",
+   "gid": 2026020447,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_top6f_ppg",
+   "gid": 2025020208,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_top4d_ppg",
+   "gid": 2026020293,
+   "side": "away",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_top4d_ppg",
+   "gid": 2025020254,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_top4d_ppg",
+   "gid": 2026020404,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_goals_sum",
+   "gid": 2025021174,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_goals_sum",
+   "gid": 2025020039,
+   "side": "away",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_goals_sum",
+   "gid": 2025020018,
+   "side": "home",
+   "diff": 1e-06
+  },
+  {
+   "ft": "st__lu_sog_sum",
+   "gid": 2025020427,
+   "side": "home",
+   "diff": 7e-06
+  },
+  {
+   "ft": "st__lu_sog_sum",
+   "gid": 2025021287,
+   "side": "home",
+   "diff": 7e-06
+  },
+  {
+   "ft": "st__lu_sog_sum",
+   "gid": 2025020632,
+   "side": "home",
+   "diff": 7e-06
+  }
+ ]
+}
