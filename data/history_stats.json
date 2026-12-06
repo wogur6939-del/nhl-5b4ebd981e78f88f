@@ -1,9 +1,29 @@
 {
- "generated_at": null,
+ "generated_at": "2026-12-07T08:08:06+09:00",
  "log": {
   "summary": {
-   "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다."
+   "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
+   "n_games": 1,
+   "hit_model": null
   },
-  "games": []
+  "games": [
+   {
+    "id": "2026020476",
+    "date": "2026-12-06",
+    "match": "SJS @ PIT",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false
+    }
+   }
+  ]
  }
 }
