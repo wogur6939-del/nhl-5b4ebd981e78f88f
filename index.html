@@ -411,6 +411,13 @@ async function pollLive(){
 }
 const pickText=l=>l&&l.length?l.map(p=>p.label+" <span class='chip'>"+MARKETS[p.mk].split(" ")[0]+"</span>").join(" "):"없음";
 
+function dogOd(g,E){const d=g.odds&&g.odds.dog;if(!d)return null;if(d.odds!=null)return d.odds;
+  const v=E&&E.dog&&E.dog.team===g.home?d.home:d.away;return v!=null?v:null}
+function extraOdds(g){const o=g.odds;if(!o)return "";const a=[];
+  if(o.dog&&(o.dog.home!=null||o.dog.away!=null)){const p=[];if(o.dog.home!=null)p.push(g.home+" +1.5 "+o.dog.home.toFixed(2));if(o.dog.away!=null)p.push(g.away+" +1.5 "+o.dog.away.toFixed(2));a.push("핸디캡 "+p.join(" / "))}
+  if(o.total&&o.total.over!=null)a.push("경기 총득점 "+o.total.line+" 오버 "+o.total.over.toFixed(2)+" / 언더 "+o.total.under.toFixed(2));
+  return a.join(" · ")}
+
 function plainCard(g){
   const O=g.odds&&g.odds.two,d=el("details","game");d.dataset.gid=g.id;
   const s=el("summary"),top=el("div","top");
@@ -423,6 +430,7 @@ function plainCard(g){
   teams.append(el("div","tm",g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
   s.append(top,teams);
   if(O){const n=el("div","teams");n.append(el("div","pc h",O.home.toFixed(2)),el("div","vs","승패 배당"),el("div","pc a",O.away.toFixed(2)));n.lastChild.style.textAlign="right";s.append(n)}
+  {const x=extraOdds(g);if(x)s.append(el("div","sub",x))}
   const lv=el("div","live");lv.hidden=true;s.append(lv);
   const [t,on]=liveText(liveOf(g));lv.textContent=t;lv.className="live"+(on?" on":"");lv.hidden=!t;
   d.append(s);return d;
@@ -470,7 +478,8 @@ function gameCard(g,tops){
     {lab:g.home,pl:g.home+" 3.5 초과",key:"home",pe:E.t35.home,pf:f(m=>m.t35.home),od:O.t35&&O.t35.home},
     {lab:g.away,pl:g.away+" 3.5 초과",key:"away",pe:E.t35.away,pf:f(m=>m.t35.away),od:O.t35&&O.t35.away}],tops.get("t35"),null,false));
   b.append(marketBlock(g,"dog",MARKETS.dog,[
-    {lab:E.dog.team+" (약팀) 커버",pl:E.dog.team+" +1.5",key:"dog",pe:E.dog.p,pf:f(m=>m.dog.p),od:O.dog&&O.dog.odds}],tops.get("dog"),null,true));
+    {lab:E.dog.team+" (약팀) 커버",pl:E.dog.team+" +1.5",key:"dog",pe:E.dog.p,pf:f(m=>m.dog.p),od:dogOd(g,E)}],tops.get("dog"),null,true));
+  {const x=extraOdds(g);if(x)b.append(el("div","odds","참고 배당 · "+x+" (경기 총득점은 위 시장에 들어 있지 않아 참고용입니다)"))}
   b.append(el("div","odds",g.odds?g.odds.book+" · "+kst(g.odds.t,{hour:"2-digit",minute:"2-digit",hour12:false})+" 기준. 기대값은 확정 후 확률(없으면 확정 전)×배당−1 입니다. 지금까지 시장보다 낫다는 증거는 없습니다.":"이 경기의 배당은 아직 저장되지 않았습니다."));
   d.append(b);fillMine(d,g);
   {const [t,on]=liveText(liveOf(g));lv.textContent=t;lv.className="live"+(on?" on":"");lv.hidden=!t}
