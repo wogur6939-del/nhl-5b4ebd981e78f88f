@@ -18,14 +18,20 @@ MIN = dt.timedelta(minutes=1)
 
 
 # ---------- 일정 / 점수 ----------
-def fetch_schedule(day):
+DAYS = 5          # 오늘 포함 앞으로 보여 줄 경기일 수
+
+
+def fetch_schedule(day, n=DAYS):
+    """day 부터 n 개 경기일의 일정. 한 번 호출로 일주일치가 온다."""
     j, _ = C.get_json(SCHED % day)
+    end = (dt.date.fromisoformat(day) + dt.timedelta(days=n - 1)).isoformat()
     games = []
     for wk in j.get("gameWeek", []):
-        if wk.get("date") != day:
+        d = wk.get("date")
+        if not d or d < day or d > end:
             continue
         for g in wk.get("games", []):
-            games.append({"id": str(g["id"]), "start_utc": g["startTimeUTC"],
+            games.append({"id": str(g["id"]), "date": d, "start_utc": g["startTimeUTC"],
                           "home": g["homeTeam"]["abbrev"], "away": g["awayTeam"]["abbrev"]})
     return games
 
@@ -48,7 +54,7 @@ def is_final(g):
 
 # ---------- 예측 파일 ----------
 def skeleton(day, sched):
-    return [{"id": g["id"], "date": day, "start_kst": C.kst_iso(g["start_utc"]), "home": g["home"], "away": g["away"],
+    return [{"id": g["id"], "date": g.get("date") or day, "start_kst": C.kst_iso(g["start_utc"]), "home": g["home"], "away": g["away"],
              "m": None, "picks": [], "full": None, "odds": None} for g in sched]
 
 
@@ -107,6 +113,18 @@ def new_hist():
             "log": {"summary": {"note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다."}, "games": []}}
 
 
+BASE = {"two": .52, "three": .40, "t25": .603, "t35": .62, "dog": .667}   # 시장별 기준선(시험 때 본 값)
+
+
+def mark_top(ai, n=2):
+    """AI 픽이 3개 이상이면 '시장 기준선 대비 확률이 가장 높은 2개'에 top 표시."""
+    if len(ai) <= n:
+        return
+    rank = sorted(ai, key=lambda p: (p.get("p") or 0) - BASE.get(p["mk"], .5), reverse=True)
+    for p in rank[:n]:
+        p["top"] = True
+
+
 def settle(pred, hist, scores):
     """끝난 경기를 기록에 넣는다(이미 있으면 건너뜀). 바뀌었으면 True."""
     log = hist["log"]
@@ -126,6 +144,7 @@ def settle(pred, hist, scores):
             if k in out:
                 ai.append({"mk": p["mk"], "key": p["key"], "label": p["label"], "p": p.get("p"),
                            "odds": odds, "res": "win" if out[k] else "lose"})
+        mark_top(ai)
         log["games"].append({"id": g["id"], "date": g["date"], "match": "%s @ %s" % (g["away"], g["home"]),
                              "ai": ai, "outcome": out})
         changed = True
@@ -221,27 +240,36 @@ def fetch_odds(pred, state, now, key):
             state["quota_left"] = int(float(left))
         except ValueError:
             pass
-    by = {}
+    by = {}                                           # (홈, 원정) -> [(시작시각, 배당)]
     for ev in j:
         c = consensus(ev)
         h, a = C.tricode(ev.get("home_team", "")), C.tricode(ev.get("away_team", ""))
-        if c["two"] and h and a:
+        if c["two"] and h and a and ev.get("commence_time"):
             c["id"] = ev.get("id")
-            by[(h, a)] = c
+            by.setdefault((h, a), []).append((C.parse_utc(ev["commence_time"]), c))
+
+    def find(g):
+        st = dt.datetime.fromisoformat(g["start_kst"]).astimezone(C.UTC)
+        cand = [(abs((t - st).total_seconds()), c) for t, c in by.get((g["home"], g["away"]), [])]
+        cand = [x for x in cand if x[0] <= 3 * 3600]
+        return min(cand, key=lambda x: x[0])[1] if cand else None
+
     t = now.astimezone(C.KST).isoformat(timespec="seconds")
     n = 0
+    found = {}
     for g in pred["games"]:
-        c = by.get((g["home"], g["away"]))
+        c = find(g)
         if c:
+            found[g["id"]] = c
             two = c["two"]
             g["odds"] = {"book": "평균 %d곳" % two[2], "t": t, "two": {"home": two[0], "away": two[1]},
                          "three": None, "t25": None, "t35": None, "dog": c["dog"], "total": c["total"]}
             n += 1
     state["odds_calls"].append(now.astimezone(C.UTC).isoformat(timespec="seconds"))
     # 팀 득점 배당: 경기별 호출(경기당 1칸). 아직 시작 안 한 경기만, 한도가 50 아래로 내려가면 멈춘다.
-    todo = [(g, by[(g["home"], g["away"])]) for g in pred["games"]
-            if g.get("odds") and by.get((g["home"], g["away"]), {}).get("id")
-            and dt.datetime.fromisoformat(g["start_kst"]) > now]
+    todo = [(g, found[g["id"]]) for g in pred["games"]
+            if g["id"] in found and g["date"] == pred["date"] and found[g["id"]].get("id")
+            and dt.datetime.fromisoformat(g["start_kst"]) > now]      # 오늘 경기만(미래 날짜는 한도 때문에 제외)
     tt_n = 0
     state["tt_error"] = None
     for g, c in todo:
@@ -277,25 +305,58 @@ def main(now=None, key=None):
     state = C.read_json("state.json", {})
     if state.get("day") != day:
         state = {"day": day, "odds_calls": [], "quota_left": state.get("quota_left"), "all_final": False}
-    sched = fetch_schedule(day)                     # 실패하면 여기서 중단(아무것도 쓰지 않음)
+    sched_all = fetch_schedule(day)                 # 실패하면 여기서 중단(아무것도 쓰지 않음)
+    sched = [g for g in sched_all if g["date"] == day]
     pred = C.read_json("predictions.json")
     hist = C.read_json("history_stats.json") or new_hist()
     changed = {}
     log = []
 
-    if not pred or pred.get("date") != day:
-        if pred and pred.get("games") and pred.get("date"):
-            try:                                     # 어제 경기 채점
-                old = fetch_scores(pred["date"])
-                if settle(pred, hist, old):
-                    changed["history"] = True
-            except Exception as e:  # noqa
-                log.append("어제 채점 건너뜀: %s" % e)
-        pred = build_predictions(day, sched, now)
+    if not pred or not pred.get("games") and not pred.get("date"):
+        pred = build_predictions(day, sched_all, now)
         changed["pred"] = True
-        log.append("오늘(%s) 경기 %d개로 predictions 새로 만듦" % (day, len(sched)))
-    elif sync_missing(pred, sched, day):
-        changed["pred"] = True
+        log.append("오늘(%s) 경기 %d개(앞으로 %d일치 %d개)로 predictions 새로 만듦" % (day, len(sched), DAYS, len(sched_all)))
+    else:
+        # 지난 날짜 경기: 채점해서 기록에 넣고 목록에서 뺀다
+        old = [g for g in pred["games"] if g.get("date") and g["date"] < day]
+        if old:
+            by_date = {}
+            for g in old:
+                by_date.setdefault(g["date"], []).append(g)
+            drop = set()
+            for d, gl in sorted(by_date.items()):
+                try:
+                    sc = fetch_scores(d)
+                    if settle({"games": gl}, hist, sc):
+                        changed["history"] = True
+                    done = {str(x["id"]) for x in sc if is_final(x)}
+                except Exception as e:  # noqa
+                    log.append("%s 채점 건너뜀: %s" % (d, e))
+                    continue
+                drop |= {g["id"] for g in gl if g["id"] in done or d < (dt.date.fromisoformat(day) - dt.timedelta(days=2)).isoformat()}
+            if drop:
+                pred["games"] = [g for g in pred["games"] if g["id"] not in drop]
+                changed["pred"] = True
+        if pred.get("date") != day:
+            pred["date"] = day
+            changed["pred"] = True
+            log.append("오늘(%s) 경기 %d개(앞으로 %d일치 %d개)로 이어서 갱신" % (day, len(sched), DAYS, len(sched_all)))
+            if state.get("day") == day:
+                pass
+        ids = {g["id"] for g in sched_all}                # 일정에서 사라진(연기·취소) 경기는 뺀다
+        keep = [g for g in pred["games"] if g["id"] in ids or (g.get("date") or day) < day]
+        if len(keep) != len(pred["games"]):
+            pred["games"] = keep
+            changed["pred"] = True
+        if sync_missing(pred, sched_all, day):
+            changed["pred"] = True
+        # 예정 경기의 시작 시각이 바뀌었으면 맞춘다
+        st = {g["id"]: g for g in sched_all}
+        for g in pred["games"]:
+            x = st.get(g["id"])
+            if x and C.kst_iso(x["start_utc"]) != g.get("start_kst"):
+                g["start_kst"] = C.kst_iso(x["start_utc"])
+                changed["pred"] = True
 
     starts = sorted(C.parse_utc(g["start_utc"]) for g in sched)
     if starts:
