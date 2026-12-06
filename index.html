@@ -536,7 +536,7 @@ function render(){
   if(tab==="today"){
     const tops=topSet(),L=el("div","list"),info=el("p","odds");
     const cnt={};let tot=0;today.games.forEach(g=>((g.full?g.full.picks:g.picks)||[]).forEach(p=>{cnt[p.mk]=(cnt[p.mk]||0)+1;tot++}));
-    const parts=Object.keys(MARKETS).filter(k=>cnt[k]).map(k=>MARKETS[k].split(" ")[0]+" "+cnt[k]);
+    const SN={two:"승패",three:"정규시간",t25:"팀득점2.5",t35:"팀득점3.5",dog:"약팀+1.5"};const parts=Object.keys(MARKETS).filter(k=>cnt[k]).map(k=>SN[k]+" "+cnt[k]);
     info.textContent="오늘·내일·모레 경기 "+today.games.length+"개, 픽 "+tot+"개"+(parts.length?" ("+parts.join(", ")+")":"")+". 픽은 모델이 평소보다 크게 확신한 선택(상위 20%)입니다. 라인업이 확정된 경기는 확정 전/후 예측을 나란히 보여 줍니다. 눈송이 표시는 시장별 성적 상위 2개 시장입니다. 카드를 누르면 시장별 확률과 배당이 보입니다.";
     const ctl=el("div","ctl");
     ctl.innerHTML='<input type="search" id="q" placeholder="팀 검색 (예: BOS, Boston)" aria-label="팀 검색"><select id="srt" aria-label="정렬"><option value="time">시작 시간순</option><option value="lean">승리 확률 쏠림순</option><option value="ev">승패 기대값순</option></select>';
