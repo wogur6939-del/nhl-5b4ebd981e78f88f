@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:21:04+09:00",
+ "generated_at": "2026-12-07T06:55:04+09:00",
  "games": [
   {
    "id": 2026020476,
@@ -7,29 +7,29 @@
    "startTimeUTC": "2026-12-06T20:00:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "PIT",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:17",
-    "secondsRemaining": 617,
-    "running": true,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020477,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "startTimeUTC": "2026-12-06T22:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
