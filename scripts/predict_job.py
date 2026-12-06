@@ -7,7 +7,7 @@ import os, sys, io, json, time, zipfile, tempfile, datetime as dt, urllib.reques
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
-import common as C, model_core as M, features_live as F, results_live as R
+import common as C, model_core as M, features_live as F, results_live as R, lineup_live as L
 
 DATA = C.DATA
 MP_SHOTS = "https://peter-tanner.com/moneypuck/downloads/shots_%d.zip"
@@ -207,14 +207,20 @@ def predict_games(upcoming, tg, base, rd, results_rows, table, pats, cfg, varian
 FEATURE_COLS = None
 
 
-def settle_pending(res):
-    """pending.json 의 경기 중 결과가 나온 것을 정답과 함께 accum.csv 에 붙인다."""
+def settle_pending(res, today=None):
+    """pending.json 의 경기 중 결과가 나온 것을 정답과 함께 accum.csv 에 붙인다.
+    라인업 확정 후 모델이 쓰는 지표(선수 명단 합산, 전날 경기, 상대 슈팅 허용)는 '실제 출전 명단'으로 계산해 같이 붙인다:
+    lineup_job 이 만든 lu_actual.json 이 아직 없으면 최대 4일까지 기다린다."""
     pend = C.read_json("pending.json") or {}
     if not pend:
         return 0
+    today = today or dt.datetime.now(C.UTC).date()
     p = os.path.join(DATA, "accum.csv")
     have = set(pd.read_csv(p)["game_id"].astype(int)) if os.path.exists(p) else set()
     base_cols = list(pd.read_csv(os.path.join(DATA, "train_base.csv.gz"), nrows=1).columns)
+    lu = C.read_json("lu_actual.json") or {}
+    sog = (C.read_json("player_hist.json") or {}).get("sog", {})
+    res_rows = list(res.values())
     rows, keep = [], {}
     for gid, feats in pend.items():
         r = res.get(int(gid))
@@ -222,8 +228,15 @@ def settle_pending(res):
             keep[gid] = feats; continue
         if int(gid) in have:
             continue
+        la = lu.get(str(gid))
+        if la is None and (today - dt.date.fromisoformat(r["day"])).days < 4:
+            keep[gid] = feats; continue                       # 실제 명단 지표가 올 때까지 기다림
         row = dict(feats); row.update(result_row(r)); row["game_id"] = int(gid); row.setdefault("season", int(str(gid)[:4]))
         row["home_reg_gd"] = r["gf"] - r["ga"]
+        if la:
+            row.update(L.flat(la["h"], la["a"], names=L.FEATS))
+        ex = L.extra_feats(r["home"], r["away"], r["day"], r["season"], res_rows, sog)
+        row.update(L.flat(ex["home"], ex["away"], names=L.EXTRA))
         rows.append(row)
     if rows:
         df = pd.DataFrame(rows).reindex(columns=base_cols)
@@ -235,6 +248,8 @@ def settle_pending(res):
 def pattern_board(res):
     """pred_log(후보별 확률) 와 결과로 후보 패턴별 실전 성적을 계산해 pattern_board.json 에 저장."""
     log = C.read_json("pred_log.json") or {}
+    for gid, e in (C.read_json("pred_log_full.json") or {}).items():       # 라인업 확정 후 모델 후보들(lineup_job 이 기록)
+        log[gid] = {"c": list((log.get(gid) or {}).get("c", [])) + e["c"]}
     board = {}
     for gid, e in log.items():
         r = res.get(int(gid))

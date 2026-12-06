@@ -66,17 +66,23 @@ def build_predictions(day, sched, now):
 
 
 def attach_model(pred):
-    """predict_job 이 만든 data/model_preds.json 의 확률·픽을 경기에 붙인다 (경기 id 로 맞춤). 바뀌면 True."""
+    """predict_job 이 만든 data/model_preds.json 의 확률·픽을 경기에 붙인다 (경기 id 로 맞춤). 바뀌면 True.
+    라인업 확정 후 모델(full)은 lineup_job 이 만든 data/full_preds.json 에서 '확정'인 것만 붙인다(예상 명단 계산값은 붙이지 않음)."""
     mp = C.read_json("model_preds.json") or {}
     gs = mp.get("games") or {}
+    fp = (C.read_json("full_preds.json") or {}).get("games") or {}
     changed = False
     for g in pred["games"]:
         x = gs.get(str(g["id"]))
         if not x or not x.get("m"):
             continue
-        for k in ("m", "picks", "full"):
-            if g.get(k) != x.get(k):
-                g[k] = x.get(k)
+        full = x.get("full")
+        f = fp.get(str(g["id"]))
+        if f and f.get("confirmed") and f.get("m"):
+            full = {"m": f["m"], "picks": f.get("picks") or [], "src": f.get("src"), "at": f.get("at")}
+        for k, v in (("m", x.get("m")), ("picks", x.get("picks")), ("full", full)):
+            if g.get(k) != v:
+                g[k] = v
                 changed = True
     if pred.get("model", {}).get("name") != "최종 모델 v1" and gs:
         pred["model"] = {"name": "최종 모델 v1"}

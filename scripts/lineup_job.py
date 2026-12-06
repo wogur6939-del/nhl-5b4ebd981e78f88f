@@ -1,0 +1,293 @@
+"""10분마다 실행(lineup.yml). 라인업 확정 후 모델(full)을 클라우드에서 계산한다.
+ collect : (표준 라이브러리만) 선수 이력 따라잡기 -> 오늘·내일·모레 경기의 명단 수집 -> 바뀐 경기가 있으면 need=true
+ predict : (pandas 등 설치 후) 바뀐 경기만 새 명단으로 라인업 지표를 다시 계산해 확률·픽을 data/full_preds.json 에 쓴다
+
+명단 출처와 우선순위 (팀별):  NHL 공식 확정 명단  >  Daily Faceoff 기자 라인업  >  직전 경기 명단
+ - 경기 시작 7시간 전부터만 '확정'(초록)으로 본다. 그 전에는 직전 경기 명단으로 계산한 '예상'일 뿐이다.
+ - 두 팀 모두 공식 명단 또는 기자 라인업이면 확정, 한 팀이라도 직전 경기 명단이면 예상.
+ - 명단이 바뀌면(기자 -> 공식, 기자 수정 등) 그 명단으로 지표를 다시 계산해 곧바로 바꾼다. 경기가 시작되면 멈춘다.
+실패해도 기존 파일은 그대로 둔다."""
+import os, sys, json, time, hashlib, datetime as dt
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import common as C, lineup_live as L
+
+CONFIRM_H = 7            # 경기 시작 몇 시간 전부터 확정으로 보나
+NHL_POLL_MIN = 180       # 시작 3시간 전부터 공식 명단을 확인(처음 뜨는 시각을 재기 위해 일찍 본다)
+DFO_EVERY_MIN = 20       # 기자 라인업 페이지는 팀당 20분에 한 번만
+BUDGET = 1500            # 이력 따라잡기 최대 25분
+
+
+def iso(now):
+    return now.astimezone(C.KST).isoformat(timespec="seconds")
+
+
+def sig_of(r):
+    """두 팀의 (출처, 명단)이 같으면 같은 값."""
+    s = json.dumps([[r[x]["src"], sorted(p[0] for p in r[x]["pids"])] for x in ("home", "away")])
+    return hashlib.sha1(s.encode()).hexdigest()[:12]
+
+
+def with_pos(hist, pids):
+    return [[p, (hist["p"].get(str(p)) or [0, 0, 0, 0, ""])[4]] for p in pids]
+
+
+# ---------------------------------------------------------------- collect
+def collect(now, get_json=C.get_json, get_text=L.get_text, budget=BUDGET, log=print):
+    status = {"at": iso(now), "errors": []}
+    hist = L.load_hist()
+    # 1) 이력 따라잡기
+    try:
+        stats, lu, boxes = L.catch_up(hist, now, get_json, budget=budget, log=log)
+        status["catch_up"] = stats
+    except Exception as e:  # noqa
+        status["errors"].append("이력 따라잡기 실패: %r" % e); stats, lu, boxes = None, {}, []
+    L.save_hist(hist)
+    # 라인업 지표 (정산용, 최근 21일) / 표와 대조(처음 한 번)
+    if lu:
+        old = C.read_json("lu_actual.json") or {}
+        old.update({str(k): {"day": v["day"], "h": v["home"], "a": v["away"]} for k, v in lu.items()})
+        cut = (now.astimezone(C.UTC).date() - dt.timedelta(days=21)).isoformat()
+        C.write_json_safe("lu_actual.json", {k: v for k, v in old.items() if v["day"] >= cut})
+        if C.read_json("lu_check.json") is None and len(lu) >= 200:
+            try:
+                C.write_json_safe("lu_check.json", L.lu_check(lu))
+            except Exception as e:  # noqa
+                status["errors"].append("lu_check 실패: %r" % e)
+    # 2) 이번 주 경기 + 명단 수집
+    state = C.read_json("lineup_state.json") or {}
+    state.setdefault("games", {}); state.setdefault("dfo", {})
+    llog = C.read_json("lineup_log.json") or {}
+    try:
+        games = L.window_games(now, get_json)
+    except Exception as e:  # noqa
+        status["errors"].append("일정 실패: %r" % e); games = []
+    if boxes:
+        score_actual(llog, boxes)
+    nxt = {}
+    for g in sorted(games, key=lambda g: g["start"]):
+        if g["state"] in ("FUT", "PRE"):
+            for t in (g["home"], g["away"]):
+                nxt.setdefault(t, g["id"])
+    names_cache, dfo_stat = {}, {}
+    for g in games:
+        gid = str(g["id"])
+        start = C.parse_utc(g["start"])
+        mins = (start - now).total_seconds() / 60
+        e = state["games"].get(gid) or {"id": g["id"], "day": g["day"], "home": g["home"], "away": g["away"], "start": g["start"]}
+        e["state"] = g["state"]
+        state["games"][gid] = e
+        if g["state"] not in ("FUT", "PRE"):
+            continue                                   # 시작 뒤에는 명단을 더 바꾸지 않는다
+        in_win = mins <= CONFIRM_H * 60
+        lg = llog.setdefault(gid, {"start": g["start"], "home": {}, "away": {}})
+        nl = None
+        if mins <= NHL_POLL_MIN:
+            try:
+                nl = L.nhl_lineup(get_json, g["id"])
+            except Exception as ex:  # noqa
+                status["errors"].append("공식 명단 %s 실패: %r" % (gid, ex))
+        r = {}
+        for side in ("home", "away"):
+            team = g[side]
+            lgs = lg[side]
+            prev = hist["last"].get(team)
+            if prev and "prev" not in lgs:
+                lgs["prev"] = list(prev)
+            official = nl[side] if nl and nl.get(side) else None
+            if official:
+                lgs.setdefault("nhl", {"seen": iso(now), "min": round(mins), "pids": [p[0] for p in official]})
+                r[side] = {"src": "nhl", "pids": [[p[0], p[1]] for p in official], "at": lgs["nhl"]["seen"]}
+                continue
+            d = None
+            if in_win and nxt.get(team) == g["id"]:
+                d = dfo_for(state, team, now, get_json, get_text, names_cache, dfo_stat)
+            if d and d.get("pids") and L.dfo_fresh(d, g["start"]):
+                lgs["dfo"] = {"src": d["src"], "at": d["at"], "min": round((start - C.parse_utc(d["at"])).total_seconds() / 60),
+                              "pids": [p[0] for p in d["pids"]]}
+                r[side] = {"src": "dfo", "pids": d["pids"], "at": d["at"], "dfo_src": d["src"]}
+            elif prev:
+                r[side] = {"src": "prev", "pids": with_pos(hist, prev), "at": None}
+        if len(r) == 2:
+            conf = bool(in_win and all(r[s]["src"] in ("nhl", "dfo") for s in r))
+            sg = sig_of(r)
+            if e.get("sig") != sg or e.get("confirmed") != conf:
+                e["at"] = iso(now)                         # 명단이 바뀐 시각 (바뀐 것이 없으면 그대로 두어 불필요한 저장을 피한다)
+            e["r"] = r; e["confirmed"] = conf; e["sig"] = sg
+    status["dfo"] = {k: v for k, v in dfo_stat.items() if not k.startswith("_")}
+    keep_from = (now.astimezone(C.UTC).date() - dt.timedelta(days=8)).isoformat()
+    state["games"] = {k: v for k, v in state["games"].items() if v["day"] >= keep_from}
+    llog = {k: v for k, v in llog.items() if v["start"][:10] >= keep_from or "scored" not in v}
+    C.write_json_safe("lineup_state.json", state)
+    C.write_json_safe("lineup_log.json", llog)
+    # 3) 새로 계산할 경기
+    todo = todo_games(state, C.read_json("full_preds.json") or {}, C.read_json("pending.json") or {})
+    status["todo"] = todo
+    oldst = C.read_json("lineup_status.json") or {}
+    if {k: v for k, v in oldst.items() if k != "at"} != {k: v for k, v in status.items() if k != "at"}:
+        C.write_json_safe("lineup_status.json", status)
+    return todo, status
+
+
+def dfo_for(state, team, now, get_json, get_text, names_cache, stat):
+    """팀의 기자 라인업(Daily Faceoff). 20분 안에 이미 받았으면 저장된 것을 쓴다. 이름은 NHL 선수 id 로 맞춘다."""
+    slug = L.DFO_SLUG.get(team)
+    if not slug:
+        return None
+    c = state["dfo"].get(team) or {}
+    last = C.parse_utc(c["fetched"]) if c.get("fetched") else None
+    if stat.get("_fails", 0) >= 2:
+        return c                                            # 이번 실행에서 연속 실패: 저장된 값만 쓴다
+    if last is None or (now - last).total_seconds() >= DFO_EVERY_MIN * 60:
+        try:
+            d = L.parse_dfo(get_text(L.DFO_URL % slug, L.DFO_UA))
+            new = {"fetched": now.astimezone(C.UTC).isoformat(timespec="seconds"), "src": d["src"], "at": d["at"], "pids": None, "bad": []}
+            if d["at"] == c.get("at") and c.get("pids"):
+                new["pids"], new["bad"] = c["pids"], c.get("bad", [])
+            elif not d["src"].startswith("Last Game"):
+                if team not in names_cache:
+                    names_cache[team] = L.team_names(get_json, team)
+                pids, bad = L.match_dfo(d, names_cache[team])
+                new["pids"] = [[p[0], p[1]] for p in pids] if pids else None
+                new["bad"] = bad
+            state["dfo"][team] = c = new
+            stat[team] = {"ok": True, "src": d["src"], "at": d["at"], "matched": bool(new["pids"]), "bad": new["bad"][:4]}
+        except Exception as e:  # noqa
+            stat[team] = {"ok": False, "err": str(e)[:160]}
+            stat["_fails"] = stat.get("_fails", 0) + 1
+    return c
+
+
+def score_actual(llog, boxes):
+    """끝난 경기의 실제 출전 명단과 각 출처 명단이 몇 명 겹쳤는지 센다(기자 라인업이 실제와 얼마나 맞는지 쌓아 둔다)."""
+    acc = C.read_json("lineup_accuracy.json") or {"prev": {"n": 0, "sum": 0}, "dfo": {"n": 0, "sum": 0}, "nhl": {"n": 0, "sum": 0}}
+    for b in boxes:
+        lg = llog.get(str(b["id"]))
+        if not lg or lg.get("scored"):
+            continue
+        for side in ("home", "away"):
+            act = {p[0] for p in b["players"][side]}
+            for k in ("prev", "dfo", "nhl"):
+                v = lg[side].get(k)
+                pids = v if isinstance(v, list) else (v or {}).get("pids")
+                if pids:
+                    acc[k]["n"] += 1; acc[k]["sum"] += len(act & set(pids))
+        lg["scored"] = True
+    for k in acc:
+        acc[k]["mean_overlap"] = round(acc[k]["sum"] / acc[k]["n"], 3) if acc[k]["n"] else None
+    C.write_json_safe("lineup_accuracy.json", acc)
+
+
+def todo_games(state, fp, pend):
+    """명단(출처 포함)이 지난번 계산과 달라졌고, 지표(pending)가 준비된 시작 전 경기"""
+    old = (fp.get("games") or {})
+    out = []
+    for gid, e in state["games"].items():
+        if e.get("state") not in ("FUT", "PRE") or "sig" not in e or gid not in pend:
+            continue
+        o = old.get(gid)
+        if not o or o.get("sig") != e["sig"] or o.get("confirmed") != e["confirmed"]:
+            out.append(gid)
+    return sorted(out)
+
+
+# ---------------------------------------------------------------- predict
+def predict(now):
+    import numpy as np, pandas as pd
+    import predict_job as J
+    state = C.read_json("lineup_state.json") or {"games": {}}
+    fp = C.read_json("full_preds.json") or {"games": {}}
+    pend = C.read_json("pending.json") or {}
+    todo = todo_games(state, fp, pend)
+    if not todo:
+        print("새로 계산할 경기 없음"); return 0
+    pats = C.read_json("patterns.json"); cfg = C.read_json("model_cfg.json")
+    if "full" not in cfg:
+        print("model_cfg.json 에 full 설정이 없음"); return 1
+    hist = L.load_hist()
+    res = list((C.read_json("results.json") or []))
+    games_all = state["games"]
+    rows = []
+    for gid in todo:
+        e = games_all[gid]
+        base = {k: (np.nan if v is None else v) for k, v in pend[gid].items()}
+        row = dict(base)
+        row.update({"game_id": int(gid), "date": e["day"], "home": e["home"], "away": e["away"]})
+        r = e["r"]
+        lh = L.lu_feats(hist["p"], [tuple(p) for p in r["home"]["pids"]])
+        la = L.lu_feats(hist["p"], [tuple(p) for p in r["away"]["pids"]])
+        fut = [(x["day"], x["home"], x["away"]) for k, x in games_all.items() if x["day"] < e["day"]]
+        ex = L.extra_feats(e["home"], e["away"], e["day"], int(gid[:4]), res, hist["sog"], fut=fut)
+        row.update(L.flat(lh, la)); row.update(L.flat(ex["home"], ex["away"], names=L.EXTRA))
+        rows.append(row)
+    games = pd.DataFrame(rows)
+    for c in games.columns:
+        if c not in ("date", "home", "away"):
+            games[c] = pd.to_numeric(games[c], errors="coerce")
+    games["date"] = pd.to_datetime(games["date"])
+    season = int(str(games["game_id"].iloc[0])[:4])
+    table = J.load_table()
+    fc = C.read_json("full_cuts.json") or {}
+    stale = (not fc.get("cuts")) or (now - C.parse_utc(fc["at"])).total_seconds() > 20 * 3600
+    cuts = fc.get("cuts") or {}
+    preds, newcuts, log = {}, {}, []
+    confirmed = {int(g): bool(games_all[g]["confirmed"]) for g in todo}
+    for mk in J.MARKETS:
+        P = pats["full/" + mk]; c = cfg["full"][mk]
+        cands = J.pattern_list(P, c); mem = J.chosen_members(c)
+        ps, meta = J.fit_pred(cands, mem, mk, table, games)
+        preds[mk] = (np.mean(list(ps.values()), axis=0), meta)
+        if stale or cuts.get(mk) is None:
+            newcuts[mk] = J.oos_cuts(cands, mem, mk, table, season)
+        else:
+            newcuts[mk] = cuts[mk]
+        if any(confirmed.values()):
+            allp, _ = J.fit_pred(cands, list(cands), mk, table, games, strict=False)
+            for n, p in allp.items():
+                for i, gid in enumerate(meta["game_id"]):
+                    if confirmed[int(gid)]:
+                        log.append({"id": int(gid), "mk": mk, "var": "full", "cand": n, "side": meta["side"].iloc[i],
+                                    "p": [round(float(x), 4) for x in np.atleast_1d(p[i])]})
+    out = J.to_game_m(games, preds, newcuts, None)
+    if stale:
+        C.write_json_safe("full_cuts.json", {"at": now.astimezone(C.UTC).isoformat(timespec="seconds"), "cuts": newcuts})
+    gs = fp.get("games") or {}
+    for gid in todo:
+        e = games_all[gid]; o = out[int(gid)]
+        gs[gid] = {"m": o["m"], "picks": o["picks"], "confirmed": e["confirmed"],
+                   "src": {"home": e["r"]["home"]["src"], "away": e["r"]["away"]["src"]}, "at": e["at"], "sig": e["sig"]}
+    cut = (now.astimezone(C.UTC).date() - dt.timedelta(days=6)).isoformat()
+    gs = {k: v for k, v in gs.items() if k in games_all and games_all[k]["day"] >= cut}
+    C.write_json_safe("full_preds.json", {"generated_at": iso(now), "games": gs})
+    if log:
+        lg = C.read_json("pred_log_full.json") or {}
+        by = {}
+        for x in log:
+            by.setdefault(str(x["id"]), []).append({k: x[k] for k in ("mk", "var", "cand", "side", "p")})
+        for gid, c in by.items():
+            lg[gid] = {"at": iso(now), "c": c}
+        C.write_json_safe("pred_log_full.json", lg)
+    print("라인업 지표 새로 계산: %d경기 (확정 %d)" % (len(todo), sum(confirmed.values())))
+    return 0
+
+
+def main(argv):
+    now = dt.datetime.now(C.UTC)
+    mode = argv[1] if len(argv) > 1 else "collect"
+    if mode == "collect":
+        todo, status = collect(now)
+        for er in status["errors"]:
+            print("주의:", er)
+        print("계산할 경기:", todo)
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a") as f:
+                f.write("need=%s\n" % ("true" if todo else "false"))
+        return 0
+    return predict(now)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main(sys.argv))
+    except Exception as e:  # noqa
+        print("라인업 작업 실패(기존 파일 유지):", repr(e)); sys.exit(1)
