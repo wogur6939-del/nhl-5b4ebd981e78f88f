@@ -279,7 +279,7 @@ const METRICS={
 };
 const pct=x=>(x*100).toFixed(0)+"%";
 const $=s=>document.querySelector(s);
-let today=null,log=null,isSample=false,tab="today",metric="lift";
+let today=null,log=null,isSample=false,tab="today",metric="lift",DSEL=null,SCHED_OK=false,LD="all";
 const OPEN=new Set();let MINE=null,FQ="",FS="time",logFilter="all",BKMSG="";
 function mine(){if(MINE)return MINE;try{MINE=JSON.parse(localStorage.getItem("nhl_mine")||"{}")}catch(e){MINE={}}return MINE}
 function saveMine(){try{localStorage.setItem("nhl_mine",JSON.stringify(MINE))}catch(e){}scheduleSync()}
@@ -357,7 +357,7 @@ function liveText(x){
 function hm(iso){return kst(iso,{hour:"2-digit",minute:"2-digit",hour12:false})}
 function updateBadges(){
   const b=$("#badges");if(!b||!today)return;
-  const gs=today.games,n=gs.length,conf=gs.filter(g=>g.full).length;
+  const gs=today.games.filter(g=>(g.date||today.date)===today.date),n=gs.length,conf=gs.filter(g=>g.full).length;
   let live=0,fin=0;gs.forEach(g=>{const x=liveOf(g);if(isLive(x))live++;else if(isFinal(x))fin++});
   const age=(Date.now()-new Date(today.generated_at))/60000,st=gs.map(g=>+new Date(g.start_kst)).filter(Boolean);
   const inWin=st.length&&Date.now()>Math.min(...st)-3*3600e3&&Date.now()<Math.max(...st)+5*3600e3;
@@ -367,6 +367,7 @@ function updateBadges(){
     isSample?["bd warn","예시 데이터"]:stale?["bd warn","업데이트 지연 · 이전 데이터 표시 중 ("+hm(today.generated_at)+")"]:["bd ok","마지막 업데이트 "+hm(today.generated_at)+" KST · 정상"],
     ["bd",ot?"배당 갱신 "+hm(ot):"배당 아직 없음"],
     ["bd",n?"라인업 확정 "+conf+"/"+n:"라인업 –"],
+    SCHED_OK?["bd","일정 직접 연결"]:null,
     today.odds_quota_left!=null?[today.odds_quota_left<100?"bd warn":"bd","배당 호출 한도 "+today.odds_quota_left+" 남음"]:null,
     LIVE.ok?(live||fin?["bd live","● 진행 "+live+" · 종료 "+fin]:["bd","점수 연결됨 · 진행 경기 없음"]):["bd warn","점수 연결 안 됨"]
   ];
@@ -536,22 +537,28 @@ function render(){
     const tops=topSet(),L=el("div","list"),info=el("p","odds");
     const cnt={};let tot=0;today.games.forEach(g=>((g.full?g.full.picks:g.picks)||[]).forEach(p=>{cnt[p.mk]=(cnt[p.mk]||0)+1;tot++}));
     const parts=Object.keys(MARKETS).filter(k=>cnt[k]).map(k=>MARKETS[k].split(" ")[0]+" "+cnt[k]);
-    info.textContent="경기 "+today.games.length+"개, 픽 "+tot+"개"+(parts.length?" ("+parts.join(", ")+")":"")+". 픽은 모델이 평소보다 크게 확신한 선택(상위 20%)입니다. 라인업이 확정된 경기는 확정 전/후 예측을 나란히 보여 줍니다. 눈송이 표시는 시장별 성적 상위 2개 시장입니다. 카드를 누르면 시장별 확률과 배당이 보입니다.";
+    info.textContent="앞으로 5일 경기 "+today.games.length+"개, 픽 "+tot+"개"+(parts.length?" ("+parts.join(", ")+")":"")+". 픽은 모델이 평소보다 크게 확신한 선택(상위 20%)입니다. 라인업이 확정된 경기는 확정 전/후 예측을 나란히 보여 줍니다. 눈송이 표시는 시장별 성적 상위 2개 시장입니다. 카드를 누르면 시장별 확률과 배당이 보입니다.";
     const ctl=el("div","ctl");
     ctl.innerHTML='<input type="search" id="q" placeholder="팀 검색 (예: BOS, Boston)" aria-label="팀 검색"><select id="srt" aria-label="정렬"><option value="time">시작 시간순</option><option value="lean">승리 확률 쏠림순</option><option value="ev">승패 기대값순</option></select>';
     const q=ctl.querySelector("#q"),sr=ctl.querySelector("#srt");q.value=FQ;sr.value=FS;
+    const dts=[...new Set(today.games.map(g=>g.date||today.date))].sort();
+    if(!dts.includes(DSEL))DSEL=dts.includes(today.date)?today.date:dts[0];
+    const dseg=el("div","seg");dseg.setAttribute("role","group");dseg.setAttribute("aria-label","경기일 선택");dseg.style.margin="10px 0";
+    const wk=["일","월","화","수","목","금","토"];
+    dts.forEach(d=>{const u=d.split("-"),n=today.games.filter(g=>(g.date||today.date)===d).length,t=(d===today.date?"오늘 ":"")+(+u[1])+"/"+(+u[2])+"("+wk[new Date(d+"T12:00:00Z").getUTCDay()]+") "+n;
+      const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",d===DSEL);b.addEventListener("click",()=>{DSEL=d;render()});dseg.append(b)});
     const pOf=g=>{const m=g.full?g.full.m:g.m;return m?m.two.p_home:.5};
     const evOf=g=>{const o=g.odds&&g.odds.two;if(!o)return -9;const p=pOf(g);return Math.max(p*o.home-1,(1-p)*o.away-1)};
     const fill=()=>{
       const k=FQ.trim().toLowerCase();
-      const gs=today.games.filter(g=>!k||(g.home+" "+g.away+" "+(NAME[g.home]||"")+" "+(NAME[g.away]||"")).toLowerCase().includes(k));
+      const gs=today.games.filter(g=>(g.date||today.date)===DSEL&&(!k||(g.home+" "+g.away+" "+(NAME[g.home]||"")+" "+(NAME[g.away]||"")).toLowerCase().includes(k)));
       gs.sort(FS==="lean"?(a,b)=>Math.abs(pOf(b)-.5)-Math.abs(pOf(a)-.5):FS==="ev"?(a,b)=>evOf(b)-evOf(a):(a,b)=>a.start_kst.localeCompare(b.start_kst));
       L.replaceChildren();
-      if(!gs.length)L.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>'+(today.games.length?"검색 결과가 없습니다.":"오늘은 경기가 없습니다.")+"</span>"));
+      if(!gs.length)L.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>'+(today.games.length?"이 날짜에는 표시할 경기가 없습니다.":"경기가 없습니다.")+"</span>"));
       gs.forEach(g=>L.append(gameCard(g,tops)));
     };
     q.addEventListener("input",()=>{FQ=q.value;fill()});sr.addEventListener("change",()=>{FS=sr.value;fill()});
-    fill();m.append(info,ctl,L);
+    fill();m.append(info,dseg,ctl,L);
   }else if(tab==="mk"){
     renderMarkets(m);
   }else if(tab==="log"){
@@ -573,7 +580,8 @@ function renderLog(m){
   const gm={},byDate={},rows=[];
   const day=d=>byDate[d]||(byDate[d]={ai:{w:0,l:0},me:{w:0,l:0}});
   log.games.forEach(g=>{gm[g.id]=g;
-    (g.ai||[]).forEach(p=>{if(p.res==="win"||p.res==="lose")day(g.date).ai[p.res==="win"?"w":"l"]++;
+    const A0=g.ai||[],A=A0.some(p=>p.top)?A0.filter(p=>p.top):A0;
+    A.forEach(p=>{if(p.res==="win"||p.res==="lose")day(g.date).ai[p.res==="win"?"w":"l"]++;
       rows.push({date:g.date,match:g.match,label:p.label,ai:true,me:false,p:p.p,odds:p.odds,res:p.res,k:g.id+"|"+p.mk+":"+p.key})})});
   const M=mine(),useDemo=isSample&&!Object.keys(M).length;
   const mp=useDemo?log.demo_my:Object.values(M);
@@ -611,7 +619,10 @@ function renderLog(m){
   [["all","전체"],["mine","내 체크만"],["ai","AI 픽만"],["win","적중"],["lose","미적중"]].forEach(([k,t])=>{
     const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",k===logFilter);b.addEventListener("click",()=>{logFilter=k;render()});fb.append(b)});
   m.append(fb);
-  const logPass=r=>logFilter==="all"||(logFilter==="mine"&&r.me)||(logFilter==="ai"&&r.ai)||(logFilter==="win"&&r.res==="win")||(logFilter==="lose"&&r.res==="lose");
+  const ds=el("select");ds.setAttribute("aria-label","날짜 선택");ds.style.margin="8px 0";
+  ds.innerHTML='<option value="all">모든 날짜</option>'+dates.map(d=>'<option value="'+d+'">'+d.slice(5)+"</option>").join("");
+  ds.value=dates.includes(LD)?LD:"all";ds.addEventListener("change",()=>{LD=ds.value;render()});m.append(ds);
+  const logPass=r=>(LD==="all"||r.date===LD)&&(logFilter==="all"||(logFilter==="mine"&&r.me)||(logFilter==="ai"&&r.ai)||(logFilter==="win"&&r.res==="win")||(logFilter==="lose"&&r.res==="lose"));
   const t2=el("div","tbl");
   const rs=r=>r==="win"?"<span class='win'>적중</span>":r==="lose"?"<span class='lose'>실패</span>":"대기";
   h="<table><tr><th>날짜</th><th>경기</th><th>픽</th><th>누가</th><th>확률</th><th>배당</th><th>결과</th></tr>";
@@ -770,14 +781,32 @@ document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()
     s.style.width=s.style.height=(10+(i%3)*3)+"px";s.innerHTML='<use href="#snow"/>';box.append(s)});
 })();
 
+const hDay=()=>new Date(Date.now()-10*3600e3).toISOString().slice(0,10);
+async function mergeSchedule(){
+  SCHED_OK=false;
+  try{
+    const day=hDay(),ac=new AbortController(),tm=setTimeout(()=>ac.abort(),7000);
+    const r=await fetch("https://api-web.nhle.com/v1/schedule/"+day,{cache:"no-store",signal:ac.signal});clearTimeout(tm);
+    if(!r.ok)throw new Error("x");const j=await r.json();
+    const end=new Date(day+"T00:00:00Z");end.setUTCDate(end.getUTCDate()+4);const last=end.toISOString().slice(0,10);
+    const have=new Map((today.games||[]).map(g=>[String(g.id),g])),out=[],seen=new Set();
+    (j.gameWeek||[]).forEach(w=>{if(!w.date||w.date<day||w.date>last)return;
+      (w.games||[]).forEach(x=>{const id=String(x.id),old=have.get(id);seen.add(id);
+        out.push(old?Object.assign({},old,{date:old.date||w.date}):{id:id,date:w.date,start_kst:new Date(x.startTimeUTC).toISOString(),home:x.homeTeam.abbrev,away:x.awayTeam.abbrev,m:null,picks:[],full:null,odds:null})})});
+    if(!out.length)throw new Error("empty");
+    (today.games||[]).forEach(g=>{if(!seen.has(String(g.id))&&(g.date||day)>=day&&(g.date||day)<=last)out.push(g)});
+    today.games=out;today.date=day;SCHED_OK=true;
+  }catch(e){SCHED_OK=false}
+}
 async function load(){
   try{
     const [a,b]=await Promise.all([fetch("data/predictions.json?t="+Date.now(),{cache:"no-store"}),fetch("data/history_stats.json?t="+Date.now(),{cache:"no-store"})]);
     if(!a.ok||!b.ok)throw new Error("no data");
     today=await a.json();const hs=await b.json();log=hs.log;if(hs.market_stats)today.market_stats=hs.market_stats;
   }catch(e){today=SAMPLE_TODAY;log=SAMPLE_LOG;isSample=true}
+  if(!isSample)await mergeSchedule();
   $("#sample").hidden=!isSample;
-  {const gs=(today.games||[]).map(g=>g.start_kst).filter(Boolean).sort(),md=x=>kst(x,{month:"numeric",day:"numeric"}),hh=x=>kst(x,{hour:"2-digit",minute:"2-digit",hour12:false}),u=today.date.split("-");
+  {const gs=(today.games||[]).filter(g=>(g.date||today.date)===today.date).map(g=>g.start_kst).filter(Boolean).sort(),md=x=>kst(x,{month:"numeric",day:"numeric"}),hh=x=>kst(x,{hour:"2-digit",minute:"2-digit",hour12:false}),u=today.date.split("-");
     $("#date").textContent="미국 "+(+u[1])+"/"+(+u[2])+" 경기일"+(gs.length?" · 한국시간 "+md(gs[0])+" "+hh(gs[0])+(gs.length>1?" ~ "+(md(gs[gs.length-1])!==md(gs[0])?md(gs[gs.length-1])+" ":"")+hh(gs[gs.length-1]):"")+" 시작":"")}
   $("#upd").textContent="갱신 "+kst(today.generated_at,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
   $("#model").textContent=today.model.name;
