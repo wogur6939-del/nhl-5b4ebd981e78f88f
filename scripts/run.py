@@ -12,6 +12,8 @@ SCHED = "https://api-web.nhle.com/v1/schedule/%s"
 SCORE = "https://api-web.nhle.com/v1/score/%s"
 ODDS = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/?regions=us&markets=h2h,spreads,totals"
         "&oddsFormat=decimal&dateFormat=iso&apiKey=%s")
+EVODDS = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/events/%s/odds?regions=us&markets=team_totals"
+          "&oddsFormat=decimal&dateFormat=iso&apiKey=%s")
 MIN = dt.timedelta(minutes=1)
 
 
@@ -95,6 +97,8 @@ def pick_odds(g, mk, key):
             return d["odds"]
         team = ((g.get("m") or {}).get("dog") or {}).get("team")
         return d.get("home" if team == g.get("home") else "away") if team else None
+    if mk in ("t25", "t35") and o.get(mk):
+        return o[mk].get(key)
     return None
 
 
@@ -172,14 +176,41 @@ def consensus(ev):
 
 
 def odds_due(state, first_start, now):
-    calls = [C.parse_utc(t) for t in state["odds_calls"]]
-    if len(calls) >= 2:
+    """하루 1번. 첫 경기 3시간 전부터(놓쳤으면 그 뒤 처음 실행 때) 한 번만 받는다."""
+    if state["odds_calls"]:
         return False
-    if not calls:
-        return True                                        # 하루 첫 호출(아침)
-    if now >= first_start - 120 * MIN and now < first_start and now - calls[-1] >= 60 * MIN:
-        return True                                        # 첫 경기 1~2시간 전
-    return False
+    return now >= first_start - 180 * MIN
+
+
+def team_totals(ev):
+    """경기별 팀 득점 기준선과 오버/언더 평균. 홈/원정 각각 가장 많은 북메이커가 낸 기준선을 쓴다."""
+    acc = {"home": {}, "away": {}}
+    for b in ev.get("bookmakers", []):
+        for m in b.get("markets", []):
+            if m.get("key") != "team_totals":
+                continue
+            bk = {}
+            for o in m.get("outcomes", []):
+                side = "home" if o.get("description") == ev.get("home_team") else "away" if o.get("description") == ev.get("away_team") else None
+                if side and o.get("point") is not None and (o.get("price") or 0) > 1 and o.get("name") in ("Over", "Under"):
+                    bk.setdefault((side, o["point"]), {})[o["name"]] = o["price"]
+            for (side, pt), v in bk.items():
+                if "Over" in v and "Under" in v:
+                    acc[side].setdefault(pt, []).append((v["Over"], v["Under"]))
+    out = {}
+    for side, d in acc.items():
+        if d:
+            pt = max(d, key=lambda x: len(d[x]))
+            out[side] = {"line": pt, "over": _avg([x[0] for x in d[pt]]), "under": _avg([x[1] for x in d[pt]])}
+    return out or None
+
+
+def tt_slot(tt, line):
+    """우리 시장(팀 2.5 / 3.5 초과) 칸 채우기: 기준선이 정확히 맞을 때만."""
+    if not tt:
+        return None
+    r = {side: (tt[side]["over"] if side in tt and tt[side]["line"] == line else None) for side in ("home", "away")}
+    return r if any(v is not None for v in r.values()) else None
 
 
 def fetch_odds(pred, state, now, key):
@@ -195,6 +226,7 @@ def fetch_odds(pred, state, now, key):
         c = consensus(ev)
         h, a = C.tricode(ev.get("home_team", "")), C.tricode(ev.get("away_team", ""))
         if c["two"] and h and a:
+            c["id"] = ev.get("id")
             by[(h, a)] = c
     t = now.astimezone(C.KST).isoformat(timespec="seconds")
     n = 0
@@ -206,6 +238,34 @@ def fetch_odds(pred, state, now, key):
                          "three": None, "t25": None, "t35": None, "dog": c["dog"], "total": c["total"]}
             n += 1
     state["odds_calls"].append(now.astimezone(C.UTC).isoformat(timespec="seconds"))
+    # 팀 득점 배당: 경기별 호출(경기당 1칸). 아직 시작 안 한 경기만, 한도가 50 아래로 내려가면 멈춘다.
+    todo = [(g, by[(g["home"], g["away"])]) for g in pred["games"]
+            if g.get("odds") and by.get((g["home"], g["away"]), {}).get("id")
+            and dt.datetime.fromisoformat(g["start_kst"]) > now]
+    tt_n = 0
+    state["tt_error"] = None
+    for g, c in todo:
+        ql = state.get("quota_left")
+        if ql is not None and ql - 1 < 50:
+            break
+        try:
+            j2, h2 = C.get_json(EVODDS % (c["id"], key))
+        except Exception as e:  # noqa
+            state["tt_error"] = str(e)[:120]
+            break
+        left = h2.get("x-requests-remaining")
+        if left is not None:
+            try:
+                state["quota_left"] = int(float(left))
+            except ValueError:
+                pass
+        tt = team_totals(j2)
+        if tt:
+            g["odds"]["tt"] = tt
+            g["odds"]["t25"] = tt_slot(tt, 2.5)
+            g["odds"]["t35"] = tt_slot(tt, 3.5)
+            tt_n += 1
+    state["tt_games"] = tt_n
     return n
 
 
