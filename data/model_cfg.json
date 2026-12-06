@@ -1,0 +1,35 @@
+{
+ "early": {
+  "2way": {
+   "kind": "logit",
+   "seeds": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  "3way": {
+   "kind": "logit",
+   "seeds": [
+    "2"
+   ]
+  },
+  "team25": {
+   "kind": "logit",
+   "seeds": [
+    "2"
+   ]
+  },
+  "team35": {
+   "kind": "logit",
+   "seeds": [
+    "2"
+   ]
+  },
+  "dog15": {
+   "kind": "lgbm_tuned"
+  }
+ },
+ "_note": "라인업 확정 전(early) 패턴: 26-27 적중률이 가장 높았던 재현 가능한 패턴. 확정 후(full) 패턴은 라인업·골리 지표를 클라우드에서 계산하게 된 뒤 추가"
+}

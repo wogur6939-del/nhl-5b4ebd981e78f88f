@@ -1,0 +1,689 @@
+{
+ "full/2way": {
+  "seeds": {
+   "1": [
+    "d_A_all__I_F_xRebounds__l20",
+    "a_st__g_prev_started_yesterday",
+    "d_st__lu_goals_sum",
+    "d_pair_att_5on5_xGoals__szn"
+   ],
+   "2": [
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "d_all__I_F_mediumDangerShots__szn",
+    "a_st__back_to_back",
+    "d_st__gf_weighted3y"
+   ],
+   "3": [
+    "d_A_5on5__I_F_xPlayContinuedInZone__szn",
+    "d_5on5__xg_share__l5",
+    "a_st__back_to_back",
+    "d_st__lu_top6f_ppg",
+    "d_st__lu_top4d_ppg"
+   ],
+   "4": [
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "d_all__I_F_mediumDangerShots__szn",
+    "h_st__lu_goals_sum",
+    "a_st__lu_ppg_sum",
+    "d_st__back_to_back"
+   ]
+  },
+  "tuned_features": [
+   "d_A_all__I_F_xRebounds__l20",
+   "a_st__g_prev_started_yesterday",
+   "d_st__lu_goals_sum",
+   "d_pair_att_5on5_xGoals__szn"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 0.004518297659281167
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 250,
+     "learning_rate": 0.01951182174354803,
+     "num_leaves": 3,
+     "min_child_samples": 79,
+     "subsample": 0.5274826713745652,
+     "colsample_bytree": 0.7484230118724734,
+     "reg_lambda": 3.0370054472135397,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "full/3way": {
+  "seeds": {
+   "1": [
+    "h_sh__type_SLAP__l20",
+    "d_A_all__I_F_xRebounds__l20",
+    "d_venue_ga_szn",
+    "d_st__g_prev_started_yesterday",
+    "d_st__lu_goals_sum",
+    "d_pair_att_5on5_xGoals__szn"
+   ],
+   "2": [
+    "h_sh__type_SLAP__szn",
+    "a_A_sh__type_TIP__szn",
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "d_all__I_F_mediumDangerShots__szn",
+    "a_st__lu_ppg_sum",
+    "d_st__back_to_back"
+   ],
+   "3": [
+    "a_A_sh__type_TIP__szn",
+    "d_A_5on5__I_F_xPlayContinuedInZone__szn",
+    "d_5on5__xg_share__l5",
+    "d_back_to_back",
+    "d_venue_ga_szn",
+    "d_st__lu_ppg_sum"
+   ],
+   "4": [
+    "h_sh__type_SLAP__szn",
+    "a_A_all__I_F_rebounds__l10",
+    "d_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l10",
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "h_st__lu_goals_sum",
+    "a_st__lu_ppg_sum",
+    "d_st__back_to_back",
+    "d_pair_att_all_goals__szn"
+   ]
+  },
+  "tuned_features": [
+   "h_sh__type_SLAP__l20",
+   "d_A_all__I_F_xRebounds__l20",
+   "d_venue_ga_szn",
+   "d_st__g_prev_started_yesterday",
+   "d_st__lu_goals_sum",
+   "d_pair_att_5on5_xGoals__szn"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 0.008690703083182037
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 200,
+     "learning_rate": 0.012878338179884957,
+     "num_leaves": 5,
+     "min_child_samples": 112,
+     "subsample": 0.532350621310772,
+     "colsample_bytree": 0.4497720531495333,
+     "reg_lambda": 0.11628008193982627,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "full/team25": {
+  "seeds": {
+   "1": [
+    "a_A_5on5__I_F_xGoals__l20",
+    "d_A_x__bs_sog__szn",
+    "d_st__lu_ppg_sum",
+    "d_st__gf_weighted3y"
+   ],
+   "2": [
+    "a_A_5on5__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__l20",
+    "d_all__I_F_xGoals_with_earned_rebounds_scoreAdjusted__szn",
+    "d_st__lu_goals_sum"
+   ],
+   "3": [
+    "a_A_5on5__I_F_flurryAdjustedxGoals__l20",
+    "d_st__lu_top6f_ppg",
+    "d_pair_att_5on5_shotsOnGoal__szn"
+   ],
+   "4": [
+    "h_st__lu_sog_sum",
+    "a_A_5on5__I_F_flurryAdjustedxGoals__l20",
+    "d_all__I_F_mediumDangerxGoals__szn",
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds__szn"
+   ]
+  },
+  "tuned_features": [
+   "a_A_5on5__I_F_xGoals__l20",
+   "d_A_x__bs_sog__szn",
+   "d_st__lu_ppg_sum",
+   "d_st__gf_weighted3y"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.9885474403740906
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 150,
+     "learning_rate": 0.0464824704931345,
+     "num_leaves": 3,
+     "min_child_samples": 186,
+     "subsample": 0.6810521800489733,
+     "colsample_bytree": 0.5726369627592878,
+     "reg_lambda": 21.817145906614254,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "full/team35": {
+  "seeds": {
+   "1": [
+    "h_st__lu_goals_sum",
+    "h_pair_att_all_scoreAdjustedUnblockedShotAttempts__szn",
+    "a_all__xg_share__szn"
+   ],
+   "2": [
+    "h_pair_att_5on5_xGoals__szn",
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "d_all__I_F_xGoals_with_earned_rebounds__szn"
+   ],
+   "3": [
+    "h_pair_att_5on5_xGoals__szn",
+    "d_A_all__I_F_xGoals_with_earned_rebounds_scoreAdjusted__l20",
+    "d_st__lu_top6f_ppg"
+   ],
+   "4": [
+    "h_pair_att_all_scoreAdjustedUnblockedShotAttempts__szn",
+    "d_back_to_back",
+    "d_st__lu_top6f_ppg"
+   ]
+  },
+  "tuned_features": [
+   "h_st__lu_goals_sum",
+   "h_pair_att_all_scoreAdjustedUnblockedShotAttempts__szn",
+   "a_all__xg_share__szn"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 0.0032310747160949555
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 200,
+     "learning_rate": 0.012429214959437539,
+     "num_leaves": 3,
+     "min_child_samples": 176,
+     "subsample": 0.849937376868026,
+     "colsample_bytree": 0.879356162438986,
+     "reg_lambda": 8.757168403366434,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "full/dog15": {
+  "seeds": {
+   "1": [
+    "d_A_5on5__I_F_dZoneShiftEnds__l5",
+    "d_st__g_prev_started_yesterday",
+    "d_st__lu_ppg_sum",
+    "d_pair_att_all_xGoals__szn"
+   ],
+   "2": [
+    "d_st__lu_ppg_sum",
+    "d_st__back_to_back",
+    "d_pair_att_5on5_xGoals__szn"
+   ],
+   "3": [
+    "d_all__I_F_mediumDangerxGoals__szn",
+    "d_A_all__I_F_xPlayContinuedOutsideZone__szn",
+    "d_st__g_prev_started_yesterday",
+    "d_st__lu_sog_sum",
+    "d_st__elo"
+   ],
+   "4": [
+    "d_st__g_prev_started_yesterday",
+    "d_st__lu_top6f_ppg",
+    "d_pair_att_5on5_shotsOnGoal__szn"
+   ]
+  },
+  "tuned_features": [
+   "d_A_5on5__I_F_dZoneShiftEnds__l5",
+   "d_st__g_prev_started_yesterday",
+   "d_st__lu_ppg_sum",
+   "d_pair_att_all_xGoals__szn"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.973346750210113
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 100,
+     "learning_rate": 0.06260817202986048,
+     "num_leaves": 3,
+     "min_child_samples": 122,
+     "subsample": 0.7066570577078851,
+     "colsample_bytree": 0.41438258892311086,
+     "reg_lambda": 0.27100921710589293,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "early/2way": {
+  "seeds": {
+   "1": [
+    "a_back_to_back",
+    "d_all__I_F_mediumDangerShots__szn",
+    "d_A_5on5__I_F_xRebounds__szn",
+    "d_st__gf_weighted3y"
+   ],
+   "2": [
+    "a_back_to_back",
+    "d_A_all__I_F_xPlayContinuedOutsideZone__l20",
+    "d_5on5__xg_share__szn",
+    "d_st__gf_weighted3y"
+   ],
+   "3": [
+    "d_A_all__I_F_xOnGoal__szn",
+    "d_back_to_back",
+    "d_st__gf_weighted3y"
+   ],
+   "4": [
+    "d_A_5on5__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__l20",
+    "d_A_all__I_F_lowDangerxGoals__szn",
+    "d_st__back_to_back",
+    "d_st__gf_weighted3y"
+   ]
+  },
+  "tuned_features": [
+   "a_back_to_back",
+   "d_all__I_F_mediumDangerShots__szn",
+   "d_A_5on5__I_F_xRebounds__szn",
+   "d_st__gf_weighted3y"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.5570117741306595
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 100,
+     "learning_rate": 0.060431825694866374,
+     "num_leaves": 3,
+     "min_child_samples": 186,
+     "subsample": 0.6269548371510874,
+     "colsample_bytree": 0.5498436559922631,
+     "reg_lambda": 1.2678836530431552,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "early/3way": {
+  "seeds": {
+   "1": [
+    "h_sh__type_SLAP__l20",
+    "d_5on5__I_F_xGoals__l5",
+    "d_A_5on5__I_F_xRebounds__szn",
+    "d_venue_ga_l10",
+    "d_st__back_to_back",
+    "d_st__gf_weighted3y"
+   ],
+   "2": [
+    "a_A_all__I_F_reboundxGoals__l20",
+    "d_A_all__I_F_xPlayContinuedOutsideZone__l20",
+    "d_5on5__xg_share__szn",
+    "d_back_to_back",
+    "d_venue_ga_szn",
+    "d_st__elo"
+   ],
+   "3": [
+    "h_sh__type_SLAP__szn",
+    "a_reg_draw__szn",
+    "d_A_all__I_F_lowDangerxGoals__szn",
+    "d_5on5__xg_share__l20",
+    "d_st__back_to_back",
+    "d_st__gf_weighted3y"
+   ],
+   "4": [
+    "a_A_sh__gen_rebound__szn",
+    "d_A_5on5__I_F_xGoalsFromxReboundsOfShots__szn",
+    "d_st__back_to_back",
+    "d_st__gf_weighted3y",
+    "d_pair_att_all_scoreAdjustedUnblockedShotAttempts__l20"
+   ]
+  },
+  "tuned_features": [
+   "h_sh__type_SLAP__l20",
+   "d_5on5__I_F_xGoals__l5",
+   "d_A_5on5__I_F_xRebounds__szn",
+   "d_venue_ga_l10",
+   "d_st__back_to_back",
+   "d_st__gf_weighted3y"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.9746071179107787
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 450,
+     "learning_rate": 0.01115698626486879,
+     "num_leaves": 3,
+     "min_child_samples": 160,
+     "subsample": 0.8845252725548206,
+     "colsample_bytree": 0.9375279782351066,
+     "reg_lambda": 9.933541196977515,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "early/team25": {
+  "seeds": {
+   "1": [
+    "a_A_5on5__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__l20",
+    "d_st__gf_weighted3y",
+    "d_pair_att_5on5_xGoals__szn"
+   ],
+   "2": [
+    "h_pair_att_all_xGoals__szn",
+    "d_sh__goals__szn",
+    "d_all__corsi_share__l10",
+    "d_st__back_to_back"
+   ],
+   "3": [
+    "a_A_5on5__I_F_xGoals__l20",
+    "d_5on5__I_F_xGoals_with_earned_rebounds__szn",
+    "d_A_all__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__szn"
+   ],
+   "4": [
+    "a_A_5on5__I_F_flurryScoreVenueAdjustedxGoals__l20",
+    "d_5on5__xg_share__szn",
+    "d_back_to_back",
+    "d_st__gf_weighted3y"
+   ]
+  },
+  "tuned_features": [
+   "a_A_5on5__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__l20",
+   "d_st__gf_weighted3y",
+   "d_pair_att_5on5_xGoals__szn"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.996685986861393
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 200,
+     "learning_rate": 0.02532635839628208,
+     "num_leaves": 3,
+     "min_child_samples": 196,
+     "subsample": 0.619426998610975,
+     "colsample_bytree": 0.4495034384018971,
+     "reg_lambda": 0.12447526088510191,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "early/team35": {
+  "seeds": {
+   "1": [
+    "h_pair_att_all_xGoals__szn",
+    "d_back_to_back",
+    "d_st__elo"
+   ],
+   "2": [
+    "h_pair_att_all_xGoals__szn",
+    "d_st__elo"
+   ],
+   "3": [
+    "h_pair_att_5on5_xGoals__szn",
+    "d_back_to_back",
+    "d_st__elo"
+   ],
+   "4": [
+    "h_sh__dist_mean__szn",
+    "a_st__ga_weighted3y",
+    "d_back_to_back",
+    "d_pair_att_all_shotsOnGoal__szn"
+   ]
+  },
+  "tuned_features": [
+   "h_pair_att_all_xGoals__szn",
+   "d_back_to_back",
+   "d_st__elo"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 0.004863746793821742
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 350,
+     "learning_rate": 0.013659715778627764,
+     "num_leaves": 3,
+     "min_child_samples": 55,
+     "subsample": 0.7384707351019301,
+     "colsample_bytree": 0.865846958307212,
+     "reg_lambda": 1.90832067735171,
+     "subsample_freq": 1
+    }
+   }
+  }
+ },
+ "early/dog15": {
+  "seeds": {
+   "1": [
+    "h_5on5__corsi_share__szn",
+    "a_A_all__I_F_xPlayContinuedInZone__l10",
+    "d_back_to_back",
+    "d_st__elo"
+   ],
+   "2": [
+    "d_A_x__pbp_sog__l20",
+    "d_all__I_F_scoreAdjustedShotsAttempts__szn",
+    "d_szn_win_pct",
+    "d_st__back_to_back"
+   ],
+   "3": [
+    "d_A_all__I_F_shotAttempts__l20",
+    "d_5on5__I_F_xGoals_with_earned_rebounds_scoreFlurryAdjusted__szn",
+    "d_st__back_to_back",
+    "d_st__gf_home3y"
+   ],
+   "4": [
+    "d_A_x__pbp_p3_sog__l20",
+    "d_5on5__I_F_mediumDangerShots__szn",
+    "d_all__xg_share__szn",
+    "d_st__elo",
+    "d_st__back_to_back"
+   ]
+  },
+  "tuned_features": [
+   "h_5on5__corsi_share__szn",
+   "a_A_all__I_F_xPlayContinuedInZone__l10",
+   "d_back_to_back",
+   "d_st__elo"
+  ],
+  "models": {
+   "logit": {
+    "adopted": false,
+    "default": {
+     "C": 0.05
+    },
+    "tuned": {
+     "C": 1.9873466621467049
+    }
+   },
+   "lgbm": {
+    "adopted": true,
+    "default": {
+     "n_estimators": 300,
+     "learning_rate": 0.03,
+     "num_leaves": 7,
+     "min_child_samples": 60,
+     "subsample": 0.8,
+     "subsample_freq": 1,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 5.0
+    },
+    "tuned": {
+     "n_estimators": 350,
+     "learning_rate": 0.010104587610710956,
+     "num_leaves": 3,
+     "min_child_samples": 131,
+     "subsample": 0.5242740780201489,
+     "colsample_bytree": 0.9061050642508618,
+     "reg_lambda": 1.3488818736489672,
+     "subsample_freq": 1
+    }
+   }
+  }
+ }
+}
