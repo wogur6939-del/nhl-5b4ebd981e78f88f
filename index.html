@@ -66,6 +66,9 @@ summary::-webkit-details-marker{display:none}
 .chip.pick{background:var(--ink);color:var(--bg);font-weight:700}
 .chip.pick.hi{background:var(--hi);color:var(--surface)}
 .chip.warn{color:var(--warn)}
+.chip.ok{background:var(--ok);color:var(--bg);font-weight:700}
+.tb{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:38px;border-radius:50%;font-size:12px;font-weight:700;letter-spacing:-.02em;box-shadow:0 0 0 2px var(--surface),0 0 0 3px var(--line);margin:0 8px 0 0;vertical-align:middle}
+.tm.a .tb{margin:0 0 0 8px}
 .teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;gap:8px}
 .tm{font-weight:700;font-size:17px;min-width:0}
 .tm small{display:block;font-weight:400;font-size:12px;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -263,7 +266,12 @@ const SAMPLE_LOG={
   {gid:"g103",date:"2026-12-05",match:"STL @ DAL",mk:"t35",key:"home",label:"DAL 3.5 초과",stake:5000,odds:2.20},
   {gid:"g104",date:"2026-12-05",match:"VAN @ SEA",mk:"two",key:"away",label:"VAN 승",stake:10000,odds:2.05}
  ]};
-const NAME={ANA:"Anaheim",ARI:"Arizona",BOS:"Boston",BUF:"Buffalo",CAR:"Carolina",CBJ:"Columbus",CGY:"Calgary",CHI:"Chicago",COL:"Colorado",DAL:"Dallas",DET:"Detroit",EDM:"Edmonton",FLA:"Florida",LAK:"Los Angeles",MIN:"Minnesota",MTL:"Montréal",NJD:"New Jersey",NSH:"Nashville",NYI:"NY Islanders",NYR:"NY Rangers",OTT:"Ottawa",PHI:"Philadelphia",PIT:"Pittsburgh",SEA:"Seattle",SJS:"San Jose",STL:"St. Louis",TBL:"Tampa Bay",TOR:"Toronto",UTA:"Utah",VAN:"Vancouver",VGK:"Vegas",WPG:"Winnipeg",WSH:"Washington"};
+const NAME={"ANA":"애너하임","ARI":"애리조나","BOS":"보스턴","BUF":"버팔로","CAR":"캐롤라이나","CBJ":"콜럼버스","CGY":"캘거리","CHI":"시카고","COL":"콜로라도","DAL":"댈러스","DET":"디트로이트","EDM":"에드먼턴","FLA":"플로리다","LAK":"로스앤젤레스","MIN":"미네소타","MTL":"몬트리올","NJD":"뉴저지","NSH":"내슈빌","NYI":"뉴욕 아일랜더스","NYR":"뉴욕 레인저스","OTT":"오타와","PHI":"필라델피아","PIT":"피츠버그","SEA":"시애틀","SJS":"새너제이","STL":"세인트루이스","TBL":"탬파베이","TOR":"토론토","UTA":"유타","VAN":"밴쿠버","VGK":"베이거스","WPG":"위니펙","WSH":"워싱턴"};
+const TCOL={"ANA":["#F47A38","#111"],"ARI":["#8C2633","#fff"],"BOS":["#FFB81C","#111"],"BUF":["#003087","#fff"],"CAR":["#CC0000","#fff"],"CBJ":["#002654","#fff"],"CGY":["#D2001C","#fff"],"CHI":["#CF0A2C","#fff"],"COL":["#6F263D","#fff"],"DAL":["#006847","#fff"],"DET":["#CE1126","#fff"],"EDM":["#FF4C00","#fff"],"FLA":["#C8102E","#fff"],"LAK":["#111111","#fff"],"MIN":["#154734","#fff"],"MTL":["#AF1E2D","#fff"],"NJD":["#CE1126","#fff"],"NSH":["#FFB81C","#111"],"NYI":["#00539B","#fff"],"NYR":["#0038A8","#fff"],"OTT":["#C52032","#fff"],"PHI":["#F74902","#fff"],"PIT":["#FCB514","#111"],"SEA":["#001628","#99D9D9"],"SJS":["#006D75","#fff"],"STL":["#002F87","#fff"],"TBL":["#002868","#fff"],"TOR":["#00205B","#fff"],"UTA":["#6CACE4","#111"],"VAN":["#00205B","#fff"],"VGK":["#B4975A","#111"],"WPG":["#041E42","#fff"],"WSH":["#C8102E","#fff"]};
+function TB(c){const k=TCOL[c]||["#51607a","#fff"];return '<span class="tb" style="background:'+k[0]+';color:'+k[1]+'">'+c+'</span>'}
+function lineupChip(g,F){if(F)return el("span","chip ok","✓ 라인업 확정");
+  const t=new Date(new Date(g.start_kst).getTime()-90*60000);
+  return el("span","chip warn","라인업 확정 예상 "+kst(t.toISOString(),{hour:"2-digit",minute:"2-digit",hour12:false})+"경")}
 const METRICS={
   lift:{label:"기준선 대비",val:s=>s.hit-s.base,fmt:v=>"+"+(v*100).toFixed(1)+"%p",max:.06,desc:"전체 적중률에서 기준선(항상 많은 쪽만 찍었을 때)을 뺀 값. 모델이 실제로 더한 몫입니다."},
   hit:{label:"전체 적중률",val:s=>s.hit,fmt:v=>(v*100).toFixed(1)+"%",max:1,desc:"시험 경기 전체에서 맞힌 비율. 기준선이 높은 시장은 숫자가 크게 나옵니다."},
@@ -367,7 +375,7 @@ function updateBadges(){
 }
 function stateChip(c,g){
   const x=liveOf(g);
-  c.textContent=isLive(x)?"Live":isFinal(x)?"Final":"경기 전";
+  c.textContent=isLive(x)?"진행 중":isFinal(x)?"종료":"경기 전";
   c.className="chip stc"+(isLive(x)?" pick":"");
 }
 function updateLiveUI(){
@@ -415,6 +423,7 @@ function dogOd(g,E){const d=g.odds&&g.odds.dog;if(!d)return null;if(d.odds!=null
   const v=E&&E.dog&&E.dog.team===g.home?d.home:d.away;return v!=null?v:null}
 function extraOdds(g){const o=g.odds;if(!o)return "";const a=[];
   if(o.dog&&(o.dog.home!=null||o.dog.away!=null)){const p=[];if(o.dog.home!=null)p.push(g.home+" +1.5 "+o.dog.home.toFixed(2));if(o.dog.away!=null)p.push(g.away+" +1.5 "+o.dog.away.toFixed(2));a.push("핸디캡 "+p.join(" / "))}
+  if(o.tt){const p=[];["home","away"].forEach(k=>{const t=o.tt[k];if(t&&t.over!=null)p.push((k==="home"?g.home:g.away)+" "+t.line+" 오버 "+t.over.toFixed(2))});if(p.length)a.push("팀 득점 "+p.join(" / "))}
   if(o.total&&o.total.over!=null)a.push("경기 총득점 "+o.total.line+" 오버 "+o.total.over.toFixed(2)+" / 언더 "+o.total.under.toFixed(2));
   return a.join(" · ")}
 
@@ -423,11 +432,11 @@ function plainCard(g){
   const s=el("summary"),top=el("div","top");
   top.append(el("span",null,kst(g.start_kst,{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" (한국시간)"));
   const chips=el("div","chips"),sc=el("span","chip stc");stateChip(sc,g);
-  chips.append(el("span","chip warn","예측 준비 중"),sc);
+  chips.append(el("span","chip warn","예측 준비 중"),lineupChip(g,null),sc);
   if(g.odds)chips.append(el("span","chip","배당 "+hm(g.odds.t)));
   top.append(chips);
   const teams=el("div","teams");
-  teams.append(el("div","tm",g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
+  teams.append(el("div","tm",TB(g.home)+g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+TB(g.away)+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
   s.append(top,teams);
   if(O){const n=el("div","teams");n.append(el("div","pc h",O.home.toFixed(2)),el("div","vs","승패 배당"),el("div","pc a",O.away.toFixed(2)));n.lastChild.style.textAlign="right";s.append(n)}
   {const x=extraOdds(g);if(x)s.append(el("div","sub",x))}
@@ -444,14 +453,14 @@ function gameCard(g,tops){
   const s=el("summary"),top=el("div","top");
   top.append(el("span",null,kst(g.start_kst,{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" (한국시간)"));
   const chips=el("div","chips");
-  chips.append(el("span","chip"+(F?"":" warn"),F?"라인업 확정":"라인업 예상"));
+  chips.append(lineupChip(g,F));
   {const sc=el("span","chip stc");stateChip(sc,g);chips.append(sc)}
   if(g.odds)chips.append(el("span","chip","배당 "+hm(g.odds.t)));
   ((g.full?g.full.picks:g.picks)||[]).forEach(p=>{const t=tops.get(p.mk);chips.append(el("span","chip pick"+(t?" hi":""),(t?ICON("snow")+" ":"")+p.label))});
   chips.append(el("span","mine-chips"));
   top.append(chips);
   const teams=el("div","teams");
-  teams.append(el("div","tm",g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
+  teams.append(el("div","tm",TB(g.home)+g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+TB(g.away)+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
   const nums=el("div","teams");
   nums.append(el("div","pc h",pct(ph)),el("div","vs","승리 확률"),el("div","pc a",pct(pa)));nums.lastChild.style.textAlign="right";
   const bar=el("div","bar");bar.innerHTML='<i class="h" style="width:'+(ph*100)+'%"></i><i class="a" style="width:'+(pa*100)+'%"></i>';
@@ -555,7 +564,7 @@ function render(){
     "<p>배당은 무료 배당 서비스에서 받아 옵니다. 승패(2way)는 The Odds API의 무료 한도로 받을 수 있습니다. 약팀 +1.5는 퍽라인(±1.5) 시장과 대응하지만, 약팀이 시장의 인기 팀이면 대체 라인이 필요합니다. 정규시간 3way와 팀 득점은 SportsGameOdds가 시장 목록에 올려 두었으나, 무료 한도에서 실제로 내려오는지는 키로 직접 불러 봐야 알 수 있습니다. 배당을 받지 못한 시장은 '배당 없음'으로 표시합니다.</p>"+
     "<h2>"+ICON("snow")+"내 기록 보관</h2><p>기본은 이 폰의 브라우저 저장입니다. 기록 탭 아래에서 GitHub 저장소에 자동 저장하도록 연결할 수 있고, JSON이나 CSV로 복사해 둘 수도 있습니다.</p><h2>"+ICON("snow")+"갱신 시각과 상태</h2><p>상단 배지에 마지막 업데이트 시각, 배당 갱신 시각, 라인업 확정 경기 수, 진행·종료 경기 수가 보입니다. 3시간 넘게 갱신이 없으면 '업데이트 지연'으로 바뀌고 이전 데이터를 그대로 보여 줍니다. 새 데이터를 받지 못한 날에도 기존 화면을 지우지 않는 것이 원칙입니다.</p><h2>"+ICON("snow")+"정직하게</h2><p>25-26 시즌부터 26-27 현재까지 1,786경기 시험은 기준선보다 낫다는 기준을 통과했습니다. 그러나 같은 시기 마감 배당 829경기와 비교한 승패 예측은 시장과 구별되지 않았습니다. 시장보다 낫다는 증거는 아직 없습니다.</p>"+
     "<h2>"+ICON("snow")+"기록 탭과 내 픽</h2><p>오늘 경기 카드를 펼쳐 마음에 드는 줄을 누르면 내 픽으로 저장됩니다. 저장은 이 폰의 브라우저에만 되며, 사파리 데이터를 지우면 사라집니다. 경기가 끝나면 AI 픽과 내 픽의 적중, 승률 차이를 날짜별로 보여 줍니다. 기록이 쌓여야 실제 우위가 있는지 알 수 있습니다.</p>"+
-    "<h2>"+ICON("snow")+"라인업 확정 전과 후</h2><p>아침에는 라인업이 확정되지 않아 선발 정보 없이 계산한 약한 모델을 씁니다. 경기 1시간 전쯤 라인업이 확정되면 선발 정보를 넣은 전체 모델 예측을 추가해 두 값을 나란히 보여 줍니다. 두 모델의 시험 성적은 거의 비슷했습니다.</p>";
+    "<h2>"+ICON("snow")+"라인업 확정 전과 후</h2><p>아침에는 라인업이 확정되지 않아 선발 정보 없이 계산한 약한 모델을 씁니다. 보통 경기 1~2시간 전에 라인업이 확정됩니다. 카드에는 '라인업 확정 예상 시각'(경기 90분 전, 한국시간)이 보이고, 확정되면 초록색 '✓ 라인업 확정'으로 바뀝니다. 확정되면 선발 정보를 넣은 전체 모델 예측을 추가해 두 값을 나란히 보여 줍니다. 화면의 모든 시각은 한국시간이고, 상단 '미국 12/6 경기일'은 NHL이 부르는 경기 날짜입니다. 두 모델의 시험 성적은 거의 비슷했습니다.</p>";
     m.append(n);
   }
 }
@@ -768,7 +777,8 @@ async function load(){
     today=await a.json();const hs=await b.json();log=hs.log;if(hs.market_stats)today.market_stats=hs.market_stats;
   }catch(e){today=SAMPLE_TODAY;log=SAMPLE_LOG;isSample=true}
   $("#sample").hidden=!isSample;
-  $("#date").textContent=today.date+" 경기일";
+  {const gs=(today.games||[]).map(g=>g.start_kst).filter(Boolean).sort(),md=x=>kst(x,{month:"numeric",day:"numeric"}),hh=x=>kst(x,{hour:"2-digit",minute:"2-digit",hour12:false}),u=today.date.split("-");
+    $("#date").textContent="미국 "+(+u[1])+"/"+(+u[2])+" 경기일"+(gs.length?" · 한국시간 "+md(gs[0])+" "+hh(gs[0])+(gs.length>1?" ~ "+(md(gs[gs.length-1])!==md(gs[0])?md(gs[gs.length-1])+" ":"")+hh(gs[gs.length-1]):"")+" 시작":"")}
   $("#upd").textContent="갱신 "+kst(today.generated_at,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
   $("#model").textContent=today.model.name;
   render();
