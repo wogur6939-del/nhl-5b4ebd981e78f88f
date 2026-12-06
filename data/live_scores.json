@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:55:04+09:00",
+ "generated_at": "2026-12-07T07:18:36+09:00",
  "games": [
   {
    "id": 2026020476,
@@ -11,7 +11,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -20,16 +20,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "07:31",
+    "secondsRemaining": 451,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020477,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "startTimeUTC": "2026-12-06T22:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
@@ -39,9 +39,18 @@
     "abbrev": "STL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "14:04",
+    "secondsRemaining": 844,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
