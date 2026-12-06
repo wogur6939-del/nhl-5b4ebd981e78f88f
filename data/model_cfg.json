@@ -31,5 +31,34 @@
    "kind": "lgbm_tuned"
   }
  },
- "_note": "라인업 확정 전(early) 패턴: 26-27 적중률이 가장 높았던 재현 가능한 패턴. 확정 후(full) 패턴은 라인업·골리 지표를 클라우드에서 계산하게 된 뒤 추가"
+ "_note": "라인업 확정 전(early) 패턴: 26-27 적중률이 가장 높았던 재현 가능한 패턴. 확정 후(full) 패턴: 라인업 지표를 쓰는 패턴 중 같은 방식으로 고른 것. 경기 시작 7시간 전부터 기자 라인업 또는 NHL 공식 명단으로 계산한다.",
+ "full": {
+  "2way": {
+   "kind": "lgbm_default",
+   "seeds": [
+    "1"
+   ]
+  },
+  "3way": {
+   "kind": "lgbm_default",
+   "seeds": [
+    "1"
+   ]
+  },
+  "team25": {
+   "kind": "lgbm_default",
+   "seeds": [
+    "1"
+   ]
+  },
+  "team35": {
+   "kind": "logit",
+   "seeds": [
+    "2"
+   ]
+  },
+  "dog15": {
+   "kind": "lgbm_tuned"
+  }
+ }
 }
