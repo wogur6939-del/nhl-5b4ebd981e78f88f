@@ -1,40 +1,11 @@
 {
- "at": "2026-12-07T09:10:16+09:00",
+ "at": "2026-12-07T10:27:35+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
   "games": 0,
   "stopped": null
  },
- "dfo": {
-  "ANA": {
-   "ok": true,
-   "src": "Derek Lee",
-   "at": "2026-12-05T20:52:06.322Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Last Game (2026-12-05)",
-   "at": "2026-12-06T14:18:27.788Z",
-   "matched": false,
-   "bad": []
-  },
-  "SEA": {
-   "ok": true,
-   "src": "Seattle Kraken",
-   "at": "2026-12-05T02:58:07.702Z",
-   "matched": true,
-   "bad": []
-  },
-  "BUF": {
-   "ok": true,
-   "src": "Matthew Fairburn",
-   "at": "2026-12-05T01:45:46.232Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }

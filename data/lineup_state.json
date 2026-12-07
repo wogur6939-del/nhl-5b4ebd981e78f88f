@@ -14,7 +14,7 @@
    "home": "STL",
    "away": "NSH",
    "start": "2026-12-06T22:00:00Z",
-   "state": "LIVE"
+   "state": "OFF"
   },
   "2026020478": {
    "id": 2026020478,
@@ -362,7 +362,7 @@
    "home": "ANA",
    "away": "WPG",
    "start": "2026-12-07T01:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
@@ -531,7 +531,7 @@
    "home": "SEA",
    "away": "BUF",
    "start": "2026-12-07T01:00:00Z",
-   "state": "FUT",
+   "state": "LIVE",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
