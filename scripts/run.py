@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as C
 import predict as P
 import board as B
+import bet_engine as BE
 
 SCHED = "https://api-web.nhle.com/v1/schedule/%s"
 SCORE = "https://api-web.nhle.com/v1/score/%s"
@@ -361,6 +362,16 @@ def board_update(pred, hist, scores_now, day, now, changed, log):
         store["generated_at"] = iso
         C.write_json_safe("ai_picks.json", store)
         log.append("경기별 픽 갱신")
+    # AI 묶음 베팅(가상 자금): 정산 + 첫 경기 60분 전에 그 날 베팅 결정
+    bm = C.read_json("bet_model.json")
+    if bm:
+        try:
+            ch2, led = BE.step(pred, hist, now.astimezone(C.KST), bm, C.read_json("bet_ledger.json"), C.get_json, log)
+            if ch2:
+                led["generated_at"] = iso
+                C.write_json_safe("bet_ledger.json", led)
+        except Exception as e:  # noqa
+            log.append("AI 베팅 건너뜀: %r" % (e,))
 
 
 # ---------- 메인 ----------
