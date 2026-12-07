@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-08T03:09:00+09:00",
+ "generated_at": "2026-12-08T04:34:22+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -26,7 +26,7 @@
    "key": "dog",
    "label": "CBJ +1.5",
    "p": 0.6267,
-   "pct": 0.4218,
+   "pct": 0.4207,
    "top": false,
    "basis": "percentile",
    "variant": "full",
@@ -38,18 +38,18 @@
   "2026020484": {
    "gid": "2026020484",
    "match": "NJD @ NYR",
-   "mk": "three",
+   "mk": "two",
    "key": "away",
-   "label": "NJD 정규승",
-   "p": 0.4993,
-   "pct": 0.5302,
+   "label": "NJD 승",
+   "p": 0.6263,
+   "pct": 0.6115,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-08",
    "start": "2026-12-08T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.65
   },
   "2026020485": {
    "gid": "2026020485",

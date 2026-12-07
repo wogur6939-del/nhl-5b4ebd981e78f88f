@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:36:31+09:00",
+ "generated_at": "2026-12-08T04:34:22+09:00",
  "games": [
   {
    "id": 2026020482,
@@ -8,22 +8,22 @@
    "startTimeUTC": "2026-12-07T18:00:00Z",
    "awayTeam": {
     "abbrev": "COL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NYI",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:16",
-    "secondsRemaining": 316,
-    "running": false,
+    "timeRemaining": "05:14",
+    "secondsRemaining": 314,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
