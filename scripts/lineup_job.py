@@ -1,4 +1,5 @@
-"""10분마다 실행(lineup.yml). 라인업 확정 후 모델(full)을 클라우드에서 계산한다.
+"""lineup.yml 에서 실행. 라인업 확정 후 모델(full)을 클라우드에서 계산한다.
+ run     : 경기 시작 7시간 전 이후에 걸린 경기가 있으면 3분마다 반복(최대 48분, 끝나면 다시 이어서 실행 요청). 없으면 한 번만 보고 끝.
  collect : (표준 라이브러리만) 선수 이력 따라잡기 -> 오늘·내일·모레 경기의 명단 수집 -> 바뀐 경기가 있으면 need=true
  predict : (pandas 등 설치 후) 바뀐 경기만 새 명단으로 라인업 지표를 다시 계산해 확률·픽을 data/full_preds.json 에 쓴다
 
@@ -7,7 +8,7 @@
  - 두 팀 모두 공식 명단 또는 기자 라인업이면 확정, 한 팀이라도 직전 경기 명단이면 예상.
  - 명단이 바뀌면(기자 -> 공식, 기자 수정 등) 그 명단으로 지표를 다시 계산해 곧바로 바꾼다. 경기가 시작되면 멈춘다.
 실패해도 기존 파일은 그대로 둔다."""
-import os, sys, json, time, hashlib, datetime as dt
+import os, sys, json, time, hashlib, subprocess, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import common as C, lineup_live as L
 
@@ -270,6 +271,101 @@ def predict(now):
     return 0
 
 
+# ---------------------------------------------------------------- 연속 실행 (GitHub 예약 실행은 1시간에 한 번꼴로 밀리므로, 경기 시간대에는 한 번 켜서 몇 분 간격으로 계속 확인한다)
+LOOP_MIN = 48            # 한 번 켜서 최대 48분 동안 반복
+LOOP_EVERY = 180         # 반복 간격(초)
+
+
+def active(state, now):
+    """확정 시간대(시작 7시간 전 ~ 시작) 안에 있는 시작 전 경기가 있나"""
+    for e in state.get("games", {}).values():
+        if e.get("state") in ("FUT", "PRE"):
+            m = (C.parse_utc(e["start"]) - now).total_seconds() / 60
+            if -5 <= m <= (CONFIRM_H + 0.5) * 60:
+                return True
+    return False
+
+
+def ensure_deps():
+    try:
+        import pandas, numpy, sklearn, lightgbm  # noqa
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pandas", "numpy", "scikit-learn", "lightgbm"], check=True)
+
+
+def sh(*cmd):
+    return subprocess.run(cmd, cwd=os.path.dirname(C.DATA), capture_output=True, text=True)
+
+
+def push(msg):
+    """data 아래 바뀐 파일을 저장소에 올린다 (Actions 안에서만). 올렸으면 True."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return False
+    sh("git", "config", "user.name", "nhl-bot"); sh("git", "config", "user.email", "nhl-bot@users.noreply.github.com")
+    sh("git", "add", "data")
+    if sh("git", "diff", "--cached", "--quiet").returncode == 0:
+        return False
+    sh("git", "commit", "-m", msg)
+    for _ in range(4):
+        if sh("git", "pull", "--rebase").returncode == 0 and sh("git", "push").returncode == 0:
+            return True
+        time.sleep(7)
+    print("저장소에 올리지 못함"); return False
+
+
+def dispatch(workflow):
+    if os.environ.get("GITHUB_ACTIONS"):
+        r = sh("gh", "workflow", "run", workflow, "--ref", "main")
+        print("실행 요청", workflow, "->", r.returncode, (r.stderr or "")[:120])
+
+
+def watched():
+    """페이지에 보이는 값이 바뀌는지 보기 위한 요약: (경기, 확정 여부, 출처, 명단 서명)"""
+    fp = (C.read_json("full_preds.json") or {}).get("games") or {}
+    return json.dumps({k: [v.get("confirmed"), v.get("src"), v.get("sig")] for k, v in fp.items() if v.get("confirmed")}, sort_keys=True)
+
+
+def sync():
+    """다른 워크플로가 올린 최신 파일을 받아온다 (Actions 안에서만)"""
+    if os.environ.get("GITHUB_ACTIONS"):
+        sh("git", "pull", "--rebase", "--autostash", "-q")
+
+
+def run_loop():
+    t0 = time.time()
+    last_seen = watched()
+    fails = 0
+    first = True
+    while True:
+        now = dt.datetime.now(C.UTC)
+        try:
+            if not first:
+                sync()
+            first = False
+            todo, status = collect(now)
+            for er in status["errors"]:
+                print("주의:", er)
+            if todo:
+                ensure_deps()
+                predict(now)
+            push("lineup update")
+            w = watched()
+            if w != last_seen:                  # 확정 경기가 생기거나 명단이 바뀜 -> 페이지 파일도 곧바로 갱신
+                dispatch("update.yml"); last_seen = w
+            fails = 0
+        except Exception as e:  # noqa
+            fails += 1
+            print("반복 중 오류(%d회째):" % fails, repr(e))
+            if fails >= 3:
+                print("연속 오류로 종료"); return 1
+        state = C.read_json("lineup_state.json") or {"games": {}}
+        if not active(state, dt.datetime.now(C.UTC)):
+            print("확정 시간대 경기 없음 -> 종료"); return 0
+        if time.time() - t0 > LOOP_MIN * 60:
+            print("시간 제한 -> 다음 실행을 이어서 요청"); dispatch("lineup.yml"); return 0
+        time.sleep(LOOP_EVERY)
+
+
 def main(argv):
     now = dt.datetime.now(C.UTC)
     mode = argv[1] if len(argv) > 1 else "collect"
@@ -283,6 +379,8 @@ def main(argv):
             with open(out, "a") as f:
                 f.write("need=%s\n" % ("true" if todo else "false"))
         return 0
+    if mode == "run":
+        return run_loop()
     return predict(now)
 
 
