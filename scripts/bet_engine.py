@@ -26,6 +26,21 @@ def mlp_prob(m, x):
 def plan_day(legs, bank, P):
     """legs: [{gid, q, o, ...}]  bank: 현재 잔액. 반환: [{legs:[...], q, o, stake}]
     P: kf(켈리 비율), edge(최소 기대수익), L(최대 묶음 수), cap(하루 최대 비율), top(조합 후보 수), unit(금액 단위)"""
+    if P.get("mode") == "fixed_k":
+        # 하루 1건: 기대값 상위 top 개 후보로 만든 k폴더 조합 중 AI 기대값이 가장 높은 것, 고정 금액(잔액이 모자라면 쉼)
+        if bank < P["stake"]:
+            return []
+        L = sorted(legs, key=lambda l: l["q"] * l["o"], reverse=True)[:P["top"]]
+        best = None
+        for c in itertools.combinations(L, P["k"]):
+            if len({l["gid"] for l in c}) < P["k"]:
+                continue
+            q = math.prod(l["q"] for l in c); o = math.prod(l["o"] for l in c)
+            if best is None or q * o > best[1] * best[2]:
+                best = (list(c), q, o)
+        if not best or best[1] * best[2] - 1 <= P.get("edge", 0):
+            return []
+        return [{"legs": best[0], "q": best[1], "o": best[2], "stake": P["stake"]}]
     if bank < P["unit"]:
         return []
     good = [l for l in legs if l["q"] * l["o"] - 1 >= P["edge"]]
