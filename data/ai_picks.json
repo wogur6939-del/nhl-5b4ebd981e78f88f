@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-08T06:00:20+09:00",
+ "generated_at": "2026-12-08T07:24:05+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -167,12 +167,12 @@
   "2026020491": {
    "gid": "2026020491",
    "match": "COL @ STL",
-   "mk": "dog",
-   "key": "dog",
-   "label": "STL +1.5",
-   "p": 0.6748,
-   "pct": 0.8225,
-   "top": true,
+   "mk": "two",
+   "key": "away",
+   "label": "COL 승",
+   "p": 0.6111,
+   "pct": 0.5949,
+   "top": false,
    "basis": "percentile",
    "variant": "early",
    "kd": "2026-12-09",
