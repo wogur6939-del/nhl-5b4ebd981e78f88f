@@ -221,10 +221,17 @@ def consensus(ev):
 
 
 def odds_due(state, first_start, now):
-    """하루 1번. 첫 경기 3시간 전부터(놓쳤으면 그 뒤 처음 실행 때) 한 번만 받는다."""
-    if state["odds_calls"]:
-        return False
-    return now >= first_start - 180 * MIN
+    """하루 2번(호출 한도 때문에 더 늘리지 않는다).
+    "roll": 일자가 바뀐 뒤 첫 업데이트 때 기본 배당만(내일·모레 경기 배당이 올라와 있으면 같이 들어옴).
+    "pre" : 그 날 첫 경기 4시간 전부터(놓쳤으면 그 뒤 처음 실행 때) 기본 배당 + 오늘 경기 팀 득점 배당.
+    이미 받았거나 해당 없으면 None. pre 를 받으면 roll 도 받은 것으로 친다."""
+    if state.get("odds_pre"):
+        return None
+    if now >= first_start - 240 * MIN:
+        return "pre"
+    if state.get("odds_roll") or state.get("odds_calls"):   # 옛 형식(하루 1번)으로 받아 둔 날도 roll 로 친다
+        return None
+    return "roll"
 
 
 def team_totals(ev):
@@ -258,7 +265,8 @@ def tt_slot(tt, line):
     return r if any(v is not None for v in r.values()) else None
 
 
-def fetch_odds(pred, state, now, key):
+def fetch_odds(pred, state, now, key, kind="pre"):
+    """kind="roll": 기본 배당만(3). kind="pre": 기본 배당(3) + 오늘 경기 팀 득점 배당(경기당 1)."""
     j, hdr = C.get_json(ODDS % key)
     left = hdr.get("x-requests-remaining")
     if left is not None:
@@ -291,7 +299,12 @@ def fetch_odds(pred, state, now, key):
             g["odds"] = {"book": "평균 %d곳" % two[2], "t": t, "two": {"home": two[0], "away": two[1]},
                          "three": None, "t25": None, "t35": None, "dog": c["dog"], "total": c["total"]}
             n += 1
-    state["odds_calls"].append(now.astimezone(C.UTC).isoformat(timespec="seconds"))
+    stamp = now.astimezone(C.UTC).isoformat(timespec="seconds")
+    state["odds_calls"].append(stamp)
+    state["odds_roll"] = state.get("odds_roll") or stamp      # pre 를 먼저 받았으면 roll 은 건너뛴 것
+    if kind != "pre":
+        return n
+    state["odds_pre"] = stamp
     # 팀 득점 배당: 경기별 호출(경기당 1칸). 아직 시작 안 한 경기만, 한도가 50 아래로 내려가면 멈춘다.
     todo = [(g, found[g["id"]]) for g in pred["games"]
             if g["id"] in found and g["date"] == pred["date"] and found[g["id"]].get("id")
@@ -433,11 +446,12 @@ def main(now=None, key=None):
                 log.append("점수 %d경기 갱신" % len(sc))
         # 배당
         ql = state.get("quota_left")
-        if key and now < last and odds_due(state, first, now) and not (ql is not None and ql < 50):
+        kind = odds_due(state, first, now) if key and now < last else None
+        if kind and not (ql is not None and ql < 50):
             try:
-                n = fetch_odds(pred, state, now, key)
+                n = fetch_odds(pred, state, now, key, kind)
                 changed["pred"] = True
-                log.append("배당 %d경기 갱신 (남은 한도 %s)" % (n, state.get("quota_left")))
+                log.append("배당 %d경기 갱신 (%s, 남은 한도 %s)" % (n, "일자 변경 후" if kind == "roll" else "첫 경기 4시간 전", state.get("quota_left")))
             except Exception as e:  # noqa
                 log.append("배당 실패(기존 값 유지): %s" % e)
         if state.get("quota_left") is not None:
