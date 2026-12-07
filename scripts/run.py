@@ -325,7 +325,7 @@ def fetch_odds(pred, state, now, key):
 
 # ---------- 순위 · 휴식일 · 하루 1픽 ----------
 def board_update(pred, hist, scores_now, day, now, changed, log):
-    """results.json·기록·방금 받은 점수로 순위(standings.json), 휴식일(경기별 rest), 하루 1픽(ai_daily.json), 기록의 점수 칸을 갱신한다."""
+    """results.json·기록·방금 받은 점수로 순위(standings.json), 휴식일(경기별 rest), 경기별 AI 픽(ai_picks.json), 기록의 점수 칸을 갱신한다."""
     results = C.read_json("results.json") or []
     if B.backfill_history(hist, results, C.read_json("model_preds.json")):
         changed["history"] = True
@@ -339,15 +339,15 @@ def board_update(pred, hist, scores_now, day, now, changed, log):
             log.append("순위 갱신(끝난 경기 %d)" % len(finals))
     if B.attach_rest(pred["games"], finals):
         changed["pred"] = True
-    daily = C.read_json("ai_daily.json") or {"generated_at": None, "days": {}}
+    store = C.read_json("ai_picks.json") or {"v": 2, "generated_at": None, "games": {}}
     qe = (C.read_json("qs_early.json") or {}).get("qs")
     qf = (C.read_json("qs_full.json") or {}).get("qs")
-    ch = B.update_daily(daily, pred["games"], now, qe, qf, pick_odds)
-    ch = B.settle_daily(daily, hist) or ch
+    ch = B.update_picks(store, pred["games"], now, qe, qf, pick_odds)
+    ch = B.settle_picks(store, hist) or ch
     if ch:
-        daily["generated_at"] = iso
-        C.write_json_safe("ai_daily.json", daily)
-        log.append("하루 1픽 갱신")
+        store["generated_at"] = iso
+        C.write_json_safe("ai_picks.json", store)
+        log.append("경기별 픽 갱신")
 
 
 # ---------- 메인 ----------

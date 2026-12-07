@@ -2,7 +2,7 @@
  - 끝난 정규시즌 경기 = results.json(3시간마다 갱신) + 기록(history_stats.json)에 들어간 끝난 경기 + 지금 받은 점수 (id 로 중복 제거)
  - 순위: 승점 -> 승점률 -> ROW(연장 이전 승 + 연장 승) -> 득실차 순. 지역(디비전)별과 전체.
  - 휴식일: 각 경기의 팀별 '직전 경기 이후 쉰 날 수'. 어제 경기가 있으면 B2B, 사흘 연속이면 B2B2B.
- - 하루 1픽: 그날(한국 날짜) 경기들의 AI 픽 중, 그 시장의 시험 분포에서 가장 높은 곳에 있는 것. 하루의 첫 경기가 시작되면 고정한다.
+ - 경기당 AI 픽 1개: 그 경기의 시장별 후보 중, 그 시장의 시험 분포에서 가장 높은 곳에 있는 것. 그 경기가 시작되면 고정한다. 강팀 팀득점 2.5 오버는 후보에서 뺀다.
 계산이 실패해도 run.py 가 기존 파일을 그대로 두도록, 여기서는 순수 함수만 둔다."""
 import bisect, datetime as dt
 
@@ -183,7 +183,7 @@ def backfill_history(hist, results, model_preds=None):
     return changed
 
 
-# ---------------------------------------------------------------- 하루 1픽
+# ---------------------------------------------------------------- 경기당 1픽
 def percentile(score, qs):
     """score 가 시험 분포 격자(qs, 작은 값부터 201개)에서 몇 % 지점인가 (0~1). 분포 맨 위를 넘으면 1.0."""
     if not qs:
@@ -214,27 +214,47 @@ def pick_score(m, mk, key):
     return p, p
 
 
-def candidates(g, qs_early, qs_full):
-    """한 경기의 AI 픽 목록 -> 순위 매길 후보들. 확정 후 모델 픽이 있으면 그것(경기 카드에 보이는 픽과 같다)."""
+def all_candidates(g, qs_early, qs_full):
+    """한 경기에서 AI 가 고를 수 있는 픽 전부(확정 후 모델이 있으면 그 값). 경기당 1픽을 정하려고 모든 시장의 '우리가 내는 방향' 하나씩을 모은다.
+    - 승패: 이길 확률이 높은 쪽만.  정규시간: 가장 확률이 높은 칸만.  팀 득점: 팀별 '오버'만(언더는 시장에 없다), 그것도 확률이 50% 를 넘을 때만.
+    - 막는 것: 강팀(승리 확률이 높은 쪽)의 팀 득점 2.5 오버 -> 확률이 원래 높아 기준점이 안 나온다.
+      (약팀 3.5 언더는 후보에 아예 없다. 나중에 언더를 넣더라도 여기서 약팀 3.5 언더를 빼야 한다.)"""
     full = g.get("full")
     if full and full.get("m"):
         m, picks, var, qs = full["m"], full.get("picks") or [], "full", qs_full
     else:
         m, picks, var, qs = g.get("m"), g.get("picks") or [], "early", qs_early
-    out = []
     if not m:
-        return out
-    for p in picks:
+        return []
+    h, a = g["home"], g["away"]
+    official = {(p["mk"], p["key"]) for p in picks}           # 모델이 '확신 상위 20%'로 낸 픽
+    ph = m["two"]["p_home"]
+    strong = "home" if ph >= .5 else "away"
+    raw = [("two", strong, (h if strong == "home" else a) + " 승")]
+    th = m.get("three")
+    if th:
+        j = max(range(3), key=lambda i: th[i])
+        raw.append(("three", ["home", "draw", "away"][j], [h + " 정규승", "무승부", a + " 정규승"][j]))
+    for side, tm in (("home", h), ("away", a)):
+        if m.get("t25") and side != strong and m["t25"][side] > .5:      # 모델의 공식 픽 규칙과 같다: 오버는 확률이 50% 를 넘을 때만
+            raw.append(("t25", side, "%s 2.5 초과" % tm))
+        if m.get("t35") and m["t35"][side] > .5:
+            raw.append(("t35", side, "%s 3.5 초과" % tm))
+    if m.get("dog"):
+        raw.append(("dog", "dog", "%s +1.5" % m["dog"]["team"]))
+    out = []
+    for mk, key, label in raw:
         try:
-            score, prob = pick_score(m, p["mk"], p["key"])
+            score, prob = pick_score(m, mk, key)
         except (KeyError, TypeError, IndexError):
             continue
-        grid = (qs or {}).get(MK_NAME.get(p["mk"]))
+        grid = (qs or {}).get(MK_NAME.get(mk))
         pct = percentile(score, grid)
         over = round(score - grid[-1], 5) if grid else None
-        out.append({"gid": str(g["id"]), "match": "%s @ %s" % (g["away"], g["home"]), "mk": p["mk"], "key": p["key"], "label": p["label"],
-                    "p": round(prob, 4), "pct": pct, "over": over, "basis": "percentile" if pct is not None else "base",
-                    "variant": var, "base_margin": round(prob - BASE.get(p["mk"], .5), 4)})
+        out.append({"gid": str(g["id"]), "match": "%s @ %s" % (a, h), "mk": mk, "key": key, "label": label,
+                    "p": round(prob, 4), "pct": pct, "over": over, "top": (mk, key) in official,
+                    "basis": "percentile" if pct is not None else "base", "variant": var,
+                    "base_margin": round(prob - BASE.get(mk, .5), 4)})
     return out
 
 
@@ -245,70 +265,62 @@ def rank_key(c):
     return (0, c["base_margin"], 0.0, c["p"])
 
 
-def update_daily(daily, pred_games, now, qs_early, qs_full, odds_fn=None):
-    """daily = {'days': {한국날짜: {...}}}. 한국 날짜별로 하루 1픽을 정하고, 하루의 첫 경기 시작 뒤에는 고정한다. 바뀌었으면 True."""
-    days = daily.setdefault("days", {})
+KEEP = ("gid", "match", "mk", "key", "label", "p", "pct", "top", "basis", "variant")
+
+
+def update_picks(store, pred_games, now, qs_early, qs_full, odds_fn=None):
+    """store = {'games': {경기 id: 픽}}. 경기마다 AI 픽 1개(가장 확신이 높은 후보)를 정하고, 그 경기가 시작되면 고정한다. 바뀌었으면 True."""
+    games = store.setdefault("games", {})
+    store["v"] = 2
     changed = False
-    if not daily.get("since"):                         # 이 기능을 시작한 시각: 그 전에 이미 시작한 날은 기록하지 않는다(뒤늦게 1픽을 정하는 일을 막음)
-        daily["since"] = now.astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds"); changed = True
-    since = dt.datetime.fromisoformat(daily["since"])
-    groups = {}
+    if not store.get("since"):                         # 이 기능을 시작한 시각: 그 전에 이미 시작한 경기는 기록하지 않는다
+        store["since"] = now.astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds"); changed = True
+    since = dt.datetime.fromisoformat(store["since"])
+    live_ids = set()
     for g in pred_games:
-        if g.get("start_kst"):
-            groups.setdefault(g["start_kst"][:10], []).append(g)
-    for d, gl in sorted(groups.items()):
-        e = days.get(d)
+        if not g.get("start_kst"):
+            continue
+        gid = str(g["id"]); live_ids.add(gid)
+        e = games.get(gid)
         if e and e.get("status") == "frozen":
             continue
-        first = min(dt.datetime.fromisoformat(g["start_kst"]) for g in gl)
-        if first < since and not e:
+        start = dt.datetime.fromisoformat(g["start_kst"])
+        if start < since and not e:
             continue
-        cands = []
-        for g in gl:
-            cands += candidates(g, qs_early, qs_full)
-        cands.sort(key=rank_key, reverse=True)
-        best = cands[0] if cands else None
-        frozen = now >= first
-        new = {"status": "frozen" if frozen else "open", "first_start": first.isoformat(timespec="seconds"), "us_date": gl[0].get("date"),
-               "n_games": len(gl), "pick": None, "alts": []}
-        if best:
-            gbest = next(g for g in gl if str(g["id"]) == best["gid"])
-            pk = {k: best[k] for k in ("gid", "match", "mk", "key", "label", "p", "pct", "basis", "variant")}
-            pk["odds"] = odds_fn(gbest, best["mk"], best["key"]) if odds_fn else None
-            new["pick"] = pk
-            new["alts"] = [{k: c[k] for k in ("gid", "match", "label", "p", "pct")} for c in cands[1:4]]
+        cands = all_candidates(g, qs_early, qs_full)
+        if not cands:
+            continue
+        best = max(cands, key=rank_key)
+        frozen = now >= start
+        new = {k: best[k] for k in KEEP}
+        new.update({"kd": g["start_kst"][:10], "start": g["start_kst"], "status": "frozen" if frozen else "open",
+                    "odds": odds_fn(g, best["mk"], best["key"]) if odds_fn else None})
         if frozen:
             new["frozen_at"] = now.astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
         if e:
-            cmp_old = {k: v for k, v in e.items() if k != "frozen_at"}
-            cmp_new = {k: v for k, v in new.items() if k != "frozen_at"}
-            if cmp_old == cmp_new:
+            if {k: v for k, v in e.items() if k != "frozen_at"} == {k: v for k, v in new.items() if k != "frozen_at"}:
                 continue
-        days[d] = new
+        games[gid] = new
         changed = True
-    # 놓친 날: 열린 채로 남았는데 더는 경기 목록에 없는 날짜
-    if groups:
-        first_day = min(groups)
-        for d, e in days.items():
-            if e.get("status") == "open" and d < first_day:
-                e["status"] = "missed"; changed = True
+    for gid, e in games.items():                       # 열린 채로 남았는데 경기 목록에서 사라졌고 시작 시각도 지난 경기: 놓친 것
+        if e.get("status") == "open" and gid not in live_ids and dt.datetime.fromisoformat(e["start"]) < now:
+            e["status"] = "missed"; changed = True
     return changed
 
 
-def settle_daily(daily, hist):
-    """고정된 하루 1픽에 결과(win/lose)를 붙인다. 바뀌었으면 True."""
+def settle_picks(store, hist):
+    """고정된 픽에 결과(win/lose)를 붙인다. 바뀌었으면 True."""
     by = {str(g["id"]): g for g in ((hist or {}).get("log") or {}).get("games") or []}
     changed = False
-    for e in (daily.get("days") or {}).values():
-        pk = e.get("pick")
-        if e.get("status") != "frozen" or not pk or pk.get("res"):
+    for gid, e in (store.get("games") or {}).items():
+        if e.get("status") != "frozen" or e.get("res"):
             continue
-        g = by.get(str(pk["gid"]))
+        g = by.get(str(gid))
         if not g:
             continue
-        v = (g.get("outcome") or {}).get("%s:%s" % (pk["mk"], pk["key"]))
+        v = (g.get("outcome") or {}).get("%s:%s" % (e["mk"], e["key"]))
         if v is not None:
-            pk["res"] = "win" if v else "lose"; changed = True
+            e["res"] = "win" if v else "lose"; changed = True
     return changed
 
 
