@@ -28,7 +28,10 @@ def plan_day(legs, bank, P):
     P: kf(켈리 비율), edge(최소 기대수익), L(최대 묶음 수), cap(하루 최대 비율), top(조합 후보 수), unit(금액 단위)"""
     if P.get("mode") == "fixed_k":
         # 하루 1건: 기대값 상위 top 개 후보로 만든 k폴더 조합 중 AI 기대값이 가장 높은 것, 고정 금액(잔액이 모자라면 쉼)
-        if bank < P["stake"]:
+        if bank <= P.get("stop", 0):
+            return []
+        stake = int(bank * P["frac"] / 1000) * 1000 if P.get("frac") else P["stake"]
+        if stake < 1000 or bank < stake:
             return []
         L = sorted(legs, key=lambda l: l["q"] * l["o"], reverse=True)[:P["top"]]
         best = None
@@ -38,9 +41,9 @@ def plan_day(legs, bank, P):
             q = math.prod(l["q"] for l in c); o = math.prod(l["o"] for l in c)
             if best is None or q * o > best[1] * best[2]:
                 best = (list(c), q, o)
-        if not best or best[1] * best[2] - 1 <= P.get("edge", 0):
+        if not best or (P.get("edge") is not None and best[1] * best[2] - 1 <= P["edge"]):
             return []
-        return [{"legs": best[0], "q": best[1], "o": best[2], "stake": P["stake"]}]
+        return [{"legs": best[0], "q": best[1], "o": best[2], "stake": stake}]
     if bank < P["unit"]:
         return []
     good = [l for l in legs if l["q"] * l["o"] - 1 >= P["edge"]]
@@ -69,6 +72,12 @@ def plan_day(legs, bank, P):
 
 MONTHLY = 600000
 
+
+def roll_month(bank, P):
+    """새 달: 잔액이 이월 기준(P['carry_min'], 기본 0)보다 크면 이월, 아니면 버림. 그리고 60만 원 추가. (새 잔액, 이월액, 버린 돈)"""
+    carry = bank if bank > P.get("carry_min", 0) else 0
+    return carry + MONTHLY, carry, bank - carry
+
 def simulate(days, P, q_of, log=None):
     """days: [(date, [legs])] 날짜순. q_of(leg)->q. 매달 첫 경기일에 60만 원을 더한다(첫 달은 60만 원으로 시작)."""
     bank, injected, month = 0, 0, None
@@ -76,8 +85,8 @@ def simulate(days, P, q_of, log=None):
     for d, legs in days:
         m = d[:7]
         if m != month:
-            month = m; bank += MONTHLY; injected += MONTHLY
-            months[m] = {"start": bank, "inject": MONTHLY, "staked": 0, "ret": 0, "bets": 0, "wins": 0}
+            month = m; bank, carry, drop = roll_month(bank, P); injected += MONTHLY
+            months[m] = {"start": bank, "inject": MONTHLY, "carry": carry, "drop": drop, "staked": 0, "ret": 0, "bets": 0, "wins": 0}
         L = [dict(l, q=q_of(l)) for l in legs]
         bets = plan_day(L, bank, P)
         for b in bets:
@@ -97,6 +106,8 @@ SB = "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=
 ODD = "https://sports.core.api.espn.com/v2/sports/hockey/leagues/nhl/events/%s/competitions/%s/odds"
 ESPN_MAP = {"NJ": "NJD", "TB": "TBL", "LA": "LAK", "SJ": "SJS"}
 DECIDE_MIN = 60          # 그 날 첫 경기 60분 전에 하루 베팅을 정한다
+PREVIEW_H = 12           # 미리보기 시작(첫 경기 몇 시간 전)
+PREVIEW_EVERY = 30       # 미리보기 갱신 간격(분)
 
 
 def _dec(x):
@@ -190,6 +201,25 @@ def step(pred, hist, now, model, led, get_json, log):
             continue
         starts = sorted(_dt.datetime.fromisoformat(g["start_kst"]) for g in gs)
         if now < starts[0] - _dt.timedelta(minutes=DECIDE_MIN):
+            # 미리보기: 첫 경기 12시간 전부터 30분마다, 지금 배당으로 계산한 예상 묶음(결정은 60분 전)
+            pv = led.get("preview") or {}
+            if now >= starts[0] - _dt.timedelta(hours=PREVIEW_H) and not (pv.get("date") == date and pv.get("at") and
+                    now - _dt.datetime.fromisoformat(pv["at"]) < _dt.timedelta(minutes=PREVIEW_EVERY)):
+                try:
+                    odds = espn_odds(date, get_json)
+                except Exception as e:  # noqa
+                    log.append("AI 베팅 미리보기: ESPN 배당 실패: %s" % e); continue
+                legs = []
+                for g in gs:
+                    for l in live_legs(g, odds.get((g["home"], g["away"]))):
+                        l["q"] = mlp_prob(model["model"], feats(l)); legs.append(l)
+                bank = led["bank"] if date[:7] in led["months"] else roll_month(led["bank"], model["policy"])[0]
+                bets = plan_day(legs, bank, model["policy"])
+                led["preview"] = {"date": date, "at": now.isoformat(timespec="seconds"), "decide_at": (starts[0] - _dt.timedelta(minutes=DECIDE_MIN)).isoformat(timespec="minutes"),
+                                  "bank": bank, "n_legs": len(legs),
+                                  "bets": [{"legs": [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in l.items() if k in ("gid", "mk", "key", "label", "o", "q", "p", "pm")} for l in b["legs"]],
+                                            "o": round(b["o"], 3), "q": round(b["q"], 4), "stake": b["stake"]} for b in bets]}
+                ch = True
             continue
         todo = [g for g in gs if _dt.datetime.fromisoformat(g["start_kst"]) > now and g.get("m")]
         if not todo:
@@ -205,8 +235,8 @@ def step(pred, hist, now, model, led, get_json, log):
                 l["q"] = mlp_prob(model["model"], feats(l)); legs.append(l)
         mon = date[:7]
         if mon not in led["months"]:
-            led["bank"] += MONTHLY
-            led["months"][mon] = {"start": led["bank"], "inject": MONTHLY, "staked": 0, "ret": 0, "bets": 0, "wins": 0, "end": led["bank"]}
+            led["bank"], carry, drop = roll_month(led["bank"], model["policy"])
+            led["months"][mon] = {"start": led["bank"], "inject": MONTHLY, "carry": carry, "drop": drop, "staked": 0, "ret": 0, "bets": 0, "wins": 0, "end": led["bank"]}
         M = led["months"][mon]
         bets = plan_day(legs, led["bank"], model["policy"])
         rec = []
@@ -216,7 +246,10 @@ def step(pred, hist, now, model, led, get_json, log):
                         "o": round(b["o"], 3), "q": round(b["q"], 4), "stake": b["stake"], "status": "open", "ret": None, "month": mon})
         M["end"] = led["bank"]
         led["days"][date] = {"at": now.isoformat(timespec="seconds"), "bets": rec, "n_legs": len(legs),
-                             "note": "" if rec else ("배당을 못 받음" if not legs else "기대값 기준을 넘는 선택이 없어 쉼")}
+                             "note": "" if rec else ("배당을 못 받음" if not legs else ("잔액 %s원 이하라 이번 달 종료" % format(model["policy"].get("stop", 0), ",")
+                                                                                         if led["bank"] <= model["policy"].get("stop", 0) else "조건에 맞는 묶음이 없어 쉼"))}
+        if (led.get("preview") or {}).get("date") == date:
+            led.pop("preview", None)
         log.append("AI 베팅 %s: 후보 %d개, 베팅 %d건 (잔액 %s원)" % (date, len(legs), len(rec), led["bank"]))
         ch = True
     return ch, led
