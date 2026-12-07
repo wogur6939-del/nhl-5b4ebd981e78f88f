@@ -1,0 +1,41 @@
+name: decay-exp
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "all = 지표 계산부터, eval = 점수 비교만 다시"
+        default: all
+concurrency:
+  group: nhl-decay
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 방식별 라인업 지표 계산 (2021년부터 모든 경기)
+        if: ${{ inputs.mode != 'eval' }}
+        run: python3 scripts/decay_exp.py feats
+      - name: 패키지 설치
+        run: pip install -q pandas numpy scikit-learn lightgbm
+      - name: 방식별 점수 비교
+        run: python3 scripts/decay_exp.py eval
+      - name: 결과 저장
+        if: always()
+        run: |
+          git config user.name "nhl-bot"
+          git config user.email "nhl-bot@users.noreply.github.com"
+          git add data/decay_lu.csv.gz data/decay_eval.json
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -m "decay experiment"
+          for i in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep 7
+          done
+          exit 1
