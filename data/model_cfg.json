@@ -1,4 +1,5 @@
 {
+ "auto_switch": true,
  "early": {
   "2way": {
    "kind": "logit",
