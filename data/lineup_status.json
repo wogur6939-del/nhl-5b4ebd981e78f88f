@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T20:05:06+09:00",
+ "at": "2026-12-07T20:23:35+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,15 @@
   "n": 2,
   "mean_overlap": 18.0
  },
- "dfo": {},
+ "dfo": {
+  "NYI": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations (HTTP Error 403: Forbidden)"
+  },
+  "COL": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations (HTTP Error 403: Forbidden)"
+  }
+ },
  "todo": []
 }
