@@ -1,6 +1,9 @@
 {
  "day": "2026-12-07",
- "odds_calls": [],
- "quota_left": 488,
- "all_final": false
+ "odds_calls": [
+  "2026-12-07T11:33:35+00:00"
+ ],
+ "quota_left": 485,
+ "all_final": false,
+ "odds_roll": "2026-12-07T11:33:35+00:00"
 }
