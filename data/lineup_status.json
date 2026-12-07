@@ -1,10 +1,15 @@
 {
- "at": "2026-12-07T10:27:35+09:00",
+ "at": "2026-12-07T17:14:36+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
   "games": 0,
   "stopped": null
+ },
+ "dfo_trust": {
+  "ok": true,
+  "n": 0,
+  "mean_overlap": null
  },
  "dfo": {},
  "todo": []
