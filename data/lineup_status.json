@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T02:00:01+09:00",
+ "at": "2026-12-08T02:03:07+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,40 +11,6 @@
   "n": 2,
   "mean_overlap": 18.0
  },
- "dfo": {
-  "TBL": {
-   "ok": true,
-   "src": "Diandra Loux",
-   "at": "2026-12-07T15:54:06.835Z",
-   "matched": true,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "Last Game (2026-12-05)",
-   "at": "2026-12-06T13:51:23.135Z",
-   "matched": false,
-   "bad": []
-  },
-  "NYR": {
-   "ok": true,
-   "src": "Colin Stephenson",
-   "at": "2026-12-07T15:55:24.332Z",
-   "matched": true,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Kristy Flannery",
-   "at": "2026-12-07T15:57:00.716Z",
-   "matched": false,
-   "bad": [
-    "Anton Silayev"
-   ]
-  }
- },
- "todo": [
-  "2026020483",
-  "2026020484"
- ]
+ "dfo": {},
+ "todo": []
 }
