@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T02:53:41+09:00",
+ "generated_at": "2026-12-08T03:09:00+09:00",
  "games": [
   {
    "id": 2026020482,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-07T18:00:00Z",
    "awayTeam": {
@@ -14,9 +14,18 @@
     "abbrev": "NYI",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:46",
+    "secondsRemaining": 1186,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
