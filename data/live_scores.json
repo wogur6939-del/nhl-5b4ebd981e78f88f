@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:54:01+09:00",
+ "generated_at": "2026-12-07T09:56:07+09:00",
  "games": [
   {
    "id": 2026020476,
@@ -32,33 +32,36 @@
   },
   {
    "id": 2026020477,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "startTimeUTC": "2026-12-06T22:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
-    "score": 2
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "STL",
-    "score": 3
+    "score": 5
    },
-   "period": 2,
+   "period": 4,
    "periodDescriptor": {
-    "number": 2,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:14",
-    "secondsRemaining": 734,
+    "timeRemaining": "03:14",
+    "secondsRemaining": 194,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020478,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "startTimeUTC": "2026-12-07T00:00:00Z",
    "awayTeam": {
     "abbrev": "OTT",
@@ -66,16 +69,25 @@
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "05:41",
+    "secondsRemaining": 341,
+    "running": false,
+    "inIntermission": true
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020479,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "startTimeUTC": "2026-12-07T00:00:00Z",
    "awayTeam": {
     "abbrev": "EDM",
@@ -83,16 +95,25 @@
    },
    "homeTeam": {
     "abbrev": "CHI",
-    "score": 0
+    "score": 2
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "08:29",
+    "secondsRemaining": 509,
+    "running": false,
+    "inIntermission": true
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020480,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "startTimeUTC": "2026-12-07T01:00:00Z",
    "awayTeam": {
     "abbrev": "WPG",
@@ -109,7 +130,7 @@
   },
   {
    "id": 2026020481,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "startTimeUTC": "2026-12-07T01:00:00Z",
    "awayTeam": {
     "abbrev": "BUF",
