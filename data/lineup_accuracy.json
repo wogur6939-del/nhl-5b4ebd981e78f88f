@@ -1,13 +1,13 @@
 {
  "prev": {
-  "n": 0,
-  "sum": 0,
-  "mean_overlap": null
+  "n": 8,
+  "sum": 137,
+  "mean_overlap": 17.125
  },
  "dfo": {
-  "n": 0,
-  "sum": 0,
-  "mean_overlap": null
+  "n": 2,
+  "sum": 36,
+  "mean_overlap": 18.0
  },
  "nhl": {
   "n": 0,
