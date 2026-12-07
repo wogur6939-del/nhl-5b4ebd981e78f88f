@@ -4401,6 +4401,22 @@
    "bad": [
     "Anton Silayev"
    ]
+  },
+  "VAN": {
+   "fetched": "2026-12-07T19:00:34+00:00",
+   "src": "Brendan Batchelor",
+   "at": "2026-12-07T18:25:36.813Z",
+   "pids": null,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "WSH": {
+   "fetched": "2026-12-07T19:00:34+00:00",
+   "src": "Last Game (2026-12-05)",
+   "at": "2026-12-06T14:58:20.323Z",
+   "pids": null,
+   "bad": []
   }
  }
 }
