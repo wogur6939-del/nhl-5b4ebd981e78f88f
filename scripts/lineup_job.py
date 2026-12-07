@@ -7,6 +7,7 @@
  - 경기 시작 7시간 전부터만 '확정'(초록)으로 본다. 그 전에는 직전 경기 명단으로 계산한 '예상'일 뿐이다.
  - 두 팀 모두 공식 명단 또는 기자 라인업이면 확정, 한 팀이라도 직전 경기 명단이면 예상.
  - 명단이 바뀌면(기자 -> 공식, 기자 수정 등) 그 명단으로 지표를 다시 계산해 곧바로 바꾼다. 경기가 시작되면 멈춘다.
+ - 기자 라인업이 실제 출전과 너무 어긋나면(쌓인 기록이 30팀 이상이고 18명 중 평균 15명 미만) '확정'에 쓰지 않고 예상으로만 둔다. 기록은 계속 쌓아 다시 맞아지면 자동으로 되돌아온다.
 실패해도 기존 파일은 그대로 둔다."""
 import os, sys, json, time, hashlib, subprocess, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -16,6 +17,8 @@ CONFIRM_H = 7            # 경기 시작 몇 시간 전부터 확정으로 보�
 NHL_POLL_MIN = 180       # 시작 3시간 전부터 공식 명단을 확인(처음 뜨는 시각을 재기 위해 일찍 본다)
 DFO_EVERY_MIN = 20       # 기자 라인업 페이지는 팀당 20분에 한 번만
 BUDGET = 1500            # 이력 따라잡기 최대 25분
+DFO_MIN_N = 30           # 기자 라인업이 실제와 얼마나 맞았는지 이만큼 쌓인 뒤부터 점검한다
+DFO_MIN_OVERLAP = 15.0   # 평균 이 숫자(18명 중)보다 적게 맞으면 기자 라인업은 '예상'으로만 쓴다
 
 
 def iso(now):
@@ -26,6 +29,14 @@ def sig_of(r):
     """두 팀의 (출처, 명단)이 같으면 같은 값."""
     s = json.dumps([[r[x]["src"], sorted(p[0] for p in r[x]["pids"])] for x in ("home", "away")])
     return hashlib.sha1(s.encode()).hexdigest()[:12]
+
+
+def dfo_trusted(acc):
+    """기자 라인업을 '확정'에 써도 되나: 쌓인 기록이 모자라면 믿고, 충분히 쌓였는데 많이 어긋나면 믿지 않는다(어긋남이 줄면 자동으로 다시 믿는다)."""
+    d = (acc or {}).get("dfo") or {}
+    if (d.get("n") or 0) < DFO_MIN_N or d.get("mean_overlap") is None:
+        return True
+    return d["mean_overlap"] >= DFO_MIN_OVERLAP
 
 
 def with_pos(hist, pids):
@@ -70,6 +81,9 @@ def collect(now, get_json=C.get_json, get_text=L.get_text, budget=BUDGET, log=pr
             for t in (g["home"], g["away"]):
                 nxt.setdefault(t, g["id"])
     names_cache, dfo_stat = {}, {}
+    acc0 = C.read_json("lineup_accuracy.json") or {}
+    dfo_ok = dfo_trusted(acc0)
+    status["dfo_trust"] = {"ok": dfo_ok, "n": (acc0.get("dfo") or {}).get("n", 0), "mean_overlap": (acc0.get("dfo") or {}).get("mean_overlap")}
     for g in games:
         gid = str(g["id"])
         start = C.parse_utc(g["start"])
@@ -104,9 +118,10 @@ def collect(now, get_json=C.get_json, get_text=L.get_text, budget=BUDGET, log=pr
                 d = dfo_for(state, team, now, get_json, get_text, names_cache, dfo_stat)
             if d and d.get("pids") and L.dfo_fresh(d, g["start"]):
                 lgs["dfo"] = {"src": d["src"], "at": d["at"], "min": round((start - C.parse_utc(d["at"])).total_seconds() / 60),
-                              "pids": [p[0] for p in d["pids"]]}
-                r[side] = {"src": "dfo", "pids": d["pids"], "at": d["at"], "dfo_src": d["src"]}
-            elif prev:
+                              "pids": [p[0] for p in d["pids"]]}                 # 믿지 않는 때에도 기록은 계속 쌓아 정확도를 다시 잰다
+                if dfo_ok:
+                    r[side] = {"src": "dfo", "pids": d["pids"], "at": d["at"], "dfo_src": d["src"]}
+            if side not in r and prev:
                 r[side] = {"src": "prev", "pids": with_pos(hist, prev), "at": None}
         if len(r) == 2:
             conf = bool(in_win and all(r[s]["src"] in ("nhl", "dfo") for s in r))
