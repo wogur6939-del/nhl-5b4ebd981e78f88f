@@ -60747,5 +60747,18 @@
   "ga": 3,
   "winner": "SEA",
   "end": "REG"
+ },
+ {
+  "id": 2026020482,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-07",
+  "ny_day": "2026-12-07",
+  "home": "NYI",
+  "away": "COL",
+  "gf": 1,
+  "ga": 1,
+  "winner": "COL",
+  "end": "SO"
  }
 ]
