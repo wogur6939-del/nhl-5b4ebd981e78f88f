@@ -341,7 +341,7 @@ const METRICS={
 };
 const pct=x=>(x*100).toFixed(0)+"%";
 const $=s=>document.querySelector(s);
-let today=null,log=null,isSample=false,tab="today",metric="lift",LD="all",STAND=null,PICKS=null,SELDAY=null,BESTID=null,RANKV="div",LOGV="ai",HSIG="",LOADED=0;
+let today=null,log=null,isSample=false,tab="today",metric="lift",LD="all",STAND=null,PICKS=null,SELDAY=null,BESTID=null,RANKV="div",LOGV="ai",HSIG="",LOADED=0,BLED=null,BREP=null;
 const OPEN=new Set();let MINE=null,FQ="",FS="time",logFilter="all",BKMSG="";
 function mine(){if(MINE)return MINE;try{MINE=JSON.parse(localStorage.getItem("nhl_mine")||"{}")}catch(e){MINE={}}return MINE}
 function saveMine(){try{localStorage.setItem("nhl_mine",JSON.stringify(MINE))}catch(e){}scheduleSync()}
@@ -735,9 +735,49 @@ const kdOf=g=>g.start_kst?kstDay(g.start_kst):addDay(g.date,1);
 const FST={};
 function renderLog(m){
   const sg=el("div","seg");sg.setAttribute("role","group");sg.setAttribute("aria-label","기록 보기");
-  [["ai","AI 성적"],["fin","끝난 경기"],["all","픽 기록·장부"]].forEach(([k,t])=>{const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",k===LOGV);b.addEventListener("click",()=>{LOGV=k;render()});sg.append(b)});
+  [["ai","AI 성적"],["bet","AI 베팅"],["fin","끝난 경기"],["all","픽 기록·장부"]].forEach(([k,t])=>{const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",k===LOGV);b.addEventListener("click",()=>{LOGV=k;render()});sg.append(b)});
   m.append(sg);
-  if(LOGV==="ai")renderAiRecord(m);else if(LOGV==="fin")renderFinished(m);else renderLogAll(m);
+  if(LOGV==="ai")renderAiRecord(m);else if(LOGV==="bet")renderBet(m);else if(LOGV==="fin")renderFinished(m);else renderLogAll(m);
+}
+/* ---- AI 묶음 베팅(가상 자금): 서버 bet_ledger.json(실전) + bet_report.json(26-27 시험) ---- */
+function sgn(n){return (n>=0?"+":"−")+won(Math.abs(n))}
+function myMonths(){const out={};Object.values(mine()).forEach(v=>{const st=num(v.stake),od=num(v.odds);if(st==null||!v.date||(v.res!=="win"&&v.res!=="lose"))return;
+  const k=v.date.slice(0,7),o=out[k]||(out[k]={staked:0,ret:0,n:0,w:0});o.staked+=st;o.n++;if(v.res==="win"){o.w++;o.ret+=od!=null?st*od:0}});return out}
+function monthTable(rows,head){let h="<div class='tbl' style='margin-top:10px'><table><thead><tr>"+head.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>";
+  rows.forEach(r=>{h+="<tr>"+r.map(x=>"<td>"+x+"</td>").join("")+"</tr>"});return h+"</tbody></table></div>"}
+function renderBet(m){
+  m.append(el("h2","sec",ICON("snow")+"AI 묶음 베팅 (가상 자금)"));
+  const L=BLED,P=BREP&&BREP.live_policy;
+  m.append(el("p","odds","AI는 매달 60만 원을 받고 그 안에서만 겁니다. 달이 바뀌면 지난달 끝 잔액에 60만 원을 더해 시작합니다. 그 날 첫 경기 60분 전에 ESPN(DraftKings) 배당과 AI 확률로 하루 베팅을 정하고, 금액은 1,000원 단위로 AI가 정합니다. 실제 돈이 오가지 않는 기록용 계산입니다."+(P?" 지금 규칙: 기대수익 "+Math.round(P.edge*100)+"% 이상만, 최대 "+P.L+"개 묶음, 하루 잔액의 "+Math.round(P.cap*100)+"%까지, 켈리 "+P.kf+"배.":"")));
+  const mm=myMonths();
+  if(L&&L.months&&Object.keys(L.months).length){
+    const ks=Object.keys(L.months).sort();const cur=L.months[ks[ks.length-1]];
+    const tot=ks.reduce((a,k)=>a+L.months[k].inject,0);
+    const c=el("div","cards");c.append(card(won(L.bank)+"원","AI 지금 잔액"),card(sgn(L.bank-tot)+"원","받은 돈 대비 손익"),card(won(tot)+"원","지금까지 받은 돈"),card(cur.bets+"건","이번 달 베팅"));m.append(c);
+    const rows=ks.slice().reverse().map(k=>{const x=L.months[k],me=mm[k];return [k.replace("-","."),won(x.start),won(x.staked),won(x.ret),won(x.end),x.bets?x.wins+"/"+x.bets:"–",me?sgn(me.ret-me.staked):"–"]});
+    const d=el("div");d.innerHTML=monthTable(rows,["달","시작 잔액","건 금액","회수","끝 잔액","적중","나의 손익"]);m.append(d);
+    m.append(el("p","odds","끝 잔액에는 아직 결과가 안 난 베팅의 건 금액이 빠져 있습니다. '나의 손익'은 픽 기록·장부에 금액과 결과가 있는 내 베팅을 같은 달로 묶은 것입니다(이 폰 기록)."));
+    const days=Object.keys(L.days||{}).sort().reverse().slice(0,14);const box=el("div","list");
+    days.forEach(dk=>{const D=L.days[dk];const r=el("div","bk");
+      let h="<div class='sub'><b>"+dk.slice(5).replace("-","/")+" 경기</b> · "+(D.bets.length?D.bets.length+"건":(D.note||"베팅 없음"))+(D.n_legs!=null?" · 후보 "+D.n_legs+"개":"")+"</div>";
+      D.bets.forEach(b=>{h+="<div class='odds'>"+b.legs.map(l=>l.label+" "+l.o.toFixed(2)).join(" + ")+" → 배당 "+b.o.toFixed(2)+" · "+won(b.stake)+"원 · AI 적중 "+Math.round(b.q*100)+"% · "+(b.status==="win"?"<span class='win'>적중 "+won(b.ret)+"원</span>":b.status==="lose"?"<span class='lose'>실패</span>":"대기")+"</div>"});
+      r.innerHTML=h;box.append(r)});
+    m.append(box);
+  } else m.append(el("p","odds","실전 기록은 다음 경기일 첫 경기 60분 전에 첫 결정을 하면서 시작됩니다."));
+  if(!BREP)return;
+  const R=BREP;m.append(el("h2","sec",ICON("snow")+"시험 결과 (25-26으로 학습 → 26-27 "+R.test_games+"경기)"));
+  const N={mlp:"신경망",logit:"로지스틱",model:"기존 모델 확률 그대로"};
+  const rows=["mlp","logit","model"].filter(k=>R.test[k]).map(k=>{const t=R.test[k];return [N[k],won(t.injected),won(t.bank),sgn(t.profit),t.n_bets+"건",(R.logloss[k]).toFixed(4)]});
+  rows.push(["시장 배당(비교)","–","–","–","–",R.logloss.market.toFixed(4)]);
+  const d=el("div");d.innerHTML=monthTable(rows,["방식","받은 돈","끝 잔액","손익","베팅","예측 오차"]);m.append(d);
+  m.append(el("p","odds","예측 오차(로그손실)는 낮을수록 적중 확률을 정확히 맞힌 것입니다. 시험 기간에는 시장 배당이 가장 정확했고, 신경망이 로지스틱보다 나아서 실전 엔진은 신경망을 씁니다. 세 방식 모두 시험 기간에 돈을 잃었습니다. 그래서 실전 규칙은 25-26과 26-27을 합쳐 다시 학습한 뒤, 두 시즌 모두에서 가장 덜 잃은 보수적인 규칙(기대수익 기준을 높이고 금액을 작게)으로 정했습니다."));
+  const t=R.test.mlp;if(t){const ks=Object.keys(t.months).sort();const d2=el("div");
+    d2.innerHTML=monthTable(ks.map(k=>{const x=t.months[k];return [k.replace("-","."),won(x.start),won(x.staked),won(x.ret),won(x.end),x.wins+"/"+x.bets]}),["신경망 시험 달","시작","건 금액","회수","끝","적중"]);m.append(d2)}
+  m.append(el("h2","sec",ICON("snow")+"배당이 맛있을 때 / 맛없을 때"));
+  m.append(el("p","odds","25-26 + 26-27 전 경기에서, AI 확률이 시장(배당에서 수수료를 뺀 확률)보다 얼마나 높았는지로 나눠 모든 선택에 같은 금액을 걸었다면의 수익률입니다. 표본이 수백 개라 ±5%p 정도는 운으로도 생깁니다."));
+  const vr=R.value.map(v=>[MKN[v.mk]||v.mk,v.band,v.n,Math.round(v.hit*100)+"%",Math.round(v.mkt*100)+"%",(v.roi>=0?"+":"")+v.roi+"%"]);
+  const d3=el("div");d3.innerHTML=monthTable(vr,["시장","AI vs 시장","수","실제 적중","시장 확률","수익률"]);m.append(d3);
+  m.append(el("p","odds","학습: "+R.train_note+". 3way와 팀 득점은 무료로 받을 수 있는 과거 배당이 없어 아직 엔진에 넣지 않았습니다."));
 }
 const MKN={two:"승패",three:"정규시간",t25:"팀득점 2.5",t35:"팀득점 3.5",dog:"약팀 +1.5"};
 function renderAiRecord(m){
@@ -1015,7 +1055,7 @@ async function load(){
     if(!a.ok||!b.ok)throw new Error("no data");
     today=await a.json();const hs=await b.json();log=hs.log;if(hs.market_stats)today.market_stats=hs.market_stats;isSample=false;
   }catch(e){today=SAMPLE_TODAY;log=SAMPLE_LOG;isSample=true}
-  if(!isSample){const r=await Promise.all([getData("standings.json"),getData("ai_picks.json")]);STAND=r[0];PICKS=r[1]}
+  if(!isSample){const r=await Promise.all([getData("standings.json"),getData("ai_picks.json"),getData("bet_ledger.json"),getData("bet_report.json")]);STAND=r[0];PICKS=r[1];BLED=r[2];BREP=r[3]}
   buildLogFin();LOADED=Date.now();
   $("#sample").hidden=!isSample;
   updateHeader();
