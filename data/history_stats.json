@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:47:33+09:00",
+ "generated_at": "2026-12-07T19:08:02+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
@@ -22,7 +22,12 @@
      "t25:away": false,
      "t35:home": false,
      "t35:away": false
-    }
+    },
+    "home": "PIT",
+    "away": "SJS",
+    "hs": 3,
+    "as": 2,
+    "end": "OT"
    },
    {
     "id": "2026020477",
@@ -40,7 +45,13 @@
      "t35:home": true,
      "t35:away": true,
      "dog:dog": true
-    }
+    },
+    "home": "STL",
+    "away": "NSH",
+    "hs": 5,
+    "as": 4,
+    "end": "OT",
+    "dog": "NSH"
    },
    {
     "id": "2026020478",
@@ -67,7 +78,13 @@
      "t35:home": false,
      "t35:away": false,
      "dog:dog": true
-    }
+    },
+    "home": "MTL",
+    "away": "OTT",
+    "hs": 1,
+    "as": 2,
+    "end": "REG",
+    "dog": "MTL"
    },
    {
     "id": "2026020479",
@@ -94,7 +111,13 @@
      "t35:home": false,
      "t35:away": true,
      "dog:dog": false
-    }
+    },
+    "home": "CHI",
+    "away": "EDM",
+    "hs": 2,
+    "as": 4,
+    "end": "REG",
+    "dog": "CHI"
    },
    {
     "id": "2026020480",
@@ -129,7 +152,13 @@
      "t35:home": true,
      "t35:away": false,
      "dog:dog": true
-    }
+    },
+    "home": "ANA",
+    "away": "WPG",
+    "hs": 4,
+    "as": 3,
+    "end": "REG",
+    "dog": "ANA"
    },
    {
     "id": "2026020481",
@@ -147,7 +176,13 @@
      "t35:home": true,
      "t35:away": false,
      "dog:dog": true
-    }
+    },
+    "home": "SEA",
+    "away": "BUF",
+    "hs": 5,
+    "as": 3,
+    "end": "REG",
+    "dog": "SEA"
    }
   ]
  }
