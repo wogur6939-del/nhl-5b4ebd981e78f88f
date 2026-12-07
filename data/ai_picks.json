@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-08T01:26:50+09:00",
+ "generated_at": "2026-12-08T02:43:45+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -21,18 +21,18 @@
   "2026020483": {
    "gid": "2026020483",
    "match": "CBJ @ TBL",
-   "mk": "two",
-   "key": "home",
-   "label": "TBL 승",
-   "p": 0.6679,
-   "pct": 0.8033,
-   "top": true,
+   "mk": "dog",
+   "key": "dog",
+   "label": "CBJ +1.5",
+   "p": 0.6267,
+   "pct": 0.4218,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-08",
    "start": "2026-12-08T09:00:00+09:00",
    "status": "open",
-   "odds": 1.68
+   "odds": 1.5
   },
   "2026020484": {
    "gid": "2026020484",
