@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:34:22+09:00",
+ "generated_at": "2026-12-08T05:09:39+09:00",
  "games": [
   {
    "id": 2026020482,
@@ -14,15 +14,15 @@
     "abbrev": "NYI",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:14",
-    "secondsRemaining": 314,
+    "timeRemaining": "15:45",
+    "secondsRemaining": 945,
     "running": true,
     "inIntermission": false
    },
