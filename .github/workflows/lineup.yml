@@ -1,32 +1,28 @@
 name: lineup
 on:
   schedule:
-    - cron: "4,14,24,34,44,54 * * * *"
+    - cron: "4,34 * * * *"
   workflow_dispatch:
 concurrency:
   group: nhl-lineup
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 명단 수집 (선수 이력, NHL 공식 명단, 기자 라인업)
-        id: collect
-        run: python3 scripts/lineup_job.py collect
-      - name: 필요한 라이브러리 설치
-        if: steps.collect.outputs.need == 'true'
-        run: pip install pandas numpy scikit-learn lightgbm
-      - name: 바뀐 명단으로 라인업 지표를 다시 계산
-        if: steps.collect.outputs.need == 'true'
-        run: python3 scripts/lineup_job.py predict
-      - name: 바뀐 데이터만 저장
+      - name: 명단 수집과 라인업 지표 계산 (경기 시간대에는 3분 간격으로 최대 48분 반복)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/lineup_job.py run
+      - name: 남은 변경 저장
         if: always()
         run: |
           git config user.name "nhl-bot"
