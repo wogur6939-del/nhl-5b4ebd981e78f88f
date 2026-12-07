@@ -53,7 +53,7 @@ h1{font-size:22px;line-height:1.2;margin:0;font-weight:700;letter-spacing:-.01em
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;color:var(--ink2);font-size:13px}
 .sample{background:var(--chip);border:1px dashed var(--warn);color:var(--warn);border-radius:8px;padding:8px 10px;margin:12px 0 0;font-size:13px}
 nav{display:flex;gap:4px;margin:16px 0 12px;background:var(--chip);border-radius:10px;padding:4px}
-nav button{flex:1;border:0;background:transparent;color:var(--ink2);font:inherit;font-size:14px;font-weight:500;padding:9px 2px;border-radius:7px;cursor:pointer;min-width:0}
+nav button{flex:1;border:0;background:transparent;color:var(--ink2);font:inherit;font-size:13.5px;font-weight:500;padding:9px 1px;border-radius:7px;cursor:pointer;min-width:0}
 nav button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
 nav button:focus-visible,summary:focus-visible,.seg button:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .list{display:flex;flex-direction:column;gap:10px}
@@ -160,6 +160,60 @@ footer{margin-top:26px;color:var(--ink2);font-size:12px;display:flex;gap:8px;ali
 .ghbox label.chk{display:flex;gap:8px;align-items:center}
 .ghbox input[type=text],.ghbox input:not([type]),.ghbox input[type=password]{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:0;width:100%}
 .ghbox input:focus-visible{outline:2px solid var(--hi)}
+
+:root{--b2b-bg:#ffe2bd;--b2b-fg:#8a4a00;--b3-bg:#ffc9c9;--b3-fg:#9b1717;--done-bg:#d3dae6;--gold:#ffd21f;--w:#1c8458;--l:#cf3a3a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--b2b-bg:#4a3010;--b2b-fg:#ffb766;--b3-bg:#4d1b1b;--b3-fg:#ff9b9b;--done-bg:#0b1119;--w:#2fa070;--l:#d65a5a}}
+:root[data-theme="dark"]{--b2b-bg:#4a3010;--b2b-fg:#ffb766;--b3-bg:#4d1b1b;--b3-fg:#ff9b9b;--done-bg:#0b1119;--w:#2fa070;--l:#d65a5a}
+.rs{display:inline-block;font-size:11.5px;font-weight:500;line-height:1.5;color:var(--ink2);background:var(--chip);border-radius:999px;padding:0 8px;margin-top:3px;white-space:nowrap}
+.rs.b2b{background:var(--b2b-bg);color:var(--b2b-fg);font-weight:700}
+.rs.b3{background:var(--b3-bg);color:var(--b3-fg);font-weight:700}
+details.game.done{background:var(--done-bg)}
+.game.done .teams,.game.done .bar,.game.done .sub,.game.done .aipick,.game.done .body,.game.done .top>span:first-child{opacity:.6}
+.game.done .live{font-weight:700;color:var(--ink)}
+.doneb{background:#15171c;color:var(--gold);font-weight:700;letter-spacing:.1em;border-radius:6px;padding:0 9px;font-size:12px;border:1px solid #3a3d46}
+.aipick{display:grid;gap:5px;padding:8px 10px;border:1px solid var(--hi);background:var(--hi-bg);border-radius:10px}
+.aipick.none{border-color:var(--line);background:transparent}
+.aipick .lb{font-size:12px;font-weight:700;color:var(--hi);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.aipick.none .lb{color:var(--ink2)}
+.aipick .pk{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pkc{background:var(--hi);color:var(--surface);border-radius:999px;padding:1px 10px;font-size:13.5px;font-weight:700}
+.pkc.star{background:var(--gold);color:#201a00}
+.pkc.hit{background:var(--ok);color:#fff}
+.pkc.miss{background:var(--away);color:#fff}
+.star1{display:inline-flex;align-items:center;background:var(--gold);color:#201a00;font-weight:700;font-size:12px;border-radius:999px;padding:0 9px}
+.row.aip{font-weight:700}
+.row.aip span:first-child::after{content:" · AI 픽";color:var(--hi)}
+.banner{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--hi-bg);border:1px solid var(--gold);border-radius:12px;padding:9px 12px;margin:0 0 10px;font-size:13.5px}
+.banner b{font-size:15px}
+.rdiv{margin:16px 0 6px;font-size:14.5px;font-weight:700;display:flex;gap:8px;align-items:baseline}
+.rdiv small{color:var(--ink2);font-weight:400;font-size:12px}
+.rrow{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:3px 8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.rrow .rn{font-weight:700;color:var(--ink2);text-align:center}
+.rrow .nm2{display:flex;align-items:center;min-width:0;gap:0}
+.rrow .nm2 b{font-size:15px;white-space:nowrap}
+.rrow .nm2 small{color:var(--ink2);margin-left:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.rrow .pt{text-align:right;font-weight:700;font-size:19px;line-height:1.1}
+.rrow .pt small{display:block;font-size:11.5px;font-weight:400;color:var(--ink2)}
+.rrow .s2{grid-column:2 / 4;display:flex;justify-content:space-between;align-items:center;gap:6px 10px;flex-wrap:wrap;color:var(--ink2);font-size:12px}
+.tb.sm{min-width:30px;height:30px;font-size:10.5px;margin:0 8px 0 0;box-shadow:0 0 0 2px var(--surface),0 0 0 3px var(--line)}
+.fm{display:inline-flex;gap:3px}
+.fm i{font-style:normal;font-weight:700;font-size:11px;width:17px;height:17px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;color:#fff}
+.fm i.w{background:var(--w)}.fm i.l{background:var(--l)}
+.fday{margin:0 0 10px}
+.fday>summary{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--chip);border-radius:10px;font-weight:700;font-size:14px;cursor:pointer;list-style:none}
+.fday>summary::-webkit-details-marker{display:none}
+.fday>summary small{color:var(--ink2);font-weight:400}
+.fday .fl{display:grid;gap:8px;margin-top:8px}
+.fg{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:4px;font-size:13px}
+.fg .f1{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px}
+.fg .f1 .sc{font-weight:700;font-variant-numeric:tabular-nums}
+.fg .f1 .wn{color:var(--ink);font-weight:700}
+.fg .f1 .ls{color:var(--ink2)}
+.fg .f1 small{color:var(--ink2);font-size:12px;white-space:nowrap}
+.fg .ln{color:var(--ink2);overflow-wrap:anywhere}
+.fg .ln b{color:var(--ink)}
+.fg .ln .ov{color:var(--home);font-weight:700}.fg .ln .un{color:var(--away);font-weight:700}
+.fg .pkl{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 </style>
 </head>
 <body>
@@ -191,6 +245,7 @@ footer{margin-top:26px;color:var(--ink2);font-size:12px;display:flex;gap:8px;ali
   </header>
   <nav role="tablist" aria-label="화면">
     <button role="tab" aria-selected="true" data-t="today">오늘 경기</button>
+    <button role="tab" aria-selected="false" data-t="rank">순위</button>
     <button role="tab" aria-selected="false" data-t="mk">시장별</button>
     <button role="tab" aria-selected="false" data-t="log">기록</button>
     <button role="tab" aria-selected="false" data-t="info">안내</button>
@@ -283,7 +338,7 @@ const METRICS={
 };
 const pct=x=>(x*100).toFixed(0)+"%";
 const $=s=>document.querySelector(s);
-let today=null,log=null,isSample=false,tab="today",metric="lift",DSEL=null,SCHED_OK=false,LD="all";
+let today=null,log=null,isSample=false,tab="today",metric="lift",LD="all",STAND=null,DAILY=null,RANKV="div",LOGV="ai",HSIG="",LOADED=0;
 const OPEN=new Set();let MINE=null,FQ="",FS="time",logFilter="all",BKMSG="";
 function mine(){if(MINE)return MINE;try{MINE=JSON.parse(localStorage.getItem("nhl_mine")||"{}")}catch(e){MINE={}}return MINE}
 function saveMine(){try{localStorage.setItem("nhl_mine",JSON.stringify(MINE))}catch(e){}scheduleSync()}
@@ -299,16 +354,17 @@ function ranking(){
 }
 function topSet(){return new Map(ranking().slice(0,2).map((r,i)=>[r.k,i+1]))}
 
-function marketBlock(g,key,title,items,top,extra,excl){
-  const m=el("div","mk"+(top?" top2":""));
-  const h=el("h3",null,(top?ICON("snow"):"")+title);
-  if(top)h.append(el("span","tag","시장 상위 "+top));
+const isPick=(g,mk,k)=>picksOf(g).some(p=>p.mk===mk&&p.key===k);
+function marketBlock(g,key,title,items,aiOn,extra,excl){
+  const m=el("div","mk"+(aiOn?" top2":""));
+  const h=el("h3",null,(aiOn?ICON("snow"):"")+title);
+  if(aiOn)h.append(el("span","tag","AI 픽"));
   if(!items.some(i=>i.od!=null))h.append(el("span","tag no","배당 없음"));
   m.append(h);if(extra)m.append(extra);
   const hd=el("div","row hd2");hd.innerHTML="<span></span><span>확정전</span><span>확정후</span><span>배당</span><span>기대값</span>";m.append(hd);
   items.forEach(it=>{
     const p=it.pf!=null?it.pf:it.pe,ev=it.od!=null?p*it.od-1:null,k=pkey(g.id,key,it.key);
-    const r=el("div","row"+(mine()[k]?" sel":""));r.setAttribute("role","button");r.tabIndex=0;r.dataset.k=k;r.dataset.mk=key;
+    const r=el("div","row"+(mine()[k]?" sel":"")+(isPick(g,key,it.key)?" aip":""));r.setAttribute("role","button");r.tabIndex=0;r.dataset.k=k;r.dataset.mk=key;
     r.innerHTML="<span>"+it.lab+"</span><span>"+pct(it.pe)+"</span><span>"+(it.pf!=null?pct(it.pf):"–")+"</span><span>"+(it.od!=null?it.od.toFixed(2):"–")+"</span><span>"+(ev!=null?(ev>=0?"+":"")+(ev*100).toFixed(1)+"%":"–")+"</span>";
     const go=()=>toggleMine(g,key,it,k,excl,r);
     r.addEventListener("click",go);r.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
@@ -333,8 +389,9 @@ function fillMine(d,g){
   Object.values(mine()).filter(v=>v.gid===g.id).forEach(v=>c.append(el("span","chip mine","내 "+v.label)));
 }
 function bar3(h,dr,a){const x=el("div","bar");x.innerHTML='<i class="h" style="width:'+h*100+'%"></i><i class="d" style="width:'+dr*100+'%"></i><i class="a" style="width:'+a*100+'%"></i>';return x}
-let LIVE={ok:false,g:{}};
-function liveOf(g){return LIVE.g[g.id]||LIVE.g[g.away+"@"+g.home]||null}
+let LIVE={ok:false,at:null,g:{}},LOGFIN={};
+/* 끝난 경기의 점수는 바뀌지 않으므로, 점수 파일이 오래됐거나 못 받아도 저장된 기록(LOGFIN)과 점수 파일의 '끝난 경기'는 그대로 보여 준다. */
+function liveOf(g){return LIVE.g[g.id]||LIVE.g[g.away+"@"+g.home]||LOGFIN[g.id]||null}
 const isFinal=x=>x&&(x.gameState==="FINAL"||x.gameState==="OFF");
 const isLive=x=>x&&(x.gameState==="LIVE"||x.gameState==="CRIT");
 function outcomeOf(g,x){
@@ -359,10 +416,39 @@ function liveText(x){
   return["",false];
 }
 function hm(iso){return kst(iso,{hour:"2-digit",minute:"2-digit",hour12:false})}
+const kstDay=iso=>new Date(new Date(iso).getTime()+9*3600e3).toISOString().slice(0,10);
+const WK=["일","월","화","수","목","금","토"];
+const kdLabel=d=>{const u=d.split("-");return (+u[1])+"/"+(+u[2])+"("+WK[new Date(d+"T12:00:00Z").getUTCDay()]+")"};
+const addDay=(d,n)=>{const x=new Date(d+"T12:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+function buildLogFin(){LOGFIN={};((log&&log.games)||[]).forEach(g=>{if(g.hs==null||!g.home)return;
+  LOGFIN[g.id]={id:g.id,gameState:"OFF",awayTeam:{abbrev:g.away,score:g["as"]},homeTeam:{abbrev:g.home,score:g.hs},gameOutcome:{lastPeriodType:g.end||"REG"}}})}
+/* 경기 상태: live 진행 중 / final 종료 / started 시작했는데 점수 없음 / lost 점수를 못 받은 채 6시간 넘게 지남 / pre 경기 전 */
+function phase(g){const x=liveOf(g);if(isFinal(x))return"final";if(isLive(x))return"live";
+  const st=new Date(g.start_kst).getTime();if(Date.now()>st+6*3600e3)return"lost";if(Date.now()>=st)return"started";return"pre"}
+const isDone=g=>{const p=phase(g);return p==="final"||p==="lost"};
+/* 홈 화면은 한국 날짜 기준 하루치만 보여 준다: 아직 안 끝난 경기가 있는 가장 이른 날 */
+function dayGroup(){
+  const by={};((today&&today.games)||[]).forEach(g=>{if(!g.start_kst)return;const d=kstDay(g.start_kst);(by[d]=by[d]||[]).push(g)});
+  const days=Object.keys(by).sort();
+  for(const d of days){if(by[d].some(g=>!isDone(g)))return{day:d,games:by[d].sort((a,b)=>a.start_kst.localeCompare(b.start_kst)),days}}
+  return{day:null,games:[],days}}
+function homeSig(){const g=dayGroup();return g.day+"|"+g.games.map(x=>x.id+phase(x)).join(",")}
+const picksOf=g=>(g.full?g.full.picks:g.picks)||[];
+function dailyPick(g){if(!DAILY||!DAILY.days||!g.start_kst)return null;const e=DAILY.days[kstDay(g.start_kst)];
+  return e&&e.pick&&String(e.pick.gid)===String(g.id)&&(e.status==="open"||e.status==="frozen")?{pick:e.pick,status:e.status}:null}
+const pctText=pk=>{if(pk.pct==null)return"기준선 대비로 고른 픽입니다(시험 분포 자료 없음) · 적중 확률 "+(pk.p*100).toFixed(0)+"%";
+  const t=(1-pk.pct)*100;return "이 시장의 시험 경기 중 "+(t<0.05?"가장 높은 수준":"상위 "+t.toFixed(1)+"%")+"의 확신 · 적중 확률 "+(pk.p*100).toFixed(0)+"%"};
+function restChip(r){if(!r)return"";if(r.streak>=3)return '<span class="rs b3">B2B2B</span>';if(r.streak===2)return '<span class="rs b2b">B2B</span>';return '<span class="rs">휴식 '+r.days+'일</span>'}
+function teamCell(g,side){const home=side==="home",c=home?g.home:g.away,sm=(NAME[c]||"")+" · "+(home?"홈":"원정");
+  return el("div","tm"+(home?"":" a"),(home?TB(c)+c:c+TB(c))+"<small>"+sm+"</small>"+restChip(g.rest&&g.rest[side]))}
+function updateHeader(){const grp=dayGroup(),e=$("#date");if(!e||!today)return;
+  if(!grp.day){e.textContent="표시할 예정 경기 없음";return}
+  const st=grp.games.map(g=>g.start_kst).sort();
+  e.textContent="한국시간 "+kdLabel(grp.day)+" 경기일 · "+grp.games.length+"경기 · "+hm(st[0])+(st.length>1?" ~ "+hm(st[st.length-1]):"")+" 시작"}
 function updateBadges(){
   const b=$("#badges");if(!b||!today)return;
-  const gs=today.games.filter(g=>(g.date||today.date)===today.date),n=gs.length,conf=gs.filter(g=>g.full).length;
-  let live=0,fin=0;gs.forEach(g=>{const x=liveOf(g);if(isLive(x))live++;else if(isFinal(x))fin++});
+  const grp=dayGroup(),gs=grp.games,n=gs.length,conf=gs.filter(g=>g.full).length;
+  let live=0,fin=0,pre=0,started=0;gs.forEach(g=>{const p=phase(g);if(p==="live"){live++;started++}else if(p==="final"||p==="lost")fin++;else if(p==="started"){started++;pre++}else pre++});
   const age=(Date.now()-new Date(today.generated_at))/60000,st=gs.map(g=>+new Date(g.start_kst)).filter(Boolean);
   const inWin=st.length&&Date.now()>Math.min(...st)-3*3600e3&&Date.now()<Math.max(...st)+5*3600e3;
   const stale=!isSample&&n>0&&inWin&&age>180;
@@ -371,20 +457,21 @@ function updateBadges(){
     isSample?["bd warn","예시 데이터"]:stale?["bd warn","업데이트 지연 · 이전 데이터 표시 중 ("+hm(today.generated_at)+")"]:["bd ok","마지막 업데이트 "+hm(today.generated_at)+" KST · 정상"],
     ["bd",ot?"배당 갱신 "+hm(ot):"배당 아직 없음"],
     ["bd",n?"라인업 확정 "+conf+"/"+n:"라인업 –"],
-    SCHED_OK?["bd","일정 직접 연결"]:null,
     today.odds_quota_left!=null?[today.odds_quota_left<100?"bd warn":"bd","배당 호출 한도 "+today.odds_quota_left+" 남음"]:null,
-    LIVE.ok?(live||fin?["bd live","● 진행 "+live+" · 종료 "+fin]:["bd","점수 연결됨 · 진행 경기 없음"]):["bd warn","점수 연결 안 됨"]
+    LIVE.ok?(live||fin?["bd live","● 진행 "+live+" · 종료 "+fin]:["bd","점수 연결됨 · 진행 경기 없음"]):started?["bd warn","점수 갱신 지연 · 잠시 후 다시 확인"]:["bd",n&&!pre?"오늘 경기 모두 종료":"경기 시작 전"]
   ];
   b.innerHTML=items.filter(Boolean).map(x=>'<span class="'+x[0]+'">'+x[1]+"</span>").join("");
   const rf=el("button","bd","↻ 새로 불러오기");rf.type="button";rf.addEventListener("click",()=>load());b.append(rf);
 }
 function stateChip(c,g){
-  const x=liveOf(g);
-  c.textContent=isLive(x)?"진행 중":isFinal(x)?"종료":"경기 전";
-  c.className="chip stc"+(isLive(x)?" pick":"");
+  const p=phase(g);
+  c.textContent=p==="live"?"진행 중":p==="final"?"종료":p==="started"?"시작됨 · 점수 확인 중":p==="lost"?"종료(점수 못 받음)":"경기 전";
+  c.className="chip stc"+(p==="live"?" pick":"");
 }
+const typing=()=>document.activeElement&&/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
 function updateLiveUI(){
-  updateBadges();
+  updateBadges();updateHeader();
+  if(tab==="today"&&homeSig()!==HSIG&&!typing()){render();return}
   document.querySelectorAll("details.game").forEach(d=>{
     const g=today.games.find(x=>String(x.id)===d.dataset.gid),box=d.querySelector(".live");
     if(!g||!box)return;
@@ -402,25 +489,29 @@ function resolveMine(){
     if(r!==undefined){v.res=r?"win":"lose";ch=true}
   });
   if(ch)saveMine();
+  return ch;
 }
+/* 점수 받는 순서: (1) 서버가 3분마다 올리는 live 브랜치 파일 (2) NHL 직접(대개 브라우저 보안 때문에 막힘) (3) data/live_scores.json.
+   20분 안에 만든 파일만 '진행 중 점수'로 믿고, 끝난 경기의 점수는 오래된 파일에서도 그대로 쓴다. */
+function liveBase(){const m=location.hostname.match(/^([\w-]+)\.github\.io$/);if(!m)return null;const r=location.pathname.split("/").filter(Boolean)[0];
+  return r?"https://raw.githubusercontent.com/"+m[1]+"/"+r+"/live/live_scores.json":null}
+async function getJson(url,ms){const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),ms||6000);
+  try{const r=await fetch(url,{cache:"no-store",signal:ac.signal});if(!r.ok)throw new Error("x");return await r.json()}finally{clearTimeout(tm)}}
 async function pollLive(){
   if(document.hidden)return;
-  try{
-    const r=await fetch("https://api-web.nhle.com/v1/score/now",{cache:"no-store"});if(!r.ok)throw new Error("x");
-    const j=await r.json();LIVE={ok:true,g:{}};
-    (j.games||[]).forEach(x=>{LIVE.g[x.id]=x;LIVE.g[x.awayTeam.abbrev+"@"+x.homeTeam.abbrev]=x});
-    resolveMine();
-  }catch(e){
-    LIVE={ok:false,g:{}};
-    try{
-      const r=await fetch("data/live_scores.json?t="+Date.now(),{cache:"no-store"});
-      if(r.ok){const j=await r.json();
-        if(Date.now()-new Date(j.generated_at)<20*60000){LIVE={ok:true,g:{}};
-          (j.games||[]).forEach(x=>{LIVE.g[x.id]=x;LIVE.g[x.awayTeam.abbrev+"@"+x.homeTeam.abbrev]=x});resolveMine()}}
-    }catch(e2){}
+  const L={ok:false,at:null,g:{}};
+  const add=(j,fresh)=>{(j.games||[]).forEach(x=>{if(!x||!x.awayTeam||!x.homeTeam)return;if(!fresh&&!isFinal(x))return;
+    if(L.g[x.id]&&!fresh)return;L.g[x.id]=x;L.g[x.awayTeam.abbrev+"@"+x.homeTeam.abbrev]=x})};
+  const srcs=[],lb=liveBase();
+  if(lb)srcs.push(()=>getJson(lb+"?t="+Date.now()));
+  srcs.push(()=>getJson("https://api-web.nhle.com/v1/score/now",4000));
+  srcs.push(()=>getJson("data/live_scores.json?t="+Date.now()));
+  for(const f of srcs){
+    try{const j=await f(),fresh=j.generated_at?Date.now()-new Date(j.generated_at)<20*60000:true;add(j,fresh);
+      if(fresh){L.ok=true;L.at=j.generated_at||null;break}}catch(e){}
   }
-  updateLiveUI();
-  if(tab==="log"&&!(document.activeElement&&document.activeElement.tagName==="INPUT"))render();
+  LIVE=L;const ch=resolveMine();updateLiveUI();
+  if(tab==="log"&&ch&&!typing())render();
 }
 const pickText=l=>l&&l.length?l.map(p=>p.label+" <span class='chip'>"+MARKETS[p.mk].split(" ")[0]+"</span>").join(" "):"없음";
 
@@ -432,67 +523,82 @@ function extraOdds(g){const o=g.odds;if(!o)return "";const a=[];
   if(o.total&&o.total.over!=null)a.push("경기 총득점 "+o.total.line+" 오버 "+o.total.over.toFixed(2)+" / 언더 "+o.total.under.toFixed(2));
   return a.join(" · ")}
 
-function plainCard(g){
-  const O=g.odds&&g.odds.two,d=el("details","game");d.dataset.gid=g.id;
-  const s=el("summary"),top=el("div","top");
-  top.append(el("span",null,kst(g.start_kst,{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" (한국시간)"));
+function aiBlock(g){
+  const m=g.full?g.full.m:g.m,d=el("div","aipick");
+  if(!m){d.className="aipick none";d.innerHTML='<div class="lb">'+ICON("snow")+'AI 픽</div><div class="sub">예측 준비 중 · 모델이 계산하면 이곳에 표시됩니다.</div>';return d}
+  const picks=picksOf(g),dp=dailyPick(g),x=liveOf(g),out=isFinal(x)?outcomeOf(g,x):null;
+  if(!picks.length&&!dp)d.className="aipick none";
+  const lb=el("div","lb",ICON("snow")+"AI 픽 · "+(g.full?"라인업 확정 후":"라인업 확정 전"));
+  if(dp)lb.append(el("span","star1","★ 오늘의 1픽"+(dp.status==="open"?" (잠정)":"")));
+  d.append(lb);
+  const row=el("div","pk"),mark=(p,star)=>{const r=out?out[p.mk+":"+p.key]:undefined;
+    row.append(el("span","pkc"+(star?" star":"")+(r===true?" hit":r===false?" miss":""),(star?"★ ":"")+p.label+(r===true?" ✓ 적중":r===false?" ✗ 실패":"")))};
+  picks.forEach(p=>mark(p,!!dp&&dp.pick.mk===p.mk&&dp.pick.key===p.key));
+  if(dp&&!picks.some(p=>p.mk===dp.pick.mk&&p.key===dp.pick.key)){mark(dp.pick,true)}
+  if(!picks.length&&!dp)row.append(el("span","sub","픽 없음 · 확신 기준(상위 20%)을 넘는 선택이 없습니다"));
+  d.append(row);
+  if(dp)d.append(el("div","sub",pctText(dp.pick)));
+  return d;
+}
+function cardHead(g,F){
+  const top=el("div","top");
+  top.append(el("span",null,kdLabel(kstDay(g.start_kst))+" "+hm(g.start_kst)));
   const chips=el("div","chips"),sc=el("span","chip stc");stateChip(sc,g);
-  chips.append(el("span","chip warn","예측 준비 중"),lineupChip(g,null),sc);
+  if(isDone(g))chips.append(el("span","doneb","DONE"));
+  if(!g.m)chips.append(el("span","chip warn","예측 준비 중"));
+  if(phase(g)==="pre"||F)chips.append(lineupChip(g,F));
+  chips.append(sc);
   if(g.odds)chips.append(el("span","chip","배당 "+hm(g.odds.t)));
-  top.append(chips);
-  const teams=el("div","teams");
-  teams.append(el("div","tm",TB(g.home)+g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+TB(g.away)+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
-  s.append(top,teams);
+  top.append(chips);return [top,chips];
+}
+function plainCard(g){
+  const O=g.odds&&g.odds.two,d=el("details","game"+(isDone(g)?" done":""));d.dataset.gid=g.id;
+  const s=el("summary"),[top]=cardHead(g,null);
+  const teams=el("div","teams");teams.append(teamCell(g,"home"),el("div","vs","vs"),teamCell(g,"away"));
+  const lv=el("div","live");lv.hidden=true;
+  s.append(top,teams,lv);
   if(O){const n=el("div","teams");n.append(el("div","pc h",O.home.toFixed(2)),el("div","vs","승패 배당"),el("div","pc a",O.away.toFixed(2)));n.lastChild.style.textAlign="right";s.append(n)}
+  s.append(aiBlock(g));
   {const x=extraOdds(g);if(x)s.append(el("div","sub",x))}
-  const lv=el("div","live");lv.hidden=true;s.append(lv);
   const [t,on]=liveText(liveOf(g));lv.textContent=t;lv.className="live"+(on?" on":"");lv.hidden=!t;
   d.append(s);return d;
 }
-function gameCard(g,tops){
+function gameCard(g){
   if(!g.m)return plainCard(g);
   const E=g.m,F=g.full?g.full.m:null,A=F||E,O=g.odds||{};
-  const ph=A.two.p_home,pa=1-ph,f=fn=>F?fn(F):null;
-  const d=el("details","game");d.dataset.gid=g.id;d.open=OPEN.has(g.id);
+  const ph=A.two.p_home,pa=1-ph,f=fn=>F?fn(F):null,has=mk=>picksOf(g).some(p=>p.mk===mk);
+  const d=el("details","game"+(isDone(g)?" done":""));d.dataset.gid=g.id;d.open=OPEN.has(g.id);
   d.addEventListener("toggle",()=>{d.open?OPEN.add(g.id):OPEN.delete(g.id)});
-  const s=el("summary"),top=el("div","top");
-  top.append(el("span",null,kst(g.start_kst,{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false})+" (한국시간)"));
-  const chips=el("div","chips");
-  chips.append(lineupChip(g,F));
-  {const sc=el("span","chip stc");stateChip(sc,g);chips.append(sc)}
-  if(g.odds)chips.append(el("span","chip","배당 "+hm(g.odds.t)));
-  ((g.full?g.full.picks:g.picks)||[]).forEach(p=>{const t=tops.get(p.mk);chips.append(el("span","chip pick"+(t?" hi":""),(t?ICON("snow")+" ":"")+p.label))});
+  const s=el("summary"),[top,chips]=cardHead(g,F);
   chips.append(el("span","mine-chips"));
-  top.append(chips);
   const teams=el("div","teams");
-  teams.append(el("div","tm",TB(g.home)+g.home+"<small>"+(NAME[g.home]||"")+" · 홈</small>"),el("div","vs","vs"),el("div","tm a",g.away+TB(g.away)+"<small>"+(NAME[g.away]||"")+" · 원정</small>"));
+  teams.append(teamCell(g,"home"),el("div","vs","vs"),teamCell(g,"away"));
   const nums=el("div","teams");
   nums.append(el("div","pc h",pct(ph)),el("div","vs","승리 확률"),el("div","pc a",pct(pa)));nums.lastChild.style.textAlign="right";
   const bar=el("div","bar");bar.innerHTML='<i class="h" style="width:'+(ph*100)+'%"></i><i class="a" style="width:'+(pa*100)+'%"></i>';
-  s.append(top,teams,nums,bar);
-  const lv=el("div","live");lv.hidden=true;s.append(lv);
-  s.append(el("div","sub",F?"홈 승리 확률: 확정 전 "+pct(E.two.p_home)+" → 확정 후 "+pct(F.two.p_home):"라인업 확정 전 모델 값입니다. 확정되면 '확정 후' 값이 추가됩니다."));
+  const lv=el("div","live");lv.hidden=true;
+  s.append(top,teams,lv,nums,bar,aiBlock(g));
+  if(!isDone(g))s.append(el("div","sub",F?"홈 승리 확률: 확정 전 "+pct(E.two.p_home)+" → 확정 후 "+pct(F.two.p_home):"라인업 확정 전 모델 값입니다. 확정되면 '확정 후' 값이 추가됩니다."));
   d.append(s);
   const b=el("div","body"),[h3,dr,a3]=A.three;
   const ai=el("div","aipk");
   ai.innerHTML="<div>AI 픽 (확정 전): "+pickText(g.picks)+"</div><div>AI 픽 (확정 후): "+(g.full?pickText(g.full.picks):"라인업 확정 뒤 갱신")+"</div><div>표의 줄을 누르면 내 픽으로 저장됩니다(이 폰에만 저장).</div>";
   b.append(ai);
-  const T=(h,a,x)=>g.home+" "+x;
   b.append(marketBlock(g,"two",MARKETS.two,[
     {lab:g.home+" 승",pl:g.home+" 승",key:"home",pe:E.two.p_home,pf:f(m=>m.two.p_home),od:O.two&&O.two.home},
-    {lab:g.away+" 승",pl:g.away+" 승",key:"away",pe:1-E.two.p_home,pf:f(m=>1-m.two.p_home),od:O.two&&O.two.away}],tops.get("two"),null,true));
+    {lab:g.away+" 승",pl:g.away+" 승",key:"away",pe:1-E.two.p_home,pf:f(m=>1-m.two.p_home),od:O.two&&O.two.away}],has("two"),null,true));
   b.append(marketBlock(g,"three",MARKETS.three,[
     {lab:"홈 승 "+g.home,pl:g.home+" 정규승",key:"home",pe:E.three[0],pf:f(m=>m.three[0]),od:O.three&&O.three.home},
     {lab:"무승부",pl:g.away+"-"+g.home+" 무승부",key:"draw",pe:E.three[1],pf:f(m=>m.three[1]),od:O.three&&O.three.draw},
-    {lab:"원정 승 "+g.away,pl:g.away+" 정규승",key:"away",pe:E.three[2],pf:f(m=>m.three[2]),od:O.three&&O.three.away}],tops.get("three"),bar3(h3,dr,a3),true));
+    {lab:"원정 승 "+g.away,pl:g.away+" 정규승",key:"away",pe:E.three[2],pf:f(m=>m.three[2]),od:O.three&&O.three.away}],has("three"),bar3(h3,dr,a3),true));
   b.append(marketBlock(g,"t25",MARKETS.t25,[
     {lab:g.home,pl:g.home+" 2.5 초과",key:"home",pe:E.t25.home,pf:f(m=>m.t25.home),od:O.t25&&O.t25.home},
-    {lab:g.away,pl:g.away+" 2.5 초과",key:"away",pe:E.t25.away,pf:f(m=>m.t25.away),od:O.t25&&O.t25.away}],tops.get("t25"),null,false));
+    {lab:g.away,pl:g.away+" 2.5 초과",key:"away",pe:E.t25.away,pf:f(m=>m.t25.away),od:O.t25&&O.t25.away}],has("t25"),null,false));
   b.append(marketBlock(g,"t35",MARKETS.t35,[
     {lab:g.home,pl:g.home+" 3.5 초과",key:"home",pe:E.t35.home,pf:f(m=>m.t35.home),od:O.t35&&O.t35.home},
-    {lab:g.away,pl:g.away+" 3.5 초과",key:"away",pe:E.t35.away,pf:f(m=>m.t35.away),od:O.t35&&O.t35.away}],tops.get("t35"),null,false));
+    {lab:g.away,pl:g.away+" 3.5 초과",key:"away",pe:E.t35.away,pf:f(m=>m.t35.away),od:O.t35&&O.t35.away}],has("t35"),null,false));
   b.append(marketBlock(g,"dog",MARKETS.dog,[
-    {lab:E.dog.team+" (약팀) 커버",pl:E.dog.team+" +1.5",key:"dog",pe:E.dog.p,pf:f(m=>m.dog.p),od:dogOd(g,E)}],tops.get("dog"),null,true));
+    {lab:E.dog.team+" (약팀) 커버",pl:E.dog.team+" +1.5",key:"dog",pe:E.dog.p,pf:f(m=>m.dog.p),od:dogOd(g,E)}],has("dog"),null,true));
   {const x=extraOdds(g);if(x)b.append(el("div","odds","참고 배당 · "+x+" (경기 총득점은 위 시장에 들어 있지 않아 참고용입니다)"))}
   b.append(el("div","odds",g.odds?g.odds.book+" · "+kst(g.odds.t,{hour:"2-digit",minute:"2-digit",hour12:false})+" 기준. 기대값은 확정 후 확률(없으면 확정 전)×배당−1 입니다. 지금까지 시장보다 낫다는 증거는 없습니다.":"이 경기의 배당은 아직 저장되지 않았습니다."));
   d.append(b);fillMine(d,g);
@@ -538,31 +644,41 @@ function renderMarkets(m){
 function render(){
   const m=$("#main");m.replaceChildren();
   if(tab==="today"){
-    const tops=topSet(),L=el("div","list"),info=el("p","odds");
-    const cnt={};let tot=0;today.games.forEach(g=>((g.full?g.full.picks:g.picks)||[]).forEach(p=>{cnt[p.mk]=(cnt[p.mk]||0)+1;tot++}));
+    const grp=dayGroup(),L=el("div","list"),info=el("p","odds");
+    HSIG=homeSig();
+    if(!grp.day){
+      m.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>지금 표시할 경기가 없습니다.</span>'));
+      m.append(el("p","odds","끝난 경기는 기록 탭의 '끝난 경기'에서 볼 수 있습니다. 다음 경기일 정보는 서버가 갱신하면 자동으로 나타납니다."));
+      return;
+    }
+    const cnt={};let tot=0,live=0,pre=0,fin=0;
+    grp.games.forEach(g=>{picksOf(g).forEach(p=>{cnt[p.mk]=(cnt[p.mk]||0)+1;tot++});const ph=phase(g);if(ph==="live")live++;else if(ph==="final"||ph==="lost")fin++;else pre++});
     const SN={two:"승패",three:"정규시간",t25:"팀득점2.5",t35:"팀득점3.5",dog:"약팀+1.5"};const parts=Object.keys(MARKETS).filter(k=>cnt[k]).map(k=>SN[k]+" "+cnt[k]);
-    info.textContent="오늘·내일·모레 경기 "+today.games.length+"개, 픽 "+tot+"개"+(parts.length?" ("+parts.join(", ")+")":"")+". 픽은 모델이 평소보다 크게 확신한 선택(상위 20%)입니다. 라인업이 확정된 경기는 확정 전/후 예측을 나란히 보여 줍니다. 눈송이 표시는 시장별 성적 상위 2개 시장입니다. 카드를 누르면 시장별 확률과 배당이 보입니다.";
+    info.textContent=kdLabel(grp.day)+" 한국시간 경기일 · 경기 "+grp.games.length+"개 (진행 "+live+" · 예정 "+pre+" · 종료 "+fin+"). AI 픽 "+tot+"개"+(parts.length?" ("+parts.join(", ")+")":"")+". 픽은 모델이 평소보다 크게 확신한 선택(상위 20%)입니다. 끝난 경기는 기록 탭에서도 볼 수 있습니다.";
     const ctl=el("div","ctl");
     ctl.innerHTML='<input type="search" id="q" placeholder="팀 검색 (예: BOS, Boston)" aria-label="팀 검색"><select id="srt" aria-label="정렬"><option value="time">시작 시간순</option><option value="lean">승리 확률 쏠림순</option><option value="ev">승패 기대값순</option></select>';
     const q=ctl.querySelector("#q"),sr=ctl.querySelector("#srt");q.value=FQ;sr.value=FS;
-    const dts=[...new Set(today.games.map(g=>g.date||today.date))].sort();
-    if(!dts.includes(DSEL))DSEL=dts.includes(today.date)?today.date:dts[0];
-    const dseg=el("div","seg");dseg.setAttribute("role","group");dseg.setAttribute("aria-label","경기일 선택");dseg.style.margin="10px 0";
-    const wk=["일","월","화","수","목","금","토"];
-    dts.forEach(d=>{const u=d.split("-"),n=today.games.filter(g=>(g.date||today.date)===d).length,t=(d===today.date?"오늘 ":"")+(+u[1])+"/"+(+u[2])+"("+wk[new Date(d+"T12:00:00Z").getUTCDay()]+") "+n;
-      const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",d===DSEL);b.addEventListener("click",()=>{DSEL=d;render()});dseg.append(b)});
     const pOf=g=>{const m=g.full?g.full.m:g.m;return m?m.two.p_home:.5};
     const evOf=g=>{const o=g.odds&&g.odds.two;if(!o)return -9;const p=pOf(g);return Math.max(p*o.home-1,(1-p)*o.away-1)};
     const fill=()=>{
       const k=FQ.trim().toLowerCase();
-      const gs=today.games.filter(g=>(g.date||today.date)===DSEL&&(!k||(g.home+" "+g.away+" "+(NAME[g.home]||"")+" "+(NAME[g.away]||"")).toLowerCase().includes(k)));
+      const gs=grp.games.filter(g=>!k||(g.home+" "+g.away+" "+(NAME[g.home]||"")+" "+(NAME[g.away]||"")).toLowerCase().includes(k));
       gs.sort(FS==="lean"?(a,b)=>Math.abs(pOf(b)-.5)-Math.abs(pOf(a)-.5):FS==="ev"?(a,b)=>evOf(b)-evOf(a):(a,b)=>a.start_kst.localeCompare(b.start_kst));
       L.replaceChildren();
-      if(!gs.length)L.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>'+(today.games.length?"이 날짜에는 표시할 경기가 없습니다.":"경기가 없습니다.")+"</span>"));
-      gs.forEach(g=>L.append(gameCard(g,tops)));
+      if(!gs.length)L.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>검색에 맞는 경기가 없습니다.</span>'));
+      gs.forEach(g=>L.append(gameCard(g)));
     };
     q.addEventListener("input",()=>{FQ=q.value;fill()});sr.addEventListener("change",()=>{FS=sr.value;fill()});
-    fill();m.append(info,dseg,ctl,L);
+    fill();
+    const de=DAILY&&DAILY.days&&DAILY.days[grp.day];
+    if(de&&de.pick&&(de.status==="open"||de.status==="frozen")){
+      const bn=el("div","banner"),pk=de.pick;
+      bn.innerHTML='<span class="star1">★ 오늘의 1픽'+(de.status==="open"?" (잠정)":"")+'</span><b>'+pk.label+'</b><span class="sub">'+pk.match+' · '+pctText(pk)+(de.status==="open"?" · 첫 경기가 시작되면 고정됩니다":"")+"</span>";
+      m.append(bn);
+    }
+    m.append(info,ctl,L);
+  }else if(tab==="rank"){
+    renderRank(m);
   }else if(tab==="mk"){
     renderMarkets(m);
   }else if(tab==="log"){
@@ -571,16 +687,105 @@ function render(){
     const n=el("div","note");
     n.innerHTML="<h2>"+ICON("snow")+"이 화면은 무엇인가</h2><p>NHL 경기 전 정보로 계산한 승패, 정규시간 결과, 팀 득점, 약팀 핸디캡 확률입니다. 하루의 모든 경기를 보여 주고, 모델이 크게 확신한 선택만 픽으로 표시합니다.</p>"+
     "<h2>"+ICON("snow")+"시장별 성적</h2><p>시장마다 적중률이 다릅니다. 기준선이 높은 시장은 숫자가 커 보이기 때문에 기준선 대비를 기본으로 순위를 매깁니다. 위 버튼으로 전체 적중률이나 확신 상위 20% 기준으로 바꿔 볼 수 있습니다.</p>"+
-    "<h2>"+ICON("snow")+"실시간 점수</h2><p>페이지가 열려 있는 동안 NHL 공개 점수 서비스에서 1분마다 점수를 받아 카드에 표시합니다. 경기가 끝나면 내 픽의 결과를 점수로 자동 판정합니다(슛아웃 득점은 득점 계산에서 뺍니다). 연결이 안 되면 상단에 '점수 연결 안 됨'이 보이고, 결과는 하루 한 번 갱신되는 기록에서 채워집니다.</p><h2>"+ICON("snow")+"배당과 픽은 어디서 오나</h2><p>픽은 이 모델이 계산한 값입니다. 다른 사이트의 예상가 픽은 가져오지 않습니다.</p>"+
+    "<h2>"+ICON("snow")+"오늘 경기 화면</h2><p>홈의 '오늘 경기'에는 한국 날짜 기준으로 하루치 경기만 보입니다. 진행 중인 경기와 그날 예정된 경기가 함께 나오고, 끝난 경기는 어둡게 바뀌며 노란 DONE 표시가 붙습니다. 그날의 경기가 모두 끝나면 화면에서 사라지고 다음 경기일이 나타납니다. 끝난 경기의 결과는 기록 탭의 '끝난 경기'에서 계속 볼 수 있습니다.</p>"+
+    "<h2>"+ICON("snow")+"AI 픽과 오늘의 1픽</h2><p>카드 위쪽의 'AI 픽'은 모델이 평소보다 크게 확신한 선택(그 시장의 시험 경기에서 확신 상위 20%)입니다. 그날의 AI 픽 중 시장별 시험 분포에서 가장 높은 곳에 있는 하나가 '오늘의 1픽'입니다. 시장마다 확률의 범위가 달라서, 확률 숫자를 그대로 비교하지 않고 '그 시장의 시험 경기 중 상위 몇 %인가'로 순위를 매깁니다. 1픽은 그날 첫 경기가 시작되면 고정되고, 그 결과만 기록 탭의 'AI 하루 1픽' 성적에 쌓입니다. 기록은 이 기능을 시작한 날부터 쌓이므로 처음에는 표본이 아주 적습니다.</p>"+
+    "<h2>"+ICON("snow")+"순위 탭</h2><p>지역(디비전)별 순위와 전체 순위입니다. 승점, 승점률, ROW(연장 이전 승 + 연장 승), 득실차 순서로 정렬합니다. 이름 아래의 W/L은 최근 6경기이며 오른쪽이 가장 최근입니다. 연장·슛아웃 패배도 L로 표시합니다. 끝난 경기를 서버가 반영할 때마다 갱신됩니다.</p>"+
+    "<h2>"+ICON("snow")+"휴식일과 B2B</h2><p>팀 이름 아래의 '휴식 N일'은 직전 경기 뒤 쉰 날 수입니다. 전날에도 경기가 있었으면 주황색 B2B(백투백), 사흘 연속이면 빨간색 B2B2B로 표시합니다. 일정이 확정된 날짜 기준이며, 직전 경기가 없으면 표시하지 않습니다.</p>"+
+    "<h2>"+ICON("snow")+"실시간 점수</h2><p>서버가 경기 시간대에 3분마다 점수를 받아 저장소의 별도 파일에 올리고, 이 페이지가 1분마다 그 파일을 읽어 카드에 표시합니다. 20분 넘게 갱신되지 않은 점수는 진행 중 점수로 믿지 않지만, 끝난 경기의 최종 점수는 바뀌지 않으므로 그대로 보여 줍니다. 경기가 끝나면 내 픽의 결과를 점수로 자동 판정합니다(슛아웃 득점은 득점 계산에서 뺍니다). 점수가 늦으면 상단에 '점수 갱신 지연'이 보입니다.</p><h2>"+ICON("snow")+"배당과 픽은 어디서 오나</h2><p>픽은 이 모델이 계산한 값입니다. 다른 사이트의 예상가 픽은 가져오지 않습니다.</p>"+
     "<p>배당은 무료 배당 서비스에서 받아 옵니다. 승패(2way)는 The Odds API의 무료 한도로 받을 수 있습니다. 약팀 +1.5는 퍽라인(±1.5) 시장과 대응하지만, 약팀이 시장의 인기 팀이면 대체 라인이 필요합니다. 정규시간 3way와 팀 득점은 SportsGameOdds가 시장 목록에 올려 두었으나, 무료 한도에서 실제로 내려오는지는 키로 직접 불러 봐야 알 수 있습니다. 배당을 받지 못한 시장은 '배당 없음'으로 표시합니다.</p>"+
     "<h2>"+ICON("snow")+"내 기록 보관</h2><p>기본은 이 폰의 브라우저 저장입니다. 기록 탭 아래에서 GitHub 저장소에 자동 저장하도록 연결할 수 있고, JSON이나 CSV로 복사해 둘 수도 있습니다.</p><h2>"+ICON("snow")+"갱신 시각과 상태</h2><p>상단 배지에 마지막 업데이트 시각, 배당 갱신 시각, 라인업 확정 경기 수, 진행·종료 경기 수가 보입니다. 3시간 넘게 갱신이 없으면 '업데이트 지연'으로 바뀌고 이전 데이터를 그대로 보여 줍니다. 새 데이터를 받지 못한 날에도 기존 화면을 지우지 않는 것이 원칙입니다.</p><h2>"+ICON("snow")+"정직하게</h2><p>25-26 시즌부터 26-27 현재까지 1,786경기를 각 시즌 이전 자료로만 학습해 시험했습니다. 승패와 3way는 두 시즌 모두 기준선보다 높았지만, 팀 득점 3.5와 약팀 +1.5는 25-26에서 기준선을 넘지 못하고 26-27에서만 넘었습니다. 모델은 26-27 결과를 보고 골랐기 때문에 실제 성능은 이보다 낮을 수 있습니다. 같은 시기 마감 배당 829경기와 비교한 승패 예측은 시장과 구별되지 않았습니다. 시장보다 낫다는 증거는 아직 없습니다. 앞으로 쌓이는 실전 기록이 유일하게 깨끗한 검증입니다.</p>"+
     "<h2>"+ICON("snow")+"기록 탭과 내 픽</h2><p>오늘 경기 카드를 펼쳐 마음에 드는 줄을 누르면 내 픽으로 저장됩니다. 저장은 이 폰의 브라우저에만 되며, 사파리 데이터를 지우면 사라집니다. 경기가 끝나면 AI 픽과 내 픽의 적중, 승률 차이를 날짜별로 보여 줍니다. 기록이 쌓여야 실제 우위가 있는지 알 수 있습니다.</p>"+
-    "<h2>"+ICON("snow")+"라인업 확정 전과 후</h2><p>경기 시작 7시간보다 먼저는 라인업 정보 없이 계산한 확정 전 모델만 보여 줍니다. 시작 7시간 전부터는 두 팀의 명단을 찾아 라인업 지표를 다시 계산합니다. 명단은 NHL 공식 확정 명단(보통 경기 1시간 전쯤), 없으면 Daily Faceoff 기자 라인업 순서로 씁니다. 두 팀 모두 둘 중 하나가 있어야 초록색 '✓ 라인업 확정'이 켜지고, 칩에 어느 명단인지 같이 적힙니다. 명단이 바뀌면(기자 라인업이 고쳐지거나 공식 명단이 뜨면) 바뀐 명단으로 다시 계산하고, 경기가 시작되면 멈춥니다. 기자 라인업은 공식 명단과 다를 수 있고, 얼마나 맞는지는 서버가 경기마다 기록하고 있습니다. 화면의 모든 시각은 한국시간이고, 상단 '미국 12/6 경기일'은 NHL이 부르는 경기 날짜입니다. 확정 후 모델은 26-27 시즌 시험에서 승패 62.3%로, 라인업 지표를 뺀 57.3%보다 높았지만 경기 수가 적고 모델을 그 시즌 결과로 골랐기 때문에 실전에서는 낮아질 수 있습니다.</p>";
+    "<h2>"+ICON("snow")+"라인업 확정 전과 후</h2><p>경기 시작 7시간보다 먼저는 라인업 정보 없이 계산한 확정 전 모델만 보여 줍니다. 시작 7시간 전부터는 두 팀의 명단을 찾아 라인업 지표를 다시 계산합니다. 명단은 NHL 공식 확정 명단(보통 경기 1시간 전쯤), 없으면 Daily Faceoff 기자 라인업 순서로 씁니다. 두 팀 모두 둘 중 하나가 있어야 초록색 '✓ 라인업 확정'이 켜지고, 칩에 어느 명단인지 같이 적힙니다. 명단이 바뀌면(기자 라인업이 고쳐지거나 공식 명단이 뜨면) 바뀐 명단으로 다시 계산하고, 경기가 시작되면 멈춥니다. 기자 라인업은 공식 명단과 다를 수 있고, 얼마나 맞는지는 서버가 경기마다 기록하고 있습니다. 화면의 모든 날짜와 시각은 한국시간입니다. 확정 후 모델은 26-27 시즌 시험에서 승패 62.3%로, 라인업 지표를 뺀 57.3%보다 높았지만 경기 수가 적고 모델을 그 시즌 결과로 골랐기 때문에 실전에서는 낮아질 수 있습니다.</p>";
     m.append(n);
   }
 }
+
 function tally(o){const n=o.w+o.l;return n?o.w+"-"+o.l+" ("+Math.round(o.w/n*100)+"%)":"–"}
+
+/* ---- 순위 탭 ---- */
+const DIVK={Atlantic:"애틀랜틱",Metropolitan:"메트로폴리탄",Central:"센트럴",Pacific:"퍼시픽"};
+const formPills=f=>'<span class="fm" role="img" aria-label="최근 '+f.length+'경기 (왼쪽이 오래된 경기)">'+f.split("").map(c=>'<i class="'+(c==="W"?"w":"l")+'">'+c+"</i>").join("")+"</span>";
+const pctS=v=>v>=1?"1.000":v.toFixed(3).replace(/^0/,"");
+function rankRow(t,all){
+  const r=el("div","rrow");
+  r.innerHTML='<span class="rn">'+(all?t.rank:t.drank)+'</span><span class="nm2">'+TB(t.team).replace('class="tb"','class="tb sm"')+"<b>"+(NAME[t.team]||t.team)+"</b>"+(all?"<small>"+t.div+"</small>":"")+"</span>"+
+    '<span class="pt">'+t.pts+"<small>승점</small></span>"+
+    '<span class="s2">'+formPills(t.form)+"<span>"+t.w+"-"+t.l+"-"+t.otl+" · "+t.gp+"경기 · 승점률 "+pctS(t.pct)+" · 득실 "+(t.gd>0?"+":"")+t.gd+"</span></span>";
+  return r}
+function renderRank(m){
+  if(!STAND||!STAND.teams||!STAND.teams.length){m.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>순위 자료를 아직 받지 못했습니다.</span>'));return}
+  const sg=el("div","seg");sg.setAttribute("role","group");sg.setAttribute("aria-label","순위 보기");
+  [["div","지역별"],["all","전체 순위"]].forEach(([k,t])=>{const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",k===RANKV);b.addEventListener("click",()=>{RANKV=k;render()});sg.append(b)});
+  m.append(sg);
+  m.append(el("p","odds","끝난 정규시즌 "+STAND.n_games+"경기 기준"+(STAND.generated_at?" · 갱신 "+kst(STAND.generated_at,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+" (한국시간)":"")+". 정렬은 승점 → 승점률 → ROW(연장 이전 승+연장 승) → 득실차입니다. 이름 아래 W/L은 최근 6경기이며 오른쪽이 가장 최근이고, 연장·슛아웃 패배도 L입니다. 승-패-연장패 순서로 적었습니다."));
+  if(RANKV==="all")STAND.teams.forEach(t=>m.append(rankRow(t,true)));
+  else Object.keys(DIVK).forEach(d=>{
+    m.append(el("div","rdiv",d+"<small>"+DIVK[d]+" 디비전</small>"));
+    STAND.teams.filter(t=>t.div===d).sort((a,b)=>a.drank-b.drank).forEach(t=>m.append(rankRow(t,false)))});
+}
+
+/* ---- 기록 탭: AI 하루 1픽 / 끝난 경기 / 기존 기록 ---- */
+const kdOf=g=>g.start_kst?kstDay(g.start_kst):addDay(g.date,1);
+const FST={};
 function renderLog(m){
+  const sg=el("div","seg");sg.setAttribute("role","group");sg.setAttribute("aria-label","기록 보기");
+  [["ai","AI 하루 1픽"],["fin","끝난 경기"],["all","픽 기록·장부"]].forEach(([k,t])=>{const b=el("button",null,t);b.type="button";b.setAttribute("aria-pressed",k===LOGV);b.addEventListener("click",()=>{LOGV=k;render()});sg.append(b)});
+  m.append(sg);
+  if(LOGV==="ai")renderDailyAI(m);else if(LOGV==="fin")renderFinished(m);else renderLogAll(m);
+}
+function renderDailyAI(m){
+  const D=(DAILY&&DAILY.days)||{},ds=Object.keys(D).sort().reverse();
+  const rows=ds.map(d=>({d,e:D[d]})).filter(x=>x.e.pick&&(x.e.status==="frozen"||x.e.status==="open"));
+  const fz=rows.filter(x=>x.e.status==="frozen"),rs=fz.filter(x=>x.e.pick.res);
+  const w=rs.filter(x=>x.e.pick.res==="win").length,l=rs.length-w;
+  m.append(el("h2","sec",ICON("snow")+"AI 성적 (하루 1픽)"));
+  m.append(el("p","odds","AI가 하루(한국 날짜) 동안 가장 확신한 픽 한 개만 성적으로 셉니다. 그날 첫 경기가 시작되면 1픽이 고정되고, 경기가 끝나면 결과가 붙습니다. 시장마다 확률 범위가 달라서 '그 시장의 시험 경기 중 상위 몇 %인가'로 순위를 매깁니다. 이 기록은 "+(ds.length?kdLabel(ds[ds.length-1]):"기능을 시작한 날")+"부터 쌓이며, 예전 기록은 확률이 저장되지 않아 이 방식으로 다시 매길 수 없습니다."));
+  const c=el("div","cards");
+  c.append(card(tally({w,l}),"적중 (승-패)"),card(rs.length?Math.round(w/rs.length*100)+"%":"–","적중률"),card(fz.length,"고정된 날 수"),card(fz.length-rs.length,"결과 대기"));
+  m.append(c);
+  const wo=rs.filter(x=>x.e.pick.odds);
+  if(wo.length){const roi=wo.reduce((a,x)=>a+(x.e.pick.res==="win"?x.e.pick.odds-1:-1),0)/wo.length;
+    m.append(el("p","odds","참고: 1픽에 1단위씩 걸었다면 수익률 "+(roi>=0?"+":"")+(roi*100).toFixed(1)+"% (배당이 있는 "+wo.length+"일 기준)."))}
+  if(rs.length&&rs.length<30)m.append(el("p","warnline","표본이 "+rs.length+"일뿐이라 적중률이 우연일 수 있습니다. 30일 이상 쌓이기 전에는 실력으로 읽지 마세요."));
+  if(!rows.length){m.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>아직 기록이 없습니다. 하루의 첫 경기가 시작되면 첫 1픽이 고정됩니다.</span>'));return}
+  const t=el("div","tbl");t.style.marginTop="10px";
+  let h="<table style='min-width:0'><tr><th>날짜</th><th>1픽 · 경기</th><th>확신도</th><th>결과</th></tr>";
+  rows.forEach(({d,e})=>{const pk=e.pick,st=e.status==="open"?"잠정":pk.res==="win"?"<span class='win'>적중</span>":pk.res==="lose"?"<span class='lose'>실패</span>":"대기";
+    h+="<tr><td>"+kdLabel(d)+"</td><td><b>"+pk.label+"</b><br><span class='sub'>"+pk.match+"</span></td><td>"+(pk.pct==null?"–":"상위 "+((1-pk.pct)*100).toFixed(1)+"%")+"<br><span class='sub'>적중 확률 "+Math.round(pk.p*100)+"%</span></td><td>"+st+"</td></tr>"});
+  t.innerHTML=h+"</table>";m.append(t);
+  m.append(el("p","odds","확신도: 그 시장의 시험 경기에서 상위 몇 %인가 · 그 선택이 맞을 확률. '잠정'은 첫 경기 시작 전이라 바뀔 수 있는 값입니다."));
+}
+function finCard(g){
+  const o=g.outcome||{},h=g.home,a=g.away,hs=g.hs,as_=g["as"],hw=hs>as_,ext=g.end==="OT"?"연장":g.end==="SO"?"슛아웃":"";
+  const c=el("div","fg");
+  c.innerHTML='<div class="f1"><span><span class="'+(hw?"ls":"wn")+'">'+a+'</span> <span class="sc">'+as_+" – "+hs+'</span> <span class="'+(hw?"wn":"ls")+'">'+h+"</span>"+(ext?" <small>"+ext+"</small>":"")+"</span><small>"+(g.start_kst?hm(g.start_kst)+" 시작":"")+"</small></div>";
+  const ln=t=>c.append(el("div","ln",t)),ou=v=>v===undefined?"–":v?'<span class="ov">오버</span>':'<span class="un">언더</span>';
+  ln("<b>승패</b> "+(hw?h:a)+" 승 ("+(hw?"홈":"원정")+(ext?" · "+ext:"")+")");
+  ln("<b>정규시간</b> "+(o["three:home"]?h+" 정규승":o["three:away"]?a+" 정규승":o["three:draw"]?"무승부 (정규시간 동점)":"–"));
+  if(o["t25:home"]!==undefined)ln("<b>팀 득점 2.5</b> "+h+" "+ou(o["t25:home"])+" · "+a+" "+ou(o["t25:away"]));
+  if(o["t35:home"]!==undefined)ln("<b>팀 득점 3.5</b> "+h+" "+ou(o["t35:home"])+" · "+a+" "+ou(o["t35:away"]));
+  if(g.dog&&o["dog:dog"]!==undefined)ln("<b>약팀 +1.5</b> "+g.dog+" "+(o["dog:dog"]?"<span class='win'>성공</span>":"<span class='lose'>실패</span>"));
+  const de=DAILY&&DAILY.days&&DAILY.days[kdOf(g)],dp=de&&de.pick&&String(de.pick.gid)===String(g.id)?de.pick:null;
+  if(g.ai&&g.ai.length){const pl=el("div","pkl");pl.innerHTML="<b>AI 픽</b>";
+    g.ai.forEach(p=>{const star=dp&&dp.mk===p.mk&&dp.key===p.key;pl.append(el("span","pkc"+(star?" star":"")+(p.res==="win"?" hit":p.res==="lose"?" miss":""),(star?"★ 1픽 ":"")+p.label+(p.res==="win"?" ✓":p.res==="lose"?" ✗":"")))});c.append(pl)}
+  else ln("<b>AI 픽</b> 없음");
+  return c}
+function renderFinished(m){
+  const gs=((log&&log.games)||[]).filter(g=>g.hs!=null&&g.home);
+  m.append(el("h2","sec",ICON("snow")+"끝난 경기 (최근 14일)"));
+  m.append(el("p","odds","최종 점수와 시장별 결과입니다. 팀 득점 오버/언더는 슛아웃 득점을 뺀 기준이고, ✓/✗는 그 경기에서 AI가 고른 픽의 적중 여부입니다."));
+  if(!gs.length){m.append(el("div","emptybox",'<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#snow"/></svg><span>끝난 경기 기록을 아직 받지 못했습니다.</span>'));return}
+  const mx=gs.map(kdOf).sort().pop(),mn=addDay(mx,-13),by={};
+  gs.forEach(g=>{const d=kdOf(g);if(d>=mn)(by[d]=by[d]||[]).push(g)});
+  Object.keys(by).sort().reverse().forEach((d,i)=>{
+    const det=el("details","fday");det.open=FST[d]!==undefined?FST[d]:i===0;
+    det.addEventListener("toggle",()=>{FST[d]=det.open});
+    det.append(el("summary",null,"<span>"+kdLabel(d)+"</span><small>"+by[d].length+"경기</small>"));
+    const list=el("div","fl");
+    by[d].sort((a,b)=>(a.start_kst||String(a.id)).localeCompare(b.start_kst||String(b.id))).forEach(g=>list.append(finCard(g)));
+    det.append(list);m.append(det)});
+}
+function renderLogAll(m){
   const gm={},byDate={},rows=[];
   const day=d=>byDate[d]||(byDate[d]={ai:{w:0,l:0},me:{w:0,l:0}});
   log.games.forEach(g=>{gm[g.id]=g;
@@ -785,38 +990,24 @@ document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()
     s.style.width=s.style.height=(10+(i%3)*3)+"px";s.innerHTML='<use href="#snow"/>';box.append(s)});
 })();
 
-const hDay=()=>new Date(Date.now()-10*3600e3).toISOString().slice(0,10);
-async function mergeSchedule(){
-  SCHED_OK=false;
-  try{
-    const day=hDay(),ac=new AbortController(),tm=setTimeout(()=>ac.abort(),7000);
-    const r=await fetch("https://api-web.nhle.com/v1/schedule/"+day,{cache:"no-store",signal:ac.signal});clearTimeout(tm);
-    if(!r.ok)throw new Error("x");const j=await r.json();
-    const end=new Date(day+"T00:00:00Z");end.setUTCDate(end.getUTCDate()+4);const last=end.toISOString().slice(0,10);
-    const have=new Map((today.games||[]).map(g=>[String(g.id),g])),out=[],seen=new Set();
-    (j.gameWeek||[]).forEach(w=>{if(!w.date||w.date<day||w.date>last)return;
-      (w.games||[]).forEach(x=>{const id=String(x.id),old=have.get(id);seen.add(id);
-        out.push(old?Object.assign({},old,{date:old.date||w.date}):{id:id,date:w.date,start_kst:new Date(x.startTimeUTC).toISOString(),home:x.homeTeam.abbrev,away:x.awayTeam.abbrev,m:null,picks:[],full:null,odds:null})})});
-    if(!out.length)throw new Error("empty");
-    (today.games||[]).forEach(g=>{if(!seen.has(String(g.id))&&(g.date||day)>=day&&(g.date||day)<=last)out.push(g)});
-    today.games=out;today.date=day;SCHED_OK=true;
-  }catch(e){SCHED_OK=false}
-}
+const getData=async n=>{try{const r=await fetch("data/"+n+"?t="+Date.now(),{cache:"no-store"});return r.ok?await r.json():null}catch(e){return null}};
 async function load(){
   try{
     const [a,b]=await Promise.all([fetch("data/predictions.json?t="+Date.now(),{cache:"no-store"}),fetch("data/history_stats.json?t="+Date.now(),{cache:"no-store"})]);
     if(!a.ok||!b.ok)throw new Error("no data");
-    today=await a.json();const hs=await b.json();log=hs.log;if(hs.market_stats)today.market_stats=hs.market_stats;
+    today=await a.json();const hs=await b.json();log=hs.log;if(hs.market_stats)today.market_stats=hs.market_stats;isSample=false;
   }catch(e){today=SAMPLE_TODAY;log=SAMPLE_LOG;isSample=true}
-  if(!isSample)await mergeSchedule();
+  if(!isSample){const r=await Promise.all([getData("standings.json"),getData("ai_daily.json")]);STAND=r[0];DAILY=r[1]}
+  buildLogFin();LOADED=Date.now();
   $("#sample").hidden=!isSample;
-  {const gs=(today.games||[]).filter(g=>(g.date||today.date)===today.date).map(g=>g.start_kst).filter(Boolean).sort(),md=x=>kst(x,{month:"numeric",day:"numeric"}),hh=x=>kst(x,{hour:"2-digit",minute:"2-digit",hour12:false}),u=today.date.split("-");
-    $("#date").textContent="미국 "+(+u[1])+"/"+(+u[2])+" 경기일"+(gs.length?" · 한국시간 "+md(gs[0])+" "+hh(gs[0])+(gs.length>1?" ~ "+(md(gs[gs.length-1])!==md(gs[0])?md(gs[gs.length-1])+" ":"")+hh(gs[gs.length-1]):"")+" 시작":"")}
+  updateHeader();
   $("#upd").textContent="갱신 "+kst(today.generated_at,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
   $("#model").textContent=today.model.name;
-  render();
+  render();updateBadges();
   if(ghOk(ghCfg())&&!window.__ghpulled){window.__ghpulled=1;ghPull().then(r=>{setGh(r.msg);if(r.n)render()}).catch(()=>{})}
   pollLive();if(!window.__poll){window.__poll=setInterval(pollLive,60000)}
+  if(!window.__reload){window.__reload=setInterval(()=>{if(!document.hidden&&!typing()&&Date.now()-LOADED>480000)load()},120000);
+    document.addEventListener("visibilitychange",()=>{if(!document.hidden){pollLive();if(Date.now()-LOADED>300000&&!typing())load()}})}
 }
 load();
 </script>
