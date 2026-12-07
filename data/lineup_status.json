@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T05:14:03+09:00",
+ "at": "2026-12-08T05:17:07+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,35 +11,6 @@
   "n": 2,
   "mean_overlap": 18.0
  },
- "dfo": {
-  "TBL": {
-   "ok": true,
-   "src": "Diandra Loux",
-   "at": "2026-12-07T15:54:06.835Z",
-   "matched": true,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "@BlueJacketsNHL",
-   "at": "2026-12-07T18:59:11.898Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYR": {
-   "ok": true,
-   "src": "Colin Stephenson",
-   "at": "2026-12-07T15:55:24.332Z",
-   "matched": true,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Kristy Flannery",
-   "at": "2026-12-07T15:57:00.716Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
