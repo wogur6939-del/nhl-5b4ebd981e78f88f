@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-07T23:03:33+09:00",
+ "generated_at": "2026-12-08T01:26:50+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -8,11 +8,11 @@
    "mk": "t35",
    "key": "away",
    "label": "COL 3.5 초과",
-   "p": 0.5209,
-   "pct": 0.9373,
+   "p": 0.5488,
+   "pct": 0.9382,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-08",
    "start": "2026-12-08T03:00:00+09:00",
    "status": "open",
