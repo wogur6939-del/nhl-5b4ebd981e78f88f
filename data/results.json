@@ -60669,5 +60669,83 @@
   "ga": 5,
   "winner": "DAL",
   "end": "REG"
+ },
+ {
+  "id": 2026020476,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "PIT",
+  "away": "SJS",
+  "gf": 2,
+  "ga": 2,
+  "winner": "PIT",
+  "end": "OT"
+ },
+ {
+  "id": 2026020477,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "STL",
+  "away": "NSH",
+  "gf": 4,
+  "ga": 4,
+  "winner": "STL",
+  "end": "OT"
+ },
+ {
+  "id": 2026020478,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "MTL",
+  "away": "OTT",
+  "gf": 1,
+  "ga": 2,
+  "winner": "OTT",
+  "end": "REG"
+ },
+ {
+  "id": 2026020479,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "CHI",
+  "away": "EDM",
+  "gf": 2,
+  "ga": 4,
+  "winner": "EDM",
+  "end": "REG"
+ },
+ {
+  "id": 2026020480,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "ANA",
+  "away": "WPG",
+  "gf": 4,
+  "ga": 3,
+  "winner": "ANA",
+  "end": "REG"
+ },
+ {
+  "id": 2026020481,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-06",
+  "ny_day": "2026-12-06",
+  "home": "SEA",
+  "away": "BUF",
+  "gf": 5,
+  "ga": 3,
+  "winner": "SEA",
+  "end": "REG"
  }
 ]
