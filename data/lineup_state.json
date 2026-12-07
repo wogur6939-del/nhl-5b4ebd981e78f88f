@@ -22,7 +22,7 @@
    "home": "MTL",
    "away": "OTT",
    "start": "2026-12-07T00:00:00Z",
-   "state": "CRIT",
+   "state": "OFF",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
@@ -191,7 +191,7 @@
    "home": "CHI",
    "away": "EDM",
    "start": "2026-12-07T00:00:00Z",
-   "state": "CRIT",
+   "state": "OFF",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
@@ -362,7 +362,7 @@
    "home": "ANA",
    "away": "WPG",
    "start": "2026-12-07T01:00:00Z",
-   "state": "LIVE",
+   "state": "FINAL",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
@@ -531,7 +531,7 @@
    "home": "SEA",
    "away": "BUF",
    "start": "2026-12-07T01:00:00Z",
-   "state": "LIVE",
+   "state": "FINAL",
    "at": "2026-12-07T07:32:32+09:00",
    "r": {
     "home": {
