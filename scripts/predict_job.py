@@ -7,7 +7,7 @@ import os, sys, io, json, time, zipfile, tempfile, datetime as dt, urllib.reques
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
-import common as C, model_core as M, features_live as F, results_live as R, lineup_live as L
+import common as C, model_core as M, features_live as F, results_live as R, lineup_live as L, evolve as E
 
 DATA = C.DATA
 MP_SHOTS = "https://peter-tanner.com/moneypuck/downloads/shots_%d.zip"
@@ -275,7 +275,7 @@ def pattern_board(res):
             if b["n"]:
                 b["hit"] = round(b["hit"] / b["n"], 4); b["ll"] = round(b["ll"] / b["n"], 4)
     C.write_json_safe("pattern_board.json", {"generated_at": dt.datetime.now(C.KST).isoformat(timespec="seconds"), "markets": board,
-                                             "rule": "패턴 교체는 시장별로 실전 200경기 이상 쌓인 뒤, 후보의 로그손실이 현재 패턴보다 0.003 이상 낮을 때만 검토(자동 교체 전 보고)"})
+                                             "rule": "패턴 교체는 evolve.py 가 맡는다: 시장별 실전 200경기 이상, 후보의 로그손실이 현재 패턴보다 0.003 이상 낮고 t값 2.5 이상일 때만 스스로 바꾼다(14일에 한 번, 기록은 evolution.json)"})
 
 
 # ---------------------------------------------------------------- 실행
@@ -309,6 +309,11 @@ def main(now=None):
     res = update_results(load_results(), today)
     settled = settle_pending(res)
     pattern_board(res)
+    try:
+        E.run(res, goals_ex_so)                                   # 실전 성적으로 패턴 스스로 교체(조건이 맞을 때만)
+        cfg = C.read_json("model_cfg.json")
+    except Exception as ex:  # noqa
+        print("자가 교체 점검 실패(건너뜀):", repr(ex))
     if up.empty:
         print("예측할 경기 없음 (정산 %d경기)" % settled); return 0
     season = int(str(up["game_id"].iloc[0])[:4])
