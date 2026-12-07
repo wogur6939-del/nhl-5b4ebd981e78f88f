@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T21:31:35+09:00",
+ "at": "2026-12-07T21:34:37+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 2,
   "mean_overlap": 18.0
  },
- "dfo": {
-  "NYI": {
-   "ok": true,
-   "src": "Andrew Gross",
-   "at": "2026-12-04T23:50:11.256Z",
-   "matched": true,
-   "bad": []
-  },
-  "COL": {
-   "ok": true,
-   "src": "Last Game (2026-12-05)",
-   "at": "2026-12-06T15:25:28.566Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
