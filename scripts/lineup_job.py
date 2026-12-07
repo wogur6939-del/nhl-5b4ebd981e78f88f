@@ -1,5 +1,6 @@
 """lineup.yml 에서 실행. 라인업 확정 후 모델(full)을 클라우드에서 계산한다.
- run     : 경기 시작 7시간 전 이후에 걸린 경기가 있으면 3분마다 반복(최대 48분, 끝나면 다시 이어서 실행 요청). 없으면 한 번만 보고 끝.
+ run     : 경기 시작 7시간 전부터 경기가 끝날 때까지 3분마다 반복(최대 48분, 끝나면 다시 이어서 실행 요청). 없으면 한 번만 보고 끝.
+           반복할 때마다 점수도 받아 live 브랜치(live_scores.json)에 올린다. 페이지가 1분마다 읽는 파일이고, main 이 아니라서 사이트 재배포가 일어나지 않는다.
  collect : (표준 라이브러리만) 선수 이력 따라잡기 -> 오늘·내일·모레 경기의 명단 수집 -> 바뀐 경기가 있으면 need=true
  predict : (pandas 등 설치 후) 바뀐 경기만 새 명단으로 라인업 지표를 다시 계산해 확률·픽을 data/full_preds.json 에 쓴다
 
@@ -11,7 +12,7 @@
 실패해도 기존 파일은 그대로 둔다."""
 import os, sys, json, time, hashlib, subprocess, datetime as dt
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import common as C, lineup_live as L
+import common as C, lineup_live as L, board as B
 
 CONFIRM_H = 7            # 경기 시작 몇 시간 전부터 확정으로 보나
 NHL_POLL_MIN = 180       # 시작 3시간 전부터 공식 명단을 확인(처음 뜨는 시각을 재기 위해 일찍 본다)
@@ -243,9 +244,11 @@ def predict(now):
     season = int(str(games["game_id"].iloc[0])[:4])
     table = J.load_table()
     fc = C.read_json("full_cuts.json") or {}
-    stale = (not fc.get("cuts")) or (now - C.parse_utc(fc["at"])).total_seconds() > 20 * 3600
+    fq = C.read_json("qs_full.json") or {}
+    stale = (not fc.get("cuts")) or (now - C.parse_utc(fc["at"])).total_seconds() > 20 * 3600 or not fq.get("qs")
     cuts = fc.get("cuts") or {}
-    preds, newcuts, log = {}, {}, []
+    qs_old = fq.get("qs") or {}
+    preds, newcuts, log, newqs = {}, {}, [], {}
     confirmed = {int(g): bool(games_all[g]["confirmed"]) for g in todo}
     for mk in J.MARKETS:
         P = pats["full/" + mk]; c = cfg["full"][mk]
@@ -253,9 +256,9 @@ def predict(now):
         ps, meta = J.fit_pred(cands, mem, mk, table, games)
         preds[mk] = (np.mean(list(ps.values()), axis=0), meta)
         if stale or cuts.get(mk) is None:
-            newcuts[mk] = J.oos_cuts(cands, mem, mk, table, season)
+            newcuts[mk], newqs[mk] = J.oos_dist(cands, mem, mk, table, season)
         else:
-            newcuts[mk] = cuts[mk]
+            newcuts[mk], newqs[mk] = cuts[mk], qs_old.get(mk)
         if any(confirmed.values()):
             allp, _ = J.fit_pred(cands, list(cands), mk, table, games, strict=False)
             for n, p in allp.items():
@@ -266,6 +269,8 @@ def predict(now):
     out = J.to_game_m(games, preds, newcuts, None)
     if stale:
         C.write_json_safe("full_cuts.json", {"at": now.astimezone(C.UTC).isoformat(timespec="seconds"), "cuts": newcuts})
+        if newqs and all(v for v in newqs.values()):          # 하루 1픽 순위 매기기용 시험 분포
+            C.write_json_safe("qs_full.json", {"at": iso(now), "qs": newqs})
     gs = fp.get("games") or {}
     for gid in todo:
         e = games_all[gid]; o = out[int(gid)]
@@ -291,13 +296,18 @@ LOOP_MIN = 48            # 한 번 켜서 최대 48분 동안 반복
 LOOP_EVERY = 180         # 반복 간격(초)
 
 
+LIVE_MAX_H = 6           # 진행 중인 경기는 시작 뒤 이 시간까지만 쫓는다(점수가 멈춘 채 남은 경기에 매달리지 않기 위해)
+
+
 def active(state, now):
-    """확정 시간대(시작 7시간 전 ~ 시작) 안에 있는 시작 전 경기가 있나"""
+    """반복해서 볼 경기가 있나: (1) 확정 시간대(시작 7시간 전 ~ 시작 5분 뒤)의 시작 전 경기, (2) 진행 중인 경기(점수를 계속 받아야 함)"""
     for e in state.get("games", {}).values():
+        m = (C.parse_utc(e["start"]) - now).total_seconds() / 60
         if e.get("state") in ("FUT", "PRE"):
-            m = (C.parse_utc(e["start"]) - now).total_seconds() / 60
             if -5 <= m <= (CONFIRM_H + 0.5) * 60:
                 return True
+        elif e.get("state") in ("LIVE", "CRIT") and m >= -LIVE_MAX_H * 60:
+            return True
     return False
 
 
@@ -346,8 +356,75 @@ def sync():
         sh("git", "pull", "--rebase", "--autostash", "-q")
 
 
+def sh_in(cmd, text=None):
+    env = dict(os.environ, GIT_AUTHOR_NAME="nhl-bot", GIT_AUTHOR_EMAIL="nhl-bot@users.noreply.github.com",
+               GIT_COMMITTER_NAME="nhl-bot", GIT_COMMITTER_EMAIL="nhl-bot@users.noreply.github.com")
+    return subprocess.run(cmd, cwd=os.path.dirname(C.DATA), input=text, capture_output=True, text=True, env=env)
+
+
+def push_live(text):
+    """점수 파일을 저장소의 live 브랜치에 올린다 (Actions 안에서만). 올릴 때마다 부모 없는 새 기록을 만들어 덮어쓰므로
+    저장소가 커지지 않고, main 브랜치는 건드리지 않아 GitHub Pages 재배포도 일어나지 않는다. 올렸으면 True."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return False
+    blob = sh_in(["git", "hash-object", "-w", "--stdin"], text)
+    if blob.returncode != 0:
+        print("live: hash-object 실패", blob.stderr[:120]); return False
+    tree = sh_in(["git", "mktree"], "100644 blob %s\tlive_scores.json\n" % blob.stdout.strip())
+    if tree.returncode != 0:
+        print("live: mktree 실패", tree.stderr[:120]); return False
+    com = sh_in(["git", "commit-tree", tree.stdout.strip(), "-m", "live"])
+    if com.returncode != 0:
+        print("live: commit-tree 실패", com.stderr[:120]); return False
+    for i in range(3):
+        r = sh_in(["git", "push", "-f", "origin", "%s:refs/heads/live" % com.stdout.strip()])
+        if r.returncode == 0:
+            return True
+        time.sleep(3)
+    print("live: push 실패", (r.stderr or "")[:160]); return False
+
+
+def baseline_sig(sc):
+    """저장소(main)의 live_scores.json 에 이미 반영된 시작·종료 경기 요약 (지금 받은 점수에 있는 경기만 비교)."""
+    ids = {str(x["id"]) for x in sc}
+    old = [x for x in ((C.read_json("live_scores.json") or {}).get("games") or []) if str(x.get("id")) in ids]
+    return B.scores_sig(old)
+
+
+def score_tick(ctx, now, fetch=None):
+    """점수를 받아 live 브랜치에 올린다. 시작·종료한 경기 집합이 바뀌면 update.yml 을 깨워 기록·순위·하루 1픽을 갱신한다(5분 간격 이상)."""
+    if fetch is None:
+        import run as R
+        fetch = R.fetch_scores
+    try:
+        sc = fetch(C.hockey_day(now))
+    except Exception as e:  # noqa
+        print("점수 받기 실패(건너뜀):", repr(e)); return
+    if not sc:
+        return
+    body = json.dumps(sc, sort_keys=True)
+    last = ctx.get("pushed_at")
+    if body != ctx.get("body") or last is None or (now - last).total_seconds() >= 600:
+        if push_live(json.dumps({"generated_at": iso(now), "games": sc}, ensure_ascii=False)):
+            ctx["body"], ctx["pushed_at"] = body, now
+    sig = B.scores_sig(sc)
+    ctx["sig"] = sig
+    if "disp_sig" not in ctx:
+        ctx["disp_sig"], ctx["disp_at"] = baseline_sig(sc), None
+    if sig != ctx["disp_sig"] and sig != "|":
+        if ctx["disp_at"] is None or (now - ctx["disp_at"]).total_seconds() >= 300:
+            dispatch("update.yml"); ctx["disp_sig"], ctx["disp_at"] = sig, now
+
+
+def flush_tick(ctx, now):
+    """반복을 마치기 전에, 아직 update.yml 에 알리지 못한 점수 변화(마지막 경기 종료 등)가 있으면 알린다."""
+    if ctx.get("sig") and ctx.get("sig") != ctx.get("disp_sig") and ctx["sig"] != "|":
+        dispatch("update.yml"); ctx["disp_sig"], ctx["disp_at"] = ctx["sig"], now
+
+
 def run_loop():
     t0 = time.time()
+    tick = {}
     last_seen = watched()
     fails = 0
     first = True
@@ -364,6 +441,7 @@ def run_loop():
                 ensure_deps()
                 predict(now)
             push("lineup update")
+            score_tick(tick, now)
             w = watched()
             if w != last_seen:                  # 확정 경기가 생기거나 명단이 바뀜 -> 페이지 파일도 곧바로 갱신
                 dispatch("update.yml"); last_seen = w
@@ -375,8 +453,10 @@ def run_loop():
                 print("연속 오류로 종료"); return 1
         state = C.read_json("lineup_state.json") or {"games": {}}
         if not active(state, dt.datetime.now(C.UTC)):
-            print("확정 시간대 경기 없음 -> 종료"); return 0
+            flush_tick(tick, dt.datetime.now(C.UTC))
+            print("반복할 경기 없음 -> 종료"); return 0
         if time.time() - t0 > LOOP_MIN * 60:
+            flush_tick(tick, dt.datetime.now(C.UTC))
             print("시간 제한 -> 다음 실행을 이어서 요청"); dispatch("lineup.yml"); return 0
         time.sleep(LOOP_EVERY)
 

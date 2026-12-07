@@ -7,6 +7,7 @@ import os, sys, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as C
 import predict as P
+import board as B
 
 SCHED = "https://api-web.nhle.com/v1/schedule/%s"
 SCORE = "https://api-web.nhle.com/v1/score/%s"
@@ -40,7 +41,7 @@ def fetch_scores(day):
     j, _ = C.get_json(SCORE % day)
     out = []
     for g in j.get("games", []):
-        out.append({"id": g["id"], "gameState": g.get("gameState"), "startTimeUTC": g.get("startTimeUTC"),
+        out.append({"id": g["id"], "gameState": g.get("gameState"), "gameType": g.get("gameType"), "startTimeUTC": g.get("startTimeUTC"),
                     "awayTeam": {"abbrev": g["awayTeam"]["abbrev"], "score": g["awayTeam"].get("score", 0)},
                     "homeTeam": {"abbrev": g["homeTeam"]["abbrev"], "score": g["homeTeam"].get("score", 0)},
                     "period": g.get("period"), "periodDescriptor": g.get("periodDescriptor"),
@@ -171,7 +172,7 @@ def settle(pred, hist, scores):
                            "odds": odds, "res": "win" if out[k] else "lose"})
         mark_top(ai)
         log["games"].append({"id": g["id"], "date": g["date"], "match": "%s @ %s" % (g["away"], g["home"]),
-                             "ai": ai, "outcome": out})
+                             "ai": ai, "outcome": out, **B.final_fields(g, x)})
         changed = True
     if changed:
         log["summary"]["n_games"] = len(log["games"])
@@ -322,6 +323,33 @@ def fetch_odds(pred, state, now, key):
     return n
 
 
+# ---------- 순위 · 휴식일 · 하루 1픽 ----------
+def board_update(pred, hist, scores_now, day, now, changed, log):
+    """results.json·기록·방금 받은 점수로 순위(standings.json), 휴식일(경기별 rest), 하루 1픽(ai_daily.json), 기록의 점수 칸을 갱신한다."""
+    results = C.read_json("results.json") or []
+    if B.backfill_history(hist, results, C.read_json("model_preds.json")):
+        changed["history"] = True
+    finals = B.collect_finals(results, hist, scores_now, day)
+    iso = now.astimezone(C.KST).isoformat(timespec="seconds")
+    if finals:
+        st = B.standings(finals, iso)
+        old = C.read_json("standings.json") or {}
+        if old.get("teams") != st["teams"]:
+            C.write_json_safe("standings.json", st)
+            log.append("순위 갱신(끝난 경기 %d)" % len(finals))
+    if B.attach_rest(pred["games"], finals):
+        changed["pred"] = True
+    daily = C.read_json("ai_daily.json") or {"generated_at": None, "days": {}}
+    qe = (C.read_json("qs_early.json") or {}).get("qs")
+    qf = (C.read_json("qs_full.json") or {}).get("qs")
+    ch = B.update_daily(daily, pred["games"], now, qe, qf, pick_odds)
+    ch = B.settle_daily(daily, hist) or ch
+    if ch:
+        daily["generated_at"] = iso
+        C.write_json_safe("ai_daily.json", daily)
+        log.append("하루 1픽 갱신")
+
+
 # ---------- 메인 ----------
 def main(now=None, key=None):
     now = now or dt.datetime.now(C.UTC)
@@ -386,6 +414,7 @@ def main(now=None, key=None):
     if attach_model(pred):
         changed["pred"] = True
 
+    scores_now = []
     starts = sorted(C.parse_utc(g["start_utc"]) for g in sched)
     if starts:
         first, last = starts[0], starts[-1]
@@ -393,6 +422,7 @@ def main(now=None, key=None):
         if first - 15 * MIN <= now <= last + 4 * 60 * MIN and not state.get("all_final"):
             sc = fetch_scores(day)
             if sc:
+                scores_now = sc
                 lv = {"generated_at": now.astimezone(C.KST).isoformat(timespec="seconds"), "games": sc}
                 C.write_json_safe("live_scores.json", lv,
                                   lambda o: None if o["games"] else "점수 목록이 비어 있음")
@@ -414,6 +444,12 @@ def main(now=None, key=None):
             pred["odds_quota_left"] = state["quota_left"]
         if P.refresh(pred, now):
             changed["pred"] = True
+
+    # 순위·휴식일·하루 1픽·끝난 경기 정보: 실패해도 위의 핵심 작업에는 영향이 없다
+    try:
+        board_update(pred, hist, scores_now, day, now, changed, log)
+    except Exception as e:  # noqa
+        log.append("보조 계산 실패(건너뜀): %r" % (e,))
 
     if changed.get("pred"):
         if starts and first - 180 * MIN <= now <= last + 6 * 60 * MIN or "오늘" in " ".join(log):

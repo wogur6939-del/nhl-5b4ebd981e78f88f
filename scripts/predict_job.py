@@ -124,18 +124,37 @@ def fit_pred(cands, names, market, train, games, season_cut=None, strict=True):
     return ps, meta
 
 
-def oos_cuts(cands, names, market, train, cur_season):
-    """현재 시즌 경기를 '그 이전 시즌만으로 학습한 모델'로 예측해 확신 상위 20% 기준선을 만든다."""
+def oos_scores(cands, names, market, train, cur_season):
+    """현재 시즌 경기를 '그 이전 시즌만으로 학습한 모델'로 예측해 시장별 '확신 점수' 배열을 만든다
+    (승패: |p-0.5|, 3way: 가장 큰 확률, 나머지: 확률). 경기가 50개 미만이면 None."""
     te = train[train["season"] == cur_season].reset_index(drop=True)
     if len(te) < 50:
         return None
     ps, meta = fit_pred(cands, names, market, train, te, season_cut=cur_season)
     p = np.mean(list(ps.values()), axis=0)
     if market == "3way":
-        return float(np.quantile(p.max(1), CUT_Q))
+        return p.max(1)
     if market == "2way":
-        return float(np.quantile(np.abs(p - 0.5), CUT_Q))
-    return float(np.quantile(p, CUT_Q))
+        return np.abs(p - 0.5)
+    return p
+
+
+def oos_cuts(cands, names, market, train, cur_season):
+    """확신 상위 20% 기준선(픽으로 표시하는 문턱)."""
+    s = oos_scores(cands, names, market, train, cur_season)
+    return None if s is None else float(np.quantile(s, CUT_Q))
+
+
+QS_N = 200       # 확신 점수 분포를 0.5% 간격 200칸(201개 값)으로 저장 -> '그 시장의 시험 분포에서 상위 몇 %인가' 계산용
+
+
+def oos_dist(cands, names, market, train, cur_season):
+    """(기준선, 분포 격자). 기준선은 oos_cuts 와 같은 값이다. 경기가 모자라면 (None, None)."""
+    s = oos_scores(cands, names, market, train, cur_season)
+    if s is None:
+        return None, None
+    qs = [round(float(x), 5) for x in np.quantile(s, np.linspace(0, 1, QS_N + 1))]
+    return float(np.quantile(s, CUT_Q)), qs
 
 
 def to_game_m(games, preds, cuts, pick_label):
@@ -186,21 +205,21 @@ def predict_games(upcoming, tg, base, rd, results_rows, table, pats, cfg, varian
     st = pd.concat(st_parts, ignore_index=True)
     feats = F.game_features(upcoming, tg, base, rd, st=st, season=cur_season)
     games = upcoming.merge(feats, on="game_id", how="left")
-    preds, cuts, log = {}, {}, []
+    preds, cuts, log, qs = {}, {}, [], {}
     for mk in MARKETS:
         P = pats[f"{variant}/{mk}"]; c = cfg[variant][mk]
         cands = pattern_list(P, c)
         mem = chosen_members(c)
         ps, meta = fit_pred(cands, mem, mk, table, games)
         preds[mk] = (np.mean(list(ps.values()), axis=0), meta)
-        cuts[mk] = oos_cuts(cands, mem, mk, table, cur_season)
+        cuts[mk], qs[mk] = oos_dist(cands, mem, mk, table, cur_season)
         # 모든 후보 패턴의 확률도 기록 (실전 성적 비교용)
         allp, _ = fit_pred(cands, list(cands), mk, table, games, strict=False)
         for n, p in allp.items():
             for i, gid in enumerate(meta["game_id"]):
                 log.append({"id": int(gid), "mk": mk, "var": variant, "cand": n, "side": meta["side"].iloc[i],
                             "p": [round(float(x), 4) for x in np.atleast_1d(p[i])]})
-    return to_game_m(upcoming, preds, cuts, None), log, games, cuts
+    return to_game_m(upcoming, preds, cuts, None), log, games, cuts, qs
 
 
 # ---------------------------------------------------------------- 자가 발전: 끝난 경기를 학습 표에 붙이기 / 후보 성적표
@@ -322,7 +341,7 @@ def main(now=None):
         tg = F.load_tg(zips)
     tg, base, rd = F.prep_tg(tg)
     table = load_table()
-    out, log, games, cuts = predict_games(up, tg, base, rd, list(res.values()), table, pats, cfg, variant="early", cur_season=season)
+    out, log, games, cuts, qs = predict_games(up, tg, base, rd, list(res.values()), table, pats, cfg, variant="early", cur_season=season)
     old = C.read_json("model_preds.json") or {"games": {}}
     gs = old.get("games", {})
     for gid, o in out.items():
@@ -333,6 +352,8 @@ def main(now=None):
     C.write_json_safe("model_preds.json", {"generated_at": now.astimezone(C.KST).isoformat(timespec="seconds"),
                                            "mp_through": str(tg["date"].max().date()), "variant": "early", "games": gs,
                                            "cuts": {k: v for k, v in cuts.items()}})
+    if qs and all(v for v in qs.values()):          # 하루 1픽 순위 매기기용 시험 분포 (페이지 데이터가 아니라 서버 계산용)
+        C.write_json_safe("qs_early.json", {"at": now.astimezone(C.KST).isoformat(timespec="seconds"), "qs": qs})
     # pending(정답 대기 학습 행) / 후보 로그
     pend = C.read_json("pending.json") or {}
     base_cols = set(pd.read_csv(os.path.join(DATA, "train_base.csv.gz"), nrows=1).columns)
