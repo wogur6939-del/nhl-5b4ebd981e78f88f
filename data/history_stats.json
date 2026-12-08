@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T12:03:36+09:00",
+ "generated_at": "2026-12-08T13:43:57+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 9,
-   "hit_model": 0.625
+   "n_games": 10,
+   "hit_model": 0.75
   },
   "games": [
    {
@@ -293,6 +293,66 @@
     "end": "SO",
     "start_kst": "2026-12-08T09:00:00+09:00",
     "dog": "CBJ"
+   },
+   {
+    "id": "2026020485",
+    "date": "2026-12-07",
+    "match": "WSH @ VAN",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "away",
+      "label": "WSH 승",
+      "p": null,
+      "odds": 1.34,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "WSH 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "WSH 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "away",
+      "label": "WSH 3.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "VAN",
+    "away": "WSH",
+    "hs": 2,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-08T11:00:00+09:00",
+    "dog": "VAN"
    }
   ]
  }
