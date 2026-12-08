@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-08T13:43:57+09:00",
+ "generated_at": "2026-12-08T15:08:02+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -125,11 +125,11 @@
   "2026020490": {
    "gid": "2026020490",
    "match": "NYR @ CAR",
-   "mk": "three",
+   "mk": "t35",
    "key": "home",
-   "label": "CAR 정규승",
-   "p": 0.7422,
-   "pct": 0.9903,
+   "label": "CAR 3.5 초과",
+   "p": 0.5636,
+   "pct": 0.9717,
    "top": true,
    "basis": "percentile",
    "variant": "early",
@@ -240,8 +240,8 @@
    "mk": "t35",
    "key": "home",
    "label": "NJD 3.5 초과",
-   "p": 0.5287,
-   "pct": 0.9468,
+   "p": 0.532,
+   "pct": 0.9504,
    "top": true,
    "basis": "percentile",
    "variant": "early",
