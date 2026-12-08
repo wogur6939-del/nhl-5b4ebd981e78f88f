@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-09T08:34:53+09:00",
+ "generated_at": "2026-12-09T08:38:03+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -93,18 +93,18 @@
   "2026020487": {
    "gid": "2026020487",
    "match": "ANA @ OTT",
-   "mk": "three",
-   "key": "home",
-   "label": "OTT 정규승",
-   "p": 0.548,
-   "pct": 0.7302,
-   "top": false,
+   "mk": "dog",
+   "key": "dog",
+   "label": "ANA +1.5",
+   "p": 0.7414,
+   "pct": 0.9221,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-09",
    "start": "2026-12-09T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.65
   },
   "2026020488": {
    "gid": "2026020488",
