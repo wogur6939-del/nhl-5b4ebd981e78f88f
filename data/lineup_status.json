@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T04:52:59+09:00",
+ "at": "2026-12-09T05:02:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,15 @@
   "n": 9,
   "mean_overlap": 18.0
  },
- "dfo": {},
+ "dfo": {
+  "MTL": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations (HTTP Error 403: Forbidden)"
+  },
+  "VGK": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations (HTTP Error 403: Forbidden)"
+  }
+ },
  "todo": []
 }
