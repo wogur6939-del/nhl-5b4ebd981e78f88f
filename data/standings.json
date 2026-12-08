@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T11:51:14+09:00",
- "n_games": 483,
+ "generated_at": "2026-12-08T12:03:36+09:00",
+ "n_games": 484,
  "teams": [
   {
    "team": "MIN",
@@ -139,6 +139,23 @@
    "drank": 3
   },
   {
+   "team": "TBL",
+   "div": "Atlantic",
+   "gp": 29,
+   "w": 17,
+   "l": 9,
+   "otl": 3,
+   "row": 17,
+   "gf": 93,
+   "ga": 86,
+   "pts": 37,
+   "pct": 0.6379,
+   "gd": 7,
+   "form": "LLWWLL",
+   "rank": 9,
+   "drank": 2
+  },
+  {
    "team": "FLA",
    "div": "Atlantic",
    "gp": 30,
@@ -152,8 +169,8 @@
    "pct": 0.6167,
    "gd": 9,
    "form": "WWLWWL",
-   "rank": 9,
-   "drank": 2
+   "rank": 10,
+   "drank": 3
   },
   {
    "team": "NSH",
@@ -169,25 +186,8 @@
    "pct": 0.6167,
    "gd": 7,
    "form": "LWLWLL",
-   "rank": 10,
-   "drank": 4
-  },
-  {
-   "team": "TBL",
-   "div": "Atlantic",
-   "gp": 28,
-   "w": 17,
-   "l": 9,
-   "otl": 2,
-   "row": 17,
-   "gf": 91,
-   "ga": 83,
-   "pts": 36,
-   "pct": 0.6429,
-   "gd": 8,
-   "form": "LLLWWL",
    "rank": 11,
-   "drank": 3
+   "drank": 4
   },
   {
    "team": "BOS",
@@ -394,6 +394,23 @@
    "drank": 5
   },
   {
+   "team": "CBJ",
+   "div": "Metropolitan",
+   "gp": 28,
+   "w": 13,
+   "l": 14,
+   "otl": 1,
+   "row": 10,
+   "gf": 71,
+   "ga": 84,
+   "pts": 27,
+   "pct": 0.4821,
+   "gd": -13,
+   "form": "LLWWWW",
+   "rank": 24,
+   "drank": 6
+  },
+  {
    "team": "TOR",
    "div": "Atlantic",
    "gp": 31,
@@ -407,7 +424,7 @@
    "pct": 0.4355,
    "gd": -10,
    "form": "WWLWLL",
-   "rank": 24,
+   "rank": 25,
    "drank": 7
   },
   {
@@ -424,7 +441,7 @@
    "pct": 0.4815,
    "gd": -6,
    "form": "WWWWLW",
-   "rank": 25,
+   "rank": 26,
    "drank": 6
   },
   {
@@ -441,7 +458,7 @@
    "pct": 0.4194,
    "gd": -34,
    "form": "WLLWLL",
-   "rank": 26,
+   "rank": 27,
    "drank": 7
   },
   {
@@ -458,7 +475,7 @@
    "pct": 0.4194,
    "gd": -38,
    "form": "WWWLLL",
-   "rank": 27,
+   "rank": 28,
    "drank": 8
   },
   {
@@ -475,23 +492,6 @@
    "pct": 0.4062,
    "gd": -26,
    "form": "LWLLLL",
-   "rank": 28,
-   "drank": 6
-  },
-  {
-   "team": "CBJ",
-   "div": "Metropolitan",
-   "gp": 27,
-   "w": 12,
-   "l": 14,
-   "otl": 1,
-   "row": 10,
-   "gf": 68,
-   "ga": 82,
-   "pts": 25,
-   "pct": 0.463,
-   "gd": -14,
-   "form": "LLLWWW",
    "rank": 29,
    "drank": 7
   },
