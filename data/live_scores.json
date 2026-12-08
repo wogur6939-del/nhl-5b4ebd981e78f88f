@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:52:54+09:00",
+ "generated_at": "2026-12-08T10:59:06+09:00",
  "games": [
   {
    "id": 2026020482,
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:16",
-    "secondsRemaining": 436,
+    "timeRemaining": "00:45",
+    "secondsRemaining": 45,
     "running": false,
     "inIntermission": true
    },
@@ -68,7 +68,7 @@
    },
    "homeTeam": {
     "abbrev": "NYR",
-    "score": 1
+    "score": 2
    },
    "period": 2,
    "periodDescriptor": {
@@ -77,10 +77,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:46",
-    "secondsRemaining": 46,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "11:30",
+    "secondsRemaining": 690,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
