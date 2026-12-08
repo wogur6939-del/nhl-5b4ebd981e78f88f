@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:08:44+09:00",
+ "generated_at": "2026-12-08T09:24:53+09:00",
  "games": [
   {
    "id": 2026020482,
@@ -37,7 +37,7 @@
    "startTimeUTC": "2026-12-08T00:00:00Z",
    "awayTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "TBL",
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "09:47",
+    "secondsRemaining": 587,
     "running": false,
     "inIntermission": false
    },
@@ -77,9 +77,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "12:23",
+    "secondsRemaining": 743,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
