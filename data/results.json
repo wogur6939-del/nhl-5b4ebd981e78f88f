@@ -60760,5 +60760,44 @@
   "ga": 1,
   "winner": "COL",
   "end": "SO"
+ },
+ {
+  "id": 2026020483,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-07",
+  "ny_day": "2026-12-07",
+  "home": "TBL",
+  "away": "CBJ",
+  "gf": 2,
+  "ga": 2,
+  "winner": "CBJ",
+  "end": "SO"
+ },
+ {
+  "id": 2026020484,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-07",
+  "ny_day": "2026-12-07",
+  "home": "NYR",
+  "away": "NJD",
+  "gf": 2,
+  "ga": 9,
+  "winner": "NJD",
+  "end": "REG"
+ },
+ {
+  "id": 2026020485,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-07",
+  "ny_day": "2026-12-07",
+  "home": "VAN",
+  "away": "WSH",
+  "gf": 2,
+  "ga": 4,
+  "winner": "WSH",
+  "end": "REG"
  }
 ]
