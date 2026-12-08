@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T03:18:03+09:00",
+ "at": "2026-12-09T03:24:21+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,51 @@
   "n": 9,
   "mean_overlap": 18.0
  },
- "dfo": {},
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Lou Korac",
+   "at": "2026-12-08T17:08:31.697Z",
+   "matched": true,
+   "bad": []
+  },
+  "COL": {
+   "ok": true,
+   "src": "Aarif Deen",
+   "at": "2026-12-08T17:47:36.668Z",
+   "matched": true,
+   "bad": []
+  },
+  "CGY": {
+   "ok": true,
+   "src": "Pat Steinberg",
+   "at": "2026-12-08T17:47:07.643Z",
+   "matched": false,
+   "bad": [
+    "Rory Kerins"
+   ]
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-06)",
+   "at": "2026-12-07T15:06:02.533Z",
+   "matched": false,
+   "bad": []
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Dylan Loucks",
+   "at": "2026-12-08T17:48:44.931Z",
+   "matched": true,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "Last Game (2026-12-06)",
+   "at": "2026-12-07T15:09:53.279Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
