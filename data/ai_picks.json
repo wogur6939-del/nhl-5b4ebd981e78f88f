@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-08T23:35:34+09:00",
+ "generated_at": "2026-12-09T02:32:41+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -80,11 +80,11 @@
    "mk": "dog",
    "key": "dog",
    "label": "MTL +1.5",
-   "p": 0.6762,
-   "pct": 0.8316,
-   "top": true,
+   "p": 0.6083,
+   "pct": 0.3732,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-09",
    "start": "2026-12-09T09:00:00+09:00",
    "status": "open",
@@ -141,18 +141,18 @@
   "2026020492": {
    "gid": "2026020492",
    "match": "PHI @ WPG",
-   "mk": "t25",
-   "key": "away",
-   "label": "PHI 2.5 초과",
-   "p": 0.6255,
-   "pct": 0.5836,
+   "mk": "dog",
+   "key": "dog",
+   "label": "PHI +1.5",
+   "p": 0.6928,
+   "pct": 0.7655,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-09",
    "start": "2026-12-09T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.45
   },
   "2026020489": {
    "gid": "2026020489",
