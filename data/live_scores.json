@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:40:41+09:00",
+ "generated_at": "2026-12-09T09:53:14+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:46",
-    "secondsRemaining": 166,
+    "timeRemaining": "09:36",
+    "secondsRemaining": 576,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -48,10 +48,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:57",
-    "secondsRemaining": 237,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "08:53",
+    "secondsRemaining": 533,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:04",
-    "secondsRemaining": 304,
+    "timeRemaining": "16:03",
+    "secondsRemaining": 963,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,10 +102,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:45",
-    "secondsRemaining": 165,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:36",
+    "secondsRemaining": 756,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -116,7 +116,7 @@
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "PHI",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "WPG",
@@ -129,10 +129,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:36",
-    "secondsRemaining": 336,
+    "timeRemaining": "14:09",
+    "secondsRemaining": 849,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -147,7 +147,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:46",
-    "secondsRemaining": 1066,
+    "timeRemaining": "09:21",
+    "secondsRemaining": 561,
     "running": true,
     "inIntermission": false
    },
