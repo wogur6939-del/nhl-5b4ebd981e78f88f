@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:32:54+09:00",
+ "generated_at": "2026-12-09T14:50:19+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -264,7 +264,7 @@
   },
   {
    "id": 2026020495,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T03:00:00Z",
    "awayTeam": {
@@ -273,21 +273,24 @@
    },
    "homeTeam": {
     "abbrev": "SJS",
-    "score": 4
+    "score": 5
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:51",
-    "secondsRemaining": 291,
-    "running": true,
+    "timeRemaining": "01:07",
+    "secondsRemaining": 67,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   }
  ]
 }
