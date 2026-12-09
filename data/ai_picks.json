@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-09T09:06:00+09:00",
+ "generated_at": "2026-12-09T09:25:11+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -165,8 +165,8 @@
    "mk": "two",
    "key": "home",
    "label": "PIT 승",
-   "p": 0.8142,
-   "pct": 0.9883,
+   "p": 0.804,
+   "pct": 0.9853,
    "top": true,
    "basis": "percentile",
    "variant": "full",

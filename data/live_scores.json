@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:15:41+09:00",
+ "generated_at": "2026-12-09T09:25:11+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:08",
-    "secondsRemaining": 908,
-    "running": true,
+    "timeRemaining": "09:53",
+    "secondsRemaining": 593,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:21",
-    "secondsRemaining": 861,
+    "timeRemaining": "09:56",
+    "secondsRemaining": 596,
     "running": true,
     "inIntermission": false
    },
@@ -66,7 +66,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:10",
-    "secondsRemaining": 910,
-    "running": true,
+    "timeRemaining": "12:07",
+    "secondsRemaining": 727,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:13",
-    "secondsRemaining": 853,
-    "running": false,
+    "timeRemaining": "10:03",
+    "secondsRemaining": 603,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -120,7 +120,7 @@
    },
    "homeTeam": {
     "abbrev": "WPG",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -129,8 +129,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:21",
-    "secondsRemaining": 1161,
+    "timeRemaining": "13:40",
+    "secondsRemaining": 820,
     "running": false,
     "inIntermission": false
    },
