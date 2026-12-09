@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:11:41+09:00",
+ "generated_at": "2026-12-09T12:36:18+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020487,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -90,7 +90,7 @@
   },
   {
    "id": 2026020490,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -119,7 +119,7 @@
   },
   {
    "id": 2026020492,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -177,7 +177,7 @@
   },
   {
    "id": 2026020491,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -195,16 +195,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:53",
-    "secondsRemaining": 953,
-    "running": false,
+    "timeRemaining": "04:50",
+    "secondsRemaining": 290,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020493,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -213,7 +213,7 @@
    },
    "homeTeam": {
     "abbrev": "CGY",
-    "score": 5
+    "score": 6
    },
    "period": 3,
    "periodDescriptor": {
@@ -222,21 +222,21 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:18",
-    "secondsRemaining": 858,
-    "running": true,
+    "timeRemaining": "03:46",
+    "secondsRemaining": 226,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020494,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
     "abbrev": "EDM",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -249,12 +249,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:51",
-    "secondsRemaining": 771,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020495,
@@ -263,11 +265,11 @@
    "startTimeUTC": "2026-12-09T03:00:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 0
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "SJS",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -276,9 +278,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:02",
-    "secondsRemaining": 1082,
-    "running": true,
+    "timeRemaining": "04:58",
+    "secondsRemaining": 298,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
