@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:53:13+09:00",
+ "generated_at": "2026-12-09T11:56:20+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -148,12 +148,12 @@
   },
   {
    "id": 2026020489,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:30:00Z",
    "awayTeam": {
     "abbrev": "CHI",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -166,8 +166,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:19",
-    "secondsRemaining": 319,
+    "timeRemaining": "02:56",
+    "secondsRemaining": 176,
     "running": true,
     "inIntermission": false
    },
@@ -193,8 +193,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:28",
-    "secondsRemaining": 688,
+    "timeRemaining": "08:16",
+    "secondsRemaining": 496,
     "running": false,
     "inIntermission": true
    },
@@ -220,8 +220,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:38",
-    "secondsRemaining": 518,
+    "timeRemaining": "05:24",
+    "secondsRemaining": 324,
     "running": false,
     "inIntermission": true
    },
@@ -247,8 +247,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:12",
-    "secondsRemaining": 312,
+    "timeRemaining": "02:00",
+    "secondsRemaining": 120,
     "running": false,
     "inIntermission": true
    },
