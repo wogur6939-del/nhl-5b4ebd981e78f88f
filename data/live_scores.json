@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:59:48+09:00",
+ "generated_at": "2026-12-09T14:32:54+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -177,7 +177,7 @@
   },
   {
    "id": 2026020491,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -206,7 +206,7 @@
   },
   {
    "id": 2026020493,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -235,7 +235,7 @@
   },
   {
    "id": 2026020494,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -264,28 +264,28 @@
   },
   {
    "id": 2026020495,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T03:00:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "SJS",
-    "score": 1
+    "score": 4
    },
-   "period": 1,
+   "period": 3,
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:01",
-    "secondsRemaining": 241,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "04:51",
+    "secondsRemaining": 291,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   }
