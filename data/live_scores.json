@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T09:06:00+09:00",
+ "generated_at": "2026-12-09T09:09:34+09:00",
  "games": [
   {
    "id": 2026020486,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -14,9 +14,18 @@
     "abbrev": "MTL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:40",
+    "secondsRemaining": 1180,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -39,16 +48,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "19:18",
+    "secondsRemaining": 1158,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020488,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -59,14 +68,23 @@
     "abbrev": "FLA",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:50",
+    "secondsRemaining": 1190,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020490,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -77,9 +95,18 @@
     "abbrev": "CAR",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:20",
+    "secondsRemaining": 1160,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
