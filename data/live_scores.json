@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:05:40+09:00",
+ "generated_at": "2026-12-09T12:11:41+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -195,8 +195,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "15:53",
+    "secondsRemaining": 953,
     "running": false,
     "inIntermission": false
    },
@@ -209,7 +209,7 @@
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "CGY",
@@ -222,8 +222,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:39",
-    "secondsRemaining": 1119,
+    "timeRemaining": "14:18",
+    "secondsRemaining": 858,
     "running": true,
     "inIntermission": false
    },
@@ -249,16 +249,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:01",
-    "secondsRemaining": 1021,
-    "running": false,
+    "timeRemaining": "12:51",
+    "secondsRemaining": 771,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020495,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T03:00:00Z",
    "awayTeam": {
@@ -269,9 +269,18 @@
     "abbrev": "SJS",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:02",
+    "secondsRemaining": 1082,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
