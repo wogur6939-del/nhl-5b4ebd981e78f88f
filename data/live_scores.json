@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:05:38+09:00",
+ "generated_at": "2026-12-09T10:11:46+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -8,11 +8,11 @@
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "period": 2,
    "periodDescriptor": {
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:15",
-    "secondsRemaining": 1155,
-    "running": true,
+    "timeRemaining": "15:37",
+    "secondsRemaining": 937,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -35,7 +35,7 @@
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "ANA",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "OTT",
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:43",
-    "secondsRemaining": 1183,
+    "timeRemaining": "16:54",
+    "secondsRemaining": 1014,
     "running": false,
     "inIntermission": false
    },
@@ -68,17 +68,17 @@
     "abbrev": "FLA",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:48",
-    "secondsRemaining": 228,
+    "timeRemaining": "19:48",
+    "secondsRemaining": 1188,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -95,17 +95,17 @@
     "abbrev": "CAR",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:22",
-    "secondsRemaining": 22,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "17:15",
+    "secondsRemaining": 1035,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -122,17 +122,17 @@
     "abbrev": "WPG",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:54",
-    "secondsRemaining": 114,
+    "timeRemaining": "18:04",
+    "secondsRemaining": 1084,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -156,9 +156,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:58",
-    "secondsRemaining": 238,
-    "running": false,
+    "timeRemaining": "01:36",
+    "secondsRemaining": 96,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -183,16 +183,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "17:59",
+    "secondsRemaining": 1079,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020493,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -203,14 +203,23 @@
     "abbrev": "CGY",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:52",
+    "secondsRemaining": 1072,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020494,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -221,9 +230,18 @@
     "abbrev": "MIN",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:50",
+    "secondsRemaining": 1070,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
