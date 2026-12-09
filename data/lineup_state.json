@@ -2390,7 +2390,7 @@
    "home": "STL",
    "away": "COL",
    "start": "2026-12-09T01:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-09T09:52:44+09:00",
    "r": {
     "home": {
@@ -2728,7 +2728,7 @@
    "home": "MIN",
    "away": "EDM",
    "start": "2026-12-09T01:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-09T09:37:20+09:00",
    "r": {
     "home": {
