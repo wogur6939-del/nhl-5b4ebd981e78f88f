@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T11:43:32+09:00",
+ "generated_at": "2026-12-09T11:49:40+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 12,
-   "hit_model": 0.6923076923076923
+   "n_games": 15,
+   "hit_model": 0.7894736842105263
   },
   "games": [
    {
@@ -412,6 +412,134 @@
     "end": "REG",
     "start_kst": "2026-12-09T09:00:00+09:00",
     "dog": "ANA"
+   },
+   {
+    "id": "2026020486",
+    "date": "2026-12-08",
+    "match": "VGK @ MTL",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "VGK 2.5 초과",
+      "p": null,
+      "odds": 1.61,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "MTL",
+    "away": "VGK",
+    "hs": 3,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-09T09:00:00+09:00",
+    "dog": "MTL"
+   },
+   {
+    "id": "2026020488",
+    "date": "2026-12-08",
+    "match": "BOS @ FLA",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "FLA +1.5",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "FLA",
+    "away": "BOS",
+    "hs": 7,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-09T09:00:00+09:00",
+    "dog": "FLA"
+   },
+   {
+    "id": "2026020490",
+    "date": "2026-12-08",
+    "match": "NYR @ CAR",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "CAR 승",
+      "p": null,
+      "odds": 1.28,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "CAR 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "CAR 3.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "CAR",
+    "away": "NYR",
+    "hs": 6,
+    "as": 0,
+    "end": "REG",
+    "start_kst": "2026-12-09T09:00:00+09:00",
+    "dog": "NYR"
    }
   ]
  }

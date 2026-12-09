@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09T11:43:32+09:00",
+ "generated_at": "2026-12-09T11:49:40+09:00",
  "games": [
   {
    "id": 2026020486,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "MTL",
@@ -21,12 +21,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:48",
-    "secondsRemaining": 48,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020487,
@@ -59,7 +61,7 @@
   },
   {
    "id": 2026020488,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -68,7 +70,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 6
+    "score": 7
    },
    "period": 3,
    "periodDescriptor": {
@@ -77,16 +79,18 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:35",
-    "secondsRemaining": 155,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020490,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -104,12 +108,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:10",
-    "secondsRemaining": 250,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020492,
@@ -147,7 +153,7 @@
    "startTimeUTC": "2026-12-09T00:30:00Z",
    "awayTeam": {
     "abbrev": "CHI",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -160,8 +166,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:26",
-    "secondsRemaining": 506,
+    "timeRemaining": "06:14",
+    "secondsRemaining": 374,
     "running": false,
     "inIntermission": false
    },
@@ -178,7 +184,7 @@
    },
    "homeTeam": {
     "abbrev": "STL",
-    "score": 3
+    "score": 4
    },
    "period": 2,
    "periodDescriptor": {
@@ -187,10 +193,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:39",
-    "secondsRemaining": 99,
+    "timeRemaining": "14:58",
+    "secondsRemaining": 898,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -214,10 +220,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:24",
-    "secondsRemaining": 84,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:06",
+    "secondsRemaining": 726,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -241,8 +247,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:57",
-    "secondsRemaining": 897,
+    "timeRemaining": "08:42",
+    "secondsRemaining": 522,
     "running": false,
     "inIntermission": true
    },
