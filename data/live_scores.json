@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:09:34+09:00",
+ "generated_at": "2026-12-09T09:15:41+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:40",
-    "secondsRemaining": 1180,
+    "timeRemaining": "15:08",
+    "secondsRemaining": 908,
     "running": true,
     "inIntermission": false
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:18",
-    "secondsRemaining": 1158,
+    "timeRemaining": "14:21",
+    "secondsRemaining": 861,
     "running": true,
     "inIntermission": false
    },
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:50",
-    "secondsRemaining": 1190,
+    "timeRemaining": "15:10",
+    "secondsRemaining": 910,
     "running": true,
     "inIntermission": false
    },
@@ -102,16 +102,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:20",
-    "secondsRemaining": 1160,
-    "running": true,
+    "timeRemaining": "14:13",
+    "secondsRemaining": 853,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020492,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -122,9 +122,18 @@
     "abbrev": "WPG",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:21",
+    "secondsRemaining": 1161,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
