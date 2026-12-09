@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T11:49:40+09:00",
- "n_games": 490,
+ "generated_at": "2026-12-09T12:05:40+09:00",
+ "n_games": 491,
  "teams": [
   {
    "team": "CAR",
@@ -462,20 +462,37 @@
    "drank": 7
   },
   {
-   "team": "CHI",
-   "div": "Central",
+   "team": "PIT",
+   "div": "Metropolitan",
    "gp": 31,
    "w": 12,
    "l": 17,
    "otl": 2,
-   "row": 12,
-   "gf": 77,
-   "ga": 115,
+   "row": 10,
+   "gf": 97,
+   "ga": 111,
    "pts": 26,
    "pct": 0.4194,
-   "gd": -38,
-   "form": "WWWLLL",
+   "gd": -14,
+   "form": "WLWLWW",
    "rank": 28,
+   "drank": 7
+  },
+  {
+   "team": "CHI",
+   "div": "Central",
+   "gp": 32,
+   "w": 12,
+   "l": 18,
+   "otl": 2,
+   "row": 12,
+   "gf": 80,
+   "ga": 120,
+   "pts": 26,
+   "pct": 0.4062,
+   "gd": -40,
+   "form": "WWLLLL",
+   "rank": 29,
    "drank": 8
   },
   {
@@ -492,23 +509,6 @@
    "pct": 0.3939,
    "gd": -27,
    "form": "WLLLLL",
-   "rank": 29,
-   "drank": 7
-  },
-  {
-   "team": "PIT",
-   "div": "Metropolitan",
-   "gp": 30,
-   "w": 11,
-   "l": 17,
-   "otl": 2,
-   "row": 9,
-   "gf": 92,
-   "ga": 108,
-   "pts": 24,
-   "pct": 0.4,
-   "gd": -16,
-   "form": "WWLWLW",
    "rank": 30,
    "drank": 8
   },
