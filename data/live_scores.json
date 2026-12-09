@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T12:45:29+09:00",
+ "generated_at": "2026-12-09T12:51:36+09:00",
  "games": [
   {
    "id": 2026020486,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -148,7 +148,7 @@
   },
   {
    "id": 2026020489,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:30:00Z",
    "awayTeam": {
@@ -177,7 +177,7 @@
   },
   {
    "id": 2026020491,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -195,12 +195,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:40",
-    "secondsRemaining": 40,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020493,
@@ -280,10 +282,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:31",
-    "secondsRemaining": 31,
+    "timeRemaining": "12:17",
+    "secondsRemaining": 737,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   }
