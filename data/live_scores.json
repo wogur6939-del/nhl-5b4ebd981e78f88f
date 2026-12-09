@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:36:18+09:00",
+ "generated_at": "2026-12-09T12:45:29+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020488,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -186,7 +186,7 @@
    },
    "homeTeam": {
     "abbrev": "STL",
-    "score": 4
+    "score": 5
    },
    "period": 3,
    "periodDescriptor": {
@@ -195,16 +195,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:50",
-    "secondsRemaining": 290,
-    "running": true,
+    "timeRemaining": "00:40",
+    "secondsRemaining": 40,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020493,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
@@ -222,12 +222,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:46",
-    "secondsRemaining": 226,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020494,
@@ -278,8 +280,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:58",
-    "secondsRemaining": 298,
+    "timeRemaining": "00:31",
+    "secondsRemaining": 31,
     "running": false,
     "inIntermission": false
    },
