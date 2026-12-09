@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T05:56:53+09:00",
+ "at": "2026-12-10T05:59:55+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,37 +11,6 @@
   "n": 24,
   "mean_overlap": 17.708
  },
- "dfo": {
-  "NJD": {
-   "ok": true,
-   "src": "Mike Morreale (Projected)",
-   "at": "2026-12-09T17:33:10.721Z",
-   "matched": false,
-   "bad": [
-    "Marc McLaughlin"
-   ]
-  },
-  "DET": {
-   "ok": true,
-   "src": "Ansar Khan",
-   "at": "2026-12-08T17:18:08.214Z",
-   "matched": true,
-   "bad": []
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Last Game (2026-12-05)",
-   "at": "2026-12-06T15:34:47.632Z",
-   "matched": false,
-   "bad": []
-  },
-  "SJS": {
-   "ok": true,
-   "src": "Last Game (2026-12-08)",
-   "at": "2026-12-09T15:23:49.683Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
