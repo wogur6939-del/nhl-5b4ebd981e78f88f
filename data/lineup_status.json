@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T10:08:31+09:00",
+ "at": "2026-12-09T10:11:35+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 9,
   "mean_overlap": 18.0
  },
- "dfo": {
-  "SJS": {
-   "ok": true,
-   "src": "Sheng Peng",
-   "at": "2026-12-08T19:40:25.461Z",
-   "matched": true,
-   "bad": []
-  },
-  "SEA": {
-   "ok": true,
-   "src": "Mike Benton",
-   "at": "2026-12-08T19:41:32.278Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
