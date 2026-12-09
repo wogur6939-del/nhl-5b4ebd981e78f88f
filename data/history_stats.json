@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T13:43:57+09:00",
+ "generated_at": "2026-12-09T11:37:22+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 10,
+   "n_games": 11,
    "hit_model": 0.75
   },
   "games": [
@@ -353,6 +353,31 @@
     "end": "REG",
     "start_kst": "2026-12-08T11:00:00+09:00",
     "dog": "VAN"
+   },
+   {
+    "id": "2026020492",
+    "date": "2026-12-08",
+    "match": "PHI @ WPG",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "WPG",
+    "away": "PHI",
+    "hs": 4,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-09T09:00:00+09:00",
+    "dog": "PHI"
    }
   ]
  }
