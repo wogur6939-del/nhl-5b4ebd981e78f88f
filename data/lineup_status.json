@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T05:23:17+09:00",
+ "at": "2026-12-10T05:26:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 24,
   "mean_overlap": 17.708
  },
- "dfo": {
-  "DAL": {
-   "ok": true,
-   "src": "Robert Tiffin",
-   "at": "2026-12-09T16:17:47.289Z",
-   "matched": true,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Mark Masters",
-   "at": "2026-12-08T17:16:49.472Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
