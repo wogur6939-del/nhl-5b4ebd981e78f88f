@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:11:46+09:00",
+ "generated_at": "2026-12-09T10:17:26+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "MTL",
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:37",
-    "secondsRemaining": 937,
+    "timeRemaining": "12:42",
+    "secondsRemaining": 762,
     "running": false,
     "inIntermission": false
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:54",
-    "secondsRemaining": 1014,
+    "timeRemaining": "12:40",
+    "secondsRemaining": 760,
     "running": false,
     "inIntermission": false
    },
@@ -62,7 +62,7 @@
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "FLA",
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:48",
-    "secondsRemaining": 1188,
-    "running": false,
+    "timeRemaining": "15:03",
+    "secondsRemaining": 903,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:15",
-    "secondsRemaining": 1035,
+    "timeRemaining": "14:02",
+    "secondsRemaining": 842,
     "running": true,
     "inIntermission": false
    },
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:04",
-    "secondsRemaining": 1084,
-    "running": false,
+    "timeRemaining": "13:40",
+    "secondsRemaining": 820,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -156,10 +156,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:36",
-    "secondsRemaining": 96,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:03",
+    "secondsRemaining": 843,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -174,7 +174,7 @@
    },
    "homeTeam": {
     "abbrev": "STL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:59",
-    "secondsRemaining": 1079,
-    "running": true,
+    "timeRemaining": "13:55",
+    "secondsRemaining": 835,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -197,7 +197,7 @@
    "startTimeUTC": "2026-12-09T01:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CGY",
@@ -210,8 +210,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:52",
-    "secondsRemaining": 1072,
+    "timeRemaining": "14:09",
+    "secondsRemaining": 849,
     "running": true,
     "inIntermission": false
    },
@@ -237,9 +237,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:50",
-    "secondsRemaining": 1070,
-    "running": false,
+    "timeRemaining": "16:22",
+    "secondsRemaining": 982,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
