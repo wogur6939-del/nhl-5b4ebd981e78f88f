@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-10T05:32:30+09:00",
+ "generated_at": "2026-12-10T08:05:20+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -257,18 +257,18 @@
   "2026020496": {
    "gid": "2026020496",
    "match": "DET @ NJD",
-   "mk": "t35",
+   "mk": "two",
    "key": "home",
-   "label": "NJD 3.5 초과",
-   "p": 0.5345,
-   "pct": 0.9522,
-   "top": true,
+   "label": "NJD 승",
+   "p": 0.6222,
+   "pct": 0.6021,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-10",
    "start": "2026-12-10T09:00:00+09:00",
    "status": "open",
-   "odds": 1.91
+   "odds": 1.51
   },
   "2026020497": {
    "gid": "2026020497",
