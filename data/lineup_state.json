@@ -1545,7 +1545,7 @@
    "home": "OTT",
    "away": "ANA",
    "start": "2026-12-09T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-09T08:40:55+09:00",
    "r": {
     "home": {
@@ -1714,7 +1714,7 @@
    "home": "FLA",
    "away": "BOS",
    "start": "2026-12-09T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-09T08:40:55+09:00",
    "r": {
     "home": {
