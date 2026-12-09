@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-10T08:36:32+09:00",
+ "generated_at": "2026-12-10T08:48:54+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -260,8 +260,8 @@
    "mk": "two",
    "key": "home",
    "label": "NJD 승",
-   "p": 0.6222,
-   "pct": 0.6021,
+   "p": 0.6252,
+   "pct": 0.6112,
    "top": false,
    "basis": "percentile",
    "variant": "full",
