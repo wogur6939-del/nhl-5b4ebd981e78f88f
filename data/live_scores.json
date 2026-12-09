@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:37:22+09:00",
+ "generated_at": "2026-12-09T11:43:32+09:00",
  "games": [
   {
    "id": 2026020486,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:38",
-    "secondsRemaining": 218,
+    "timeRemaining": "00:48",
+    "secondsRemaining": 48,
     "running": false,
     "inIntermission": false
    },
@@ -30,7 +30,7 @@
   },
   {
    "id": 2026020487,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -48,16 +48,18 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:12",
-    "secondsRemaining": 12,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020488,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -75,16 +77,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:30",
-    "secondsRemaining": 330,
-    "running": false,
+    "timeRemaining": "02:35",
+    "secondsRemaining": 155,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020490,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-09T00:00:00Z",
    "awayTeam": {
@@ -93,7 +95,7 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 5
+    "score": 6
    },
    "period": 3,
    "periodDescriptor": {
@@ -102,8 +104,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:12",
-    "secondsRemaining": 432,
+    "timeRemaining": "04:10",
+    "secondsRemaining": 250,
     "running": true,
     "inIntermission": false
    },
@@ -158,9 +160,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:31",
-    "secondsRemaining": 691,
-    "running": true,
+    "timeRemaining": "08:26",
+    "secondsRemaining": 506,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -185,8 +187,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:25",
-    "secondsRemaining": 325,
+    "timeRemaining": "01:39",
+    "secondsRemaining": 99,
     "running": false,
     "inIntermission": false
    },
@@ -212,9 +214,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:13",
-    "secondsRemaining": 253,
-    "running": false,
+    "timeRemaining": "01:24",
+    "secondsRemaining": 84,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -239,10 +241,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:30",
-    "secondsRemaining": 150,
+    "timeRemaining": "14:57",
+    "secondsRemaining": 897,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T11:37:22+09:00",
+ "generated_at": "2026-12-09T11:43:32+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 11,
-   "hit_model": 0.75
+   "n_games": 12,
+   "hit_model": 0.6923076923076923
   },
   "games": [
    {
@@ -378,6 +378,40 @@
     "end": "REG",
     "start_kst": "2026-12-09T09:00:00+09:00",
     "dog": "PHI"
+   },
+   {
+    "id": "2026020487",
+    "date": "2026-12-08",
+    "match": "ANA @ OTT",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "ANA +1.5",
+      "p": null,
+      "odds": 1.65,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "OTT",
+    "away": "ANA",
+    "hs": 6,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-09T09:00:00+09:00",
+    "dog": "ANA"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T11:37:22+09:00",
- "n_games": 486,
+ "generated_at": "2026-12-09T11:43:32+09:00",
+ "n_games": 487,
  "teams": [
   {
    "team": "MIN",
@@ -71,6 +71,23 @@
    "drank": 1
   },
   {
+   "team": "OTT",
+   "div": "Atlantic",
+   "gp": 33,
+   "w": 21,
+   "l": 9,
+   "otl": 3,
+   "row": 19,
+   "gf": 108,
+   "ga": 90,
+   "pts": 45,
+   "pct": 0.6818,
+   "gd": 18,
+   "form": "LWLWWW",
+   "rank": 5,
+   "drank": 1
+  },
+  {
    "team": "COL",
    "div": "Central",
    "gp": 30,
@@ -84,25 +101,8 @@
    "pct": 0.7167,
    "gd": 41,
    "form": "WWWWWW",
-   "rank": 5,
-   "drank": 2
-  },
-  {
-   "team": "OTT",
-   "div": "Atlantic",
-   "gp": 32,
-   "w": 20,
-   "l": 9,
-   "otl": 3,
-   "row": 18,
-   "gf": 102,
-   "ga": 89,
-   "pts": 43,
-   "pct": 0.6719,
-   "gd": 13,
-   "form": "WLWLWW",
    "rank": 6,
-   "drank": 1
+   "drank": 2
   },
   {
    "team": "VGK",
@@ -362,17 +362,17 @@
   {
    "team": "ANA",
    "div": "Pacific",
-   "gp": 31,
+   "gp": 32,
    "w": 14,
-   "l": 15,
+   "l": 16,
    "otl": 2,
    "row": 14,
-   "gf": 118,
-   "ga": 117,
+   "gf": 119,
+   "ga": 123,
    "pts": 30,
-   "pct": 0.4839,
-   "gd": 1,
-   "form": "WLLLWW",
+   "pct": 0.4688,
+   "gd": -4,
+   "form": "LLLWWL",
    "rank": 22,
    "drank": 4
   },
