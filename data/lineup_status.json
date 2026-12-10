@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T09:14:01+09:00",
+ "at": "2026-12-10T09:57:51+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -13,12 +13,18 @@
  },
  "dfo": {
   "LAK": {
-   "ok": false,
-   "err": "요청 실패: https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations (HTTP Error 403: Forbidden)"
+   "ok": true,
+   "src": "Last Game (2026-12-05)",
+   "at": "2026-12-06T15:34:47.632Z",
+   "matched": false,
+   "bad": []
   },
   "SJS": {
-   "ok": false,
-   "err": "요청 실패: https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations (HTTP Error 403: Forbidden)"
+   "ok": true,
+   "src": "Last Game (2026-12-08)",
+   "at": "2026-12-09T15:23:49.683Z",
+   "matched": false,
+   "bad": []
   }
  },
  "todo": []
