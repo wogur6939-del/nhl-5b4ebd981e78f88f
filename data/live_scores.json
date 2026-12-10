@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:47:48+09:00",
+ "generated_at": "2026-12-10T10:28:11+09:00",
  "games": [
   {
    "id": 2026020496,
@@ -12,19 +12,19 @@
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 4
+    "score": 6
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:42",
-    "secondsRemaining": 1002,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "08:26",
+    "secondsRemaining": 506,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -48,10 +48,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:01",
-    "secondsRemaining": 1141,
+    "timeRemaining": "09:01",
+    "secondsRemaining": 541,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
