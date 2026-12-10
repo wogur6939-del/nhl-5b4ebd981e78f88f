@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:36:17+09:00",
+ "generated_at": "2026-12-10T11:51:31+09:00",
  "games": [
   {
    "id": 2026020496,
@@ -41,7 +41,7 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -50,16 +50,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:46",
-    "secondsRemaining": 1186,
-    "running": false,
+    "timeRemaining": "09:43",
+    "secondsRemaining": 583,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020498,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T02:30:00Z",
    "awayTeam": {
@@ -70,9 +70,18 @@
     "abbrev": "LAK",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:58",
+    "secondsRemaining": 1138,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
