@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-11T08:51:03+09:00",
+ "generated_at": "2026-12-11T08:54:17+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -391,18 +391,18 @@
   "2026020504": {
    "gid": "2026020504",
    "match": "CGY @ NYI",
-   "mk": "dog",
-   "key": "dog",
-   "label": "CGY +1.5",
-   "p": 0.6816,
-   "pct": 0.8614,
-   "top": true,
+   "mk": "t25",
+   "key": "away",
+   "label": "CGY 2.5 초과",
+   "p": 0.6071,
+   "pct": 0.5325,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-11",
    "start": "2026-12-11T09:00:00+09:00",
    "status": "open",
-   "odds": 1.58
+   "odds": 1.83
   },
   "2026020505": {
    "gid": "2026020505",
