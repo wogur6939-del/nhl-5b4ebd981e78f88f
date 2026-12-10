@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:28:11+09:00",
+ "generated_at": "2026-12-10T11:20:47+09:00",
  "games": [
   {
    "id": 2026020496,
@@ -14,16 +14,16 @@
     "abbrev": "NJD",
     "score": 6
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:26",
-    "secondsRemaining": 506,
-    "running": true,
+    "timeRemaining": "08:03",
+    "secondsRemaining": 483,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -39,17 +39,17 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:01",
-    "secondsRemaining": 541,
+    "timeRemaining": "13:20",
+    "secondsRemaining": 800,
     "running": false,
     "inIntermission": true
    },
@@ -57,7 +57,7 @@
   },
   {
    "id": 2026020498,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T02:30:00Z",
    "awayTeam": {
