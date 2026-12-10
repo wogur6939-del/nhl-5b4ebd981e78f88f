@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T08:50:46+09:00",
+ "at": "2026-12-11T08:53:57+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,63 +11,11 @@
   "n": 27,
   "mean_overlap": 17.704
  },
- "dfo": {
-  "EDM": {
-   "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-10T16:53:32.087Z",
-   "matched": true,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "@penguins",
-   "at": "2026-12-10T23:42:39.575Z",
-   "matched": true,
-   "bad": []
-  },
-  "CGY": {
-   "ok": true,
-   "src": "Derek Wills",
-   "at": "2026-12-10T16:54:21.083Z",
-   "matched": false,
-   "bad": [
-    "Rory Kerins"
-   ]
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Connor Hrabchak",
-   "at": "2026-12-10T16:09:56.637Z",
-   "matched": true,
-   "bad": []
-  },
-  "CHI": {
-   "ok": true,
-   "src": "Mark Lazerus",
-   "at": "2026-12-10T16:50:10.650Z",
-   "matched": true,
-   "bad": []
-  },
-  "SEA": {
-   "ok": true,
-   "src": "@sound_hockey",
-   "at": "2026-12-10T17:57:17.286Z",
-   "matched": false,
-   "bad": [
-    "Oscar Fisker Mølgaard"
-   ]
-  },
-  "WSH": {
-   "ok": true,
-   "src": "Last Game (2026-12-07)",
-   "at": "2026-12-08T14:48:37.360Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": [
-  "2026020502",
-  "2026020503"
+  "2026020499",
+  "2026020503",
+  "2026020504",
+  "2026020506"
  ]
 }
