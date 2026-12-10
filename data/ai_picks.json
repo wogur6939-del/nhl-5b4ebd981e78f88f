@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-11T08:38:21+09:00",
+ "generated_at": "2026-12-11T08:47:53+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -311,14 +311,14 @@
   "2026020499": {
    "gid": "2026020499",
    "match": "EDM @ BUF",
-   "mk": "t25",
+   "mk": "three",
    "key": "away",
-   "label": "EDM 2.5 초과",
-   "p": 0.6842,
-   "pct": 0.8143,
-   "top": true,
+   "label": "EDM 정규승",
+   "p": 0.4923,
+   "pct": 0.5801,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-11",
    "start": "2026-12-11T09:00:00+09:00",
    "status": "open",
