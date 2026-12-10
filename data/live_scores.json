@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:10:18+09:00",
+ "generated_at": "2026-12-10T14:35:59+09:00",
  "games": [
   {
    "id": 2026020496,
@@ -61,16 +61,16 @@
   },
   {
    "id": 2026020498,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T02:30:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "LAK",
-    "score": 5
+    "score": 6
    },
    "period": 3,
    "periodDescriptor": {
@@ -79,12 +79,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:20",
-    "secondsRemaining": 380,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }
