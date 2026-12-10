@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T09:10:13+09:00",
+ "at": "2026-12-10T09:14:01+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -21,7 +21,5 @@
    "err": "요청 실패: https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations (HTTP Error 403: Forbidden)"
   }
  },
- "todo": [
-  "2026020497"
- ]
+ "todo": []
 }
