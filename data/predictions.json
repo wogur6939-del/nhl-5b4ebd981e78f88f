@@ -43,24 +43,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 2.0,
-     "away": 1.84
+     "home": 2.08,
+     "away": 1.78
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": 1.61,
+     "away": null
+    },
+    "t35": {
+     "home": null,
+     "away": 2.08
+    },
     "dog": {
-     "home": 1.4,
+     "home": 1.43,
      "away": null,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.5,
-     "over": 1.97,
-     "under": 1.86
+     "over": 1.9,
+     "under": 1.93
+    },
+    "tt": {
+     "home": {
+      "line": 2.5,
+      "over": 1.61,
+      "under": 2.28
+     },
+     "away": {
+      "line": 3.5,
+      "over": 2.08,
+      "under": 1.7
+     }
     }
    },
    "rest": {
@@ -135,24 +153,42 @@
    },
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.62,
-     "away": 2.36
+     "home": 1.59,
+     "away": 2.44
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.61
+    },
+    "t35": {
+     "home": 1.73,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.57,
+     "away": 1.6,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.5,
-     "over": 1.73,
-     "under": 2.15
+     "over": 1.7,
+     "under": 2.21
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 1.73,
+      "under": 2.05
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.61,
+      "under": 2.28
+     }
     }
    },
    "rest": {
@@ -204,24 +240,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.79,
-     "away": 2.06
+     "home": 1.76,
+     "away": 2.12
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.71
+    },
+    "t35": {
+     "home": 2.37,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.41,
+     "away": 1.42,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 5.5,
-     "over": 1.81,
-     "under": 2.01
+     "over": 1.85,
+     "under": 1.97
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 2.37,
+      "under": 1.57
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.71,
+      "under": 2.05
+     }
     }
    },
    "rest": {
@@ -296,24 +350,42 @@
    },
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.66,
-     "away": 2.28
+     "home": 1.6,
+     "away": 2.41
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.81
+    },
+    "t35": {
+     "home": 2.07,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.5,
+     "away": 1.54,
      "odds": null,
      "line": 1.5
     },
     "total": {
-     "line": 6.0,
-     "over": 1.97,
-     "under": 1.86
+     "line": 5.5,
+     "over": 1.81,
+     "under": 2.03
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 2.07,
+      "under": 1.71
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.81,
+      "under": 1.91
+     }
     }
    },
    "rest": {
@@ -359,24 +431,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.56,
-     "away": 2.5
+     "home": 1.5,
+     "away": 2.67
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.8
+    },
+    "t35": {
+     "home": 1.79,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.61,
+     "away": 1.69,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.5,
-     "over": 1.87,
-     "under": 1.95
+     "over": 1.93,
+     "under": 1.89
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 1.79,
+      "under": 1.96
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.8,
+      "under": 1.93
+     }
     }
    },
    "rest": {
@@ -428,24 +518,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.58,
-     "away": 2.45
+     "home": 1.57,
+     "away": 2.5
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.83
+    },
+    "t35": {
+     "home": 2.01,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.56,
+     "away": 1.58,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.0,
-     "over": 1.92,
-     "under": 1.92
+     "over": 1.98,
+     "under": 1.86
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 2.01,
+      "under": 1.75
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.83,
+      "under": 1.91
+     }
     }
    },
    "rest": {
@@ -526,24 +634,42 @@
    },
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 2.3,
-     "away": 1.65
+     "home": 2.19,
+     "away": 1.71
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": 1.73,
+     "away": null
+    },
+    "t35": {
+     "home": null,
+     "away": 2.31
+    },
     "dog": {
-     "home": 1.5,
+     "home": 1.47,
      "away": null,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 5.5,
-     "over": 1.8,
-     "under": 2.06
+     "over": 1.81,
+     "under": 2.04
+    },
+    "tt": {
+     "home": {
+      "line": 2.5,
+      "over": 1.73,
+      "under": 2.02
+     },
+     "away": {
+      "line": 3.5,
+      "over": 2.31,
+      "under": 1.6
+     }
     }
    },
    "rest": {
@@ -624,24 +750,42 @@
    },
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.43,
-     "away": 2.91
+     "home": 1.44,
+     "away": 2.89
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.92
+    },
+    "t35": {
+     "home": 1.79,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.73,
+     "away": 1.74,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.0,
-     "over": 1.91,
-     "under": 1.92
+     "over": 1.82,
+     "under": 2.03
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 1.79,
+      "under": 1.96
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.92,
+      "under": 1.82
+     }
     }
    },
    "rest": {
@@ -698,17 +842,23 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 1.76,
-     "away": 2.11
+     "home": 1.69,
+     "away": 2.23
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": null,
+     "away": 1.65
+    },
+    "t35": {
+     "home": 2.05,
+     "away": null
+    },
     "dog": {
      "home": null,
-     "away": 1.44,
+     "away": 1.47,
      "odds": null,
      "line": 1.5
     },
@@ -716,6 +866,18 @@
      "line": 6.5,
      "over": 1.99,
      "under": 1.84
+    },
+    "tt": {
+     "home": {
+      "line": 3.5,
+      "over": 2.05,
+      "under": 1.72
+     },
+     "away": {
+      "line": 2.5,
+      "over": 1.65,
+      "under": 2.21
+     }
     }
    },
    "rest": {
@@ -772,24 +934,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 2.89,
-     "away": 1.44
+     "home": 3.32,
+     "away": 1.36
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": 1.98,
+     "away": null
+    },
+    "t35": {
+     "home": null,
+     "away": 1.65
+    },
     "dog": {
-     "home": 1.77,
+     "home": 1.92,
      "away": null,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.5,
-     "over": 1.94,
-     "under": 1.89
+     "over": 1.92,
+     "under": 1.9
+    },
+    "tt": {
+     "home": {
+      "line": 2.5,
+      "over": 1.98,
+      "under": 1.77
+     },
+     "away": {
+      "line": 3.5,
+      "over": 1.65,
+      "under": 2.21
+     }
     }
    },
    "rest": {
@@ -851,24 +1031,42 @@
    "full": null,
    "odds": {
     "book": "평균 9곳",
-    "t": "2026-12-10T20:02:42+09:00",
+    "t": "2026-12-11T05:54:22+09:00",
     "two": {
-     "home": 2.53,
-     "away": 1.55
+     "home": 2.63,
+     "away": 1.52
     },
     "three": null,
-    "t25": null,
-    "t35": null,
+    "t25": {
+     "home": 1.7,
+     "away": null
+    },
+    "t35": {
+     "home": null,
+     "away": 1.73
+    },
     "dog": {
-     "home": 1.64,
+     "home": 1.68,
      "away": null,
      "odds": null,
      "line": 1.5
     },
     "total": {
      "line": 6.5,
-     "over": 1.81,
-     "under": 2.03
+     "over": 1.77,
+     "under": 2.08
+    },
+    "tt": {
+     "home": {
+      "line": 2.5,
+      "over": 1.7,
+      "under": 2.09
+     },
+     "away": {
+      "line": 3.5,
+      "over": 1.73,
+      "under": 2.05
+     }
     }
    },
    "rest": {
@@ -912,7 +1110,28 @@
    },
    "picks": [],
    "full": null,
-   "odds": null,
+   "odds": {
+    "book": "평균 6곳",
+    "t": "2026-12-11T05:54:22+09:00",
+    "two": {
+     "home": 1.87,
+     "away": 1.98
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": {
+     "home": 1.36,
+     "away": 1.38,
+     "odds": null,
+     "line": 1.5
+    },
+    "total": {
+     "line": 6.0,
+     "over": 1.84,
+     "under": 2.01
+    }
+   },
    "rest": {
     "home": {
      "days": 1,
@@ -965,7 +1184,28 @@
     }
    ],
    "full": null,
-   "odds": null,
+   "odds": {
+    "book": "평균 6곳",
+    "t": "2026-12-11T05:54:22+09:00",
+    "two": {
+     "home": 1.54,
+     "away": 2.54
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": {
+     "home": null,
+     "away": 1.62,
+     "odds": null,
+     "line": 1.5
+    },
+    "total": {
+     "line": 5.5,
+     "over": 1.77,
+     "under": 2.1
+    }
+   },
    "rest": {
     "home": {
      "days": 2,
@@ -1028,7 +1268,28 @@
     }
    ],
    "full": null,
-   "odds": null,
+   "odds": {
+    "book": "평균 6곳",
+    "t": "2026-12-11T05:54:22+09:00",
+    "two": {
+     "home": 1.25,
+     "away": 4.14
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": {
+     "home": null,
+     "away": 2.24,
+     "odds": null,
+     "line": 1.5
+    },
+    "total": {
+     "line": 6.5,
+     "over": 2.02,
+     "under": 1.81
+    }
+   },
    "rest": {
     "home": {
      "days": 2,
@@ -1076,7 +1337,28 @@
     }
    ],
    "full": null,
-   "odds": null,
+   "odds": {
+    "book": "평균 7곳",
+    "t": "2026-12-11T05:54:22+09:00",
+    "two": {
+     "home": 2.13,
+     "away": 1.76
+    },
+    "three": null,
+    "t25": null,
+    "t35": null,
+    "dog": {
+     "home": 1.45,
+     "away": null,
+     "odds": null,
+     "line": 1.5
+    },
+    "total": {
+     "line": 6.5,
+     "over": 1.96,
+     "under": 1.85
+    }
+   },
    "rest": {
     "home": {
      "days": 1,
@@ -1711,5 +1993,5 @@
    }
   }
  ],
- "odds_quota_left": 450
+ "odds_quota_left": 436
 }
