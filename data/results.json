@@ -60929,5 +60929,44 @@
   "ga": 4,
   "winner": "SJS",
   "end": "OT"
+ },
+ {
+  "id": 2026020496,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-09",
+  "ny_day": "2026-12-09",
+  "home": "NJD",
+  "away": "DET",
+  "gf": 7,
+  "ga": 1,
+  "winner": "NJD",
+  "end": "REG"
+ },
+ {
+  "id": 2026020497,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-09",
+  "ny_day": "2026-12-09",
+  "home": "DAL",
+  "away": "TOR",
+  "gf": 3,
+  "ga": 0,
+  "winner": "DAL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020498,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-09",
+  "ny_day": "2026-12-09",
+  "home": "LAK",
+  "away": "SJS",
+  "gf": 6,
+  "ga": 3,
+  "winner": "LAK",
+  "end": "REG"
  }
 ]
