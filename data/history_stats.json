@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T14:50:19+09:00",
+ "generated_at": "2026-12-10T11:36:01+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 20,
-   "hit_model": 0.75
+   "n_games": 21,
+   "hit_model": 0.7666666666666667
   },
   "games": [
    {
@@ -743,6 +743,48 @@
     "end": "OT",
     "start_kst": "2026-12-09T12:00:00+09:00",
     "dog": "SJS"
+   },
+   {
+    "id": "2026020496",
+    "date": "2026-12-09",
+    "match": "DET @ NJD",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "NJD 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "NJD 3.5 초과",
+      "p": null,
+      "odds": 1.91,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "NJD",
+    "away": "DET",
+    "hs": 7,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-10T09:00:00+09:00",
+    "dog": "DET"
    }
   ]
  }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T11:20:47+09:00",
+ "generated_at": "2026-12-10T11:36:01+09:00",
  "games": [
   {
    "id": 2026020496,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T00:00:00Z",
    "awayTeam": {
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 6
+    "score": 7
    },
    "period": 3,
    "periodDescriptor": {
@@ -21,12 +21,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:03",
-    "secondsRemaining": 483,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020497,
@@ -41,17 +43,17 @@
     "abbrev": "DAL",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:20",
-    "secondsRemaining": 800,
+    "timeRemaining": "19:46",
+    "secondsRemaining": 1186,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
