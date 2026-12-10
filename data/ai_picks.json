@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-10T08:48:54+09:00",
+ "generated_at": "2026-12-10T09:11:06+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -267,24 +267,25 @@
    "variant": "full",
    "kd": "2026-12-10",
    "start": "2026-12-10T09:00:00+09:00",
-   "status": "open",
-   "odds": 1.51
+   "status": "frozen",
+   "odds": 1.51,
+   "frozen_at": "2026-12-10T09:11:06+09:00"
   },
   "2026020497": {
    "gid": "2026020497",
    "match": "TOR @ DAL",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "DAL 정규승",
-   "p": 0.6178,
-   "pct": 0.8989,
+   "label": "DAL 승",
+   "p": 0.6921,
+   "pct": 0.823,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-10",
    "start": "2026-12-10T09:30:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.54
   },
   "2026020498": {
    "gid": "2026020498",

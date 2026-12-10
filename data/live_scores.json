@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T08:56:05+09:00",
+ "generated_at": "2026-12-10T09:11:06+09:00",
  "games": [
   {
    "id": 2026020496,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T00:00:00Z",
    "awayTeam": {
@@ -14,14 +14,23 @@
     "abbrev": "NJD",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:23",
+    "secondsRemaining": 1103,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020497,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-10T00:30:00Z",
    "awayTeam": {
