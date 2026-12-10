@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-11T02:24:14+09:00",
+ "generated_at": "2026-12-11T04:11:09+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -327,18 +327,18 @@
   "2026020500": {
    "gid": "2026020500",
    "match": "ANA @ MTL",
-   "mk": "t25",
-   "key": "away",
-   "label": "ANA 2.5 초과",
-   "p": 0.6681,
-   "pct": 0.7724,
+   "mk": "dog",
+   "key": "dog",
+   "label": "ANA +1.5",
+   "p": 0.6746,
+   "pct": 0.6678,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-11",
    "start": "2026-12-11T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.57
   },
   "2026020501": {
    "gid": "2026020501",
