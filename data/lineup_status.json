@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T05:48:51+09:00",
+ "at": "2026-12-11T05:51:54+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,37 +11,6 @@
   "n": 27,
   "mean_overlap": 17.704
  },
- "dfo": {
-  "UTA": {
-   "ok": true,
-   "src": "Cole Bagley",
-   "at": "2026-12-09T19:13:14.936Z",
-   "matched": true,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Jeremy Rutherford",
-   "at": "2026-12-10T19:09:16.034Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Thomas Drance",
-   "at": "2026-12-10T02:16:33.366Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Last Game (2026-12-08)",
-   "at": "2026-12-10T19:43:57.829Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
