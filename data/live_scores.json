@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:13:35+09:00",
+ "generated_at": "2026-12-11T09:47:26+09:00",
  "games": [
   {
    "id": 2026020499,
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:29",
-    "secondsRemaining": 1049,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "15:06",
+    "secondsRemaining": 906,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -35,11 +35,11 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "ANA",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,10 +48,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:51",
-    "secondsRemaining": 1071,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:21",
+    "secondsRemaining": 861,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -62,11 +62,11 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "OTT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:12",
-    "secondsRemaining": 1032,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "11:11",
+    "secondsRemaining": 671,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -89,11 +89,11 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "TBL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:48",
-    "secondsRemaining": 1068,
-    "running": true,
+    "timeRemaining": "02:29",
+    "secondsRemaining": 149,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:57",
-    "secondsRemaining": 1077,
-    "running": false,
+    "timeRemaining": "01:11",
+    "secondsRemaining": 71,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -143,7 +143,7 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "CGY",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -156,10 +156,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:59",
-    "secondsRemaining": 959,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "10:39",
+    "secondsRemaining": 639,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -170,11 +170,11 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "MIN",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 3
    },
    "period": 1,
    "periodDescriptor": {
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:05",
-    "secondsRemaining": 1025,
-    "running": true,
+    "timeRemaining": "01:03",
+    "secondsRemaining": 63,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -197,7 +197,7 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "CHI",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "WPG",
@@ -210,10 +210,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:57",
-    "secondsRemaining": 1017,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:01",
+    "secondsRemaining": 721,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
