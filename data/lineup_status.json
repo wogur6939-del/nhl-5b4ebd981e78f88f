@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T09:04:05+09:00",
+ "at": "2026-12-11T09:13:17+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 27,
   "mean_overlap": 17.704
  },
- "dfo": {},
+ "dfo": {
+  "SEA": {
+   "ok": true,
+   "src": "@sound_hockey",
+   "at": "2026-12-10T17:57:17.286Z",
+   "matched": false,
+   "bad": [
+    "Oscar Fisker Mølgaard"
+   ]
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-07)",
+   "at": "2026-12-08T14:48:37.360Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
