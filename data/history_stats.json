@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T11:45:25+09:00",
+ "generated_at": "2026-12-11T11:51:32+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 28,
-   "hit_model": 0.7777777777777778
+   "n_games": 31,
+   "hit_model": 0.7567567567567568
   },
   "games": [
    {
@@ -1014,6 +1014,90 @@
     "end": "REG",
     "start_kst": "2026-12-11T09:00:00+09:00",
     "dog": "CBJ"
+   },
+   {
+    "id": "2026020502",
+    "date": "2026-12-10",
+    "match": "BOS @ TBL",
+    "ai": [],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "TBL",
+    "away": "BOS",
+    "hs": 1,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "BOS"
+   },
+   {
+    "id": "2026020503",
+    "date": "2026-12-10",
+    "match": "PIT @ FLA",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "FLA",
+    "away": "PIT",
+    "hs": 2,
+    "as": 0,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "PIT"
+   },
+   {
+    "id": "2026020504",
+    "date": "2026-12-10",
+    "match": "CGY @ NYI",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "NYI 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "NYI",
+    "away": "CGY",
+    "hs": 2,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "CGY"
    }
   ]
  }

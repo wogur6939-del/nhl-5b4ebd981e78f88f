@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:46:16+09:00",
+ "generated_at": "2026-12-11T11:51:32+09:00",
  "games": [
   {
    "id": 2026020499,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020502,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -109,16 +109,18 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:38",
-    "secondsRemaining": 158,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020503,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -136,16 +138,18 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:13",
-    "secondsRemaining": 73,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020504,
-   "gameState": "OVER",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -250,9 +254,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:43",
-    "secondsRemaining": 223,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -277,8 +281,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:26",
-    "secondsRemaining": 866,
+    "timeRemaining": "09:13",
+    "secondsRemaining": 553,
     "running": false,
     "inIntermission": true
    },
@@ -286,7 +290,7 @@
   },
   {
    "id": 2026020509,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T02:30:00Z",
    "awayTeam": {
@@ -297,9 +301,18 @@
     "abbrev": "SEA",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:21",
+    "secondsRemaining": 1161,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
