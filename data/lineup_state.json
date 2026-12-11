@@ -4587,7 +4587,7 @@
    "home": "CBJ",
    "away": "MIN",
    "start": "2026-12-11T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-11T08:44:24+09:00",
    "r": {
     "home": {
@@ -4756,7 +4756,7 @@
    "home": "WPG",
    "away": "CHI",
    "start": "2026-12-11T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-11T08:57:07+09:00",
    "r": {
     "home": {
