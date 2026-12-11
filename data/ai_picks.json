@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-12T08:31:44+09:00",
+ "generated_at": "2026-12-12T08:34:54+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -528,11 +528,11 @@
    "mk": "dog",
    "key": "dog",
    "label": "PHI +1.5",
-   "p": 0.6935,
-   "pct": 0.9144,
+   "p": 0.768,
+   "pct": 0.9709,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-12",
    "start": "2026-12-12T09:00:00+09:00",
    "status": "open",
