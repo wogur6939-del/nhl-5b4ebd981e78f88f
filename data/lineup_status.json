@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T07:27:28+09:00",
+ "at": "2026-12-12T07:30:30+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,45 +12,17 @@
   "mean_overlap": 17.81
  },
  "dfo": {
-  "DET": {
+  "SJS": {
    "ok": true,
    "src": "Last Game (2026-12-09)",
-   "at": "2026-12-10T14:29:06.003Z",
+   "at": "2026-12-10T14:54:09.442Z",
    "matched": false,
    "bad": []
   },
-  "NYR": {
+  "LAK": {
    "ok": true,
-   "src": "Projected",
-   "at": "2026-12-11T12:58:02.928Z",
-   "matched": true,
-   "bad": []
-  },
-  "PHI": {
-   "ok": true,
-   "src": "Jordan Hall",
-   "at": "2026-12-11T18:06:12.531Z",
-   "matched": true,
-   "bad": []
-  },
-  "CGY": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:27:26.976Z",
-   "matched": false,
-   "bad": []
-  },
-  "CAR": {
-   "ok": true,
-   "src": "Walt Ruff",
-   "at": "2026-12-11T15:44:00.116Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:29:07.990Z",
+   "src": "Last Game (2026-12-09)",
+   "at": "2026-12-10T14:55:14.171Z",
    "matched": false,
    "bad": []
   }
