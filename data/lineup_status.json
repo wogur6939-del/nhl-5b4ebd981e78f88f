@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T10:52:06+09:00",
+ "at": "2026-12-11T10:55:28+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,24 +11,8 @@
   "n": 27,
   "mean_overlap": 17.704
  },
- "dfo": {
-  "UTA": {
-   "ok": true,
-   "src": "Utah Mammoth",
-   "at": "2026-12-11T01:38:11.244Z",
-   "matched": true,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Jeremy Rutherford",
-   "at": "2026-12-10T19:09:16.034Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": [
-  "2026020507",
-  "2026020508"
+  "2026020507"
  ]
 }
