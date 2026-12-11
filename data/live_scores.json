@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:33:10+09:00",
+ "generated_at": "2026-12-11T11:39:19+09:00",
  "games": [
   {
    "id": 2026020499,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:43",
-    "secondsRemaining": 163,
-    "running": false,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -41,15 +41,15 @@
     "abbrev": "MTL",
     "score": 3
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:48",
-    "secondsRemaining": 108,
+    "timeRemaining": "04:36",
+    "secondsRemaining": 276,
     "running": true,
     "inIntermission": false
    },
@@ -91,7 +91,7 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "TBL",
@@ -104,8 +104,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:18",
-    "secondsRemaining": 498,
+    "timeRemaining": "05:37",
+    "secondsRemaining": 337,
     "running": false,
     "inIntermission": false
    },
@@ -113,7 +113,7 @@
   },
   {
    "id": 2026020503,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -122,7 +122,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 0
+    "score": 1
    },
    "period": 3,
    "periodDescriptor": {
@@ -131,9 +131,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:27",
-    "secondsRemaining": 447,
-    "running": true,
+    "timeRemaining": "03:28",
+    "secondsRemaining": 208,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -145,7 +145,7 @@
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
     "abbrev": "CGY",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -158,16 +158,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:08",
-    "secondsRemaining": 248,
-    "running": true,
+    "timeRemaining": "01:26",
+    "secondsRemaining": 86,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020505,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -176,7 +176,7 @@
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 6
+    "score": 7
    },
    "period": 3,
    "periodDescriptor": {
@@ -185,16 +185,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:23",
-    "secondsRemaining": 323,
-    "running": true,
+    "timeRemaining": "01:47",
+    "secondsRemaining": 107,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020506,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T00:00:00Z",
    "awayTeam": {
@@ -212,12 +212,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:19",
-    "secondsRemaining": 19,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020507,
@@ -230,7 +232,7 @@
    },
    "homeTeam": {
     "abbrev": "UTA",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -239,8 +241,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:10",
-    "secondsRemaining": 490,
+    "timeRemaining": "05:57",
+    "secondsRemaining": 357,
     "running": false,
     "inIntermission": false
    },
@@ -266,8 +268,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:56",
-    "secondsRemaining": 356,
+    "timeRemaining": "02:59",
+    "secondsRemaining": 179,
     "running": true,
     "inIntermission": false
    },
