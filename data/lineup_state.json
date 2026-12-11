@@ -3573,7 +3573,7 @@
    "home": "BUF",
    "away": "EDM",
    "start": "2026-12-11T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-11T08:53:57+09:00",
    "r": {
     "home": {
@@ -3742,7 +3742,7 @@
    "home": "MTL",
    "away": "ANA",
    "start": "2026-12-11T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-11T08:41:13+09:00",
    "r": {
     "home": {
@@ -3911,7 +3911,7 @@
    "home": "OTT",
    "away": "VGK",
    "start": "2026-12-11T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-11T08:38:03+09:00",
    "r": {
     "home": {
@@ -4080,7 +4080,7 @@
    "home": "TBL",
    "away": "BOS",
    "start": "2026-12-11T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-11T08:50:46+09:00",
    "r": {
     "home": {
