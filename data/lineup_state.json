@@ -4249,7 +4249,7 @@
    "home": "FLA",
    "away": "PIT",
    "start": "2026-12-11T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-11T08:53:57+09:00",
    "r": {
     "home": {
