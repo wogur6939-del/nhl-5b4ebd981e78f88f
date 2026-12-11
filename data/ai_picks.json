@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-12T08:38:05+09:00",
+ "generated_at": "2026-12-12T08:41:09+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -541,18 +541,18 @@
   "2026020512": {
    "gid": "2026020512",
    "match": "NYI @ CAR",
-   "mk": "two",
+   "mk": "t35",
    "key": "home",
-   "label": "CAR 승",
-   "p": 0.8346,
-   "pct": 0.9985,
+   "label": "CAR 3.5 초과",
+   "p": 0.6492,
+   "pct": 0.9907,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-12",
    "start": "2026-12-12T09:00:00+09:00",
    "status": "open",
-   "odds": 1.25
+   "odds": null
   },
   "2026020513": {
    "gid": "2026020513",
