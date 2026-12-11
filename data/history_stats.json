@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T11:39:19+09:00",
+ "generated_at": "2026-12-11T11:45:25+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 25,
-   "hit_model": 0.7647058823529411
+   "n_games": 28,
+   "hit_model": 0.7777777777777778
   },
   "games": [
    {
@@ -921,6 +921,99 @@
     "end": "REG",
     "start_kst": "2026-12-11T09:00:00+09:00",
     "dog": "CHI"
+   },
+   {
+    "id": "2026020499",
+    "date": "2026-12-10",
+    "match": "EDM @ BUF",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "EDM 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "BUF",
+    "away": "EDM",
+    "hs": 1,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "BUF"
+   },
+   {
+    "id": "2026020500",
+    "date": "2026-12-10",
+    "match": "ANA @ MTL",
+    "ai": [],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "MTL",
+    "away": "ANA",
+    "hs": 3,
+    "as": 4,
+    "end": "OT",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "ANA"
+   },
+   {
+    "id": "2026020505",
+    "date": "2026-12-10",
+    "match": "MIN @ CBJ",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "MIN 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "CBJ",
+    "away": "MIN",
+    "hs": 7,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "CBJ"
    }
   ]
  }
