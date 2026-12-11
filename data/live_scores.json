@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:32:00+09:00",
+ "generated_at": "2026-12-11T13:47:16+09:00",
  "games": [
   {
    "id": 2026020499,
@@ -236,7 +236,7 @@
   },
   {
    "id": 2026020507,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-11T02:00:00Z",
    "awayTeam": {
@@ -245,7 +245,7 @@
    },
    "homeTeam": {
     "abbrev": "UTA",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -254,12 +254,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:09",
-    "secondsRemaining": 369,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020508,
@@ -303,17 +305,17 @@
     "abbrev": "SEA",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:29",
-    "secondsRemaining": 809,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   }

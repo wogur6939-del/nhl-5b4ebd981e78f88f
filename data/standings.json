@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T13:32:00+09:00",
- "n_games": 507,
+ "generated_at": "2026-12-11T13:47:16+09:00",
+ "n_games": 508,
  "teams": [
   {
    "team": "EDM",
@@ -209,19 +209,36 @@
   {
    "team": "STL",
    "div": "Central",
-   "gp": 31,
+   "gp": 32,
    "w": 17,
-   "l": 11,
+   "l": 12,
    "otl": 3,
    "row": 15,
-   "gf": 105,
-   "ga": 96,
+   "gf": 106,
+   "ga": 99,
    "pts": 37,
-   "pct": 0.5968,
-   "gd": 9,
-   "form": "WLLWWW",
+   "pct": 0.5781,
+   "gd": 7,
+   "form": "LLWWWL",
    "rank": 13,
    "drank": 5
+  },
+  {
+   "team": "UTA",
+   "div": "Central",
+   "gp": 33,
+   "w": 17,
+   "l": 13,
+   "otl": 3,
+   "row": 15,
+   "gf": 108,
+   "ga": 116,
+   "pts": 37,
+   "pct": 0.5606,
+   "gd": -8,
+   "form": "LWWLLW",
+   "rank": 14,
+   "drank": 6
   },
   {
    "team": "WPG",
@@ -237,8 +254,8 @@
    "pct": 0.5441,
    "gd": -2,
    "form": "LLLLWW",
-   "rank": 14,
-   "drank": 6
+   "rank": 15,
+   "drank": 7
   },
   {
    "team": "MTL",
@@ -254,25 +271,8 @@
    "pct": 0.5455,
    "gd": -9,
    "form": "LLWLLL",
-   "rank": 15,
-   "drank": 5
-  },
-  {
-   "team": "UTA",
-   "div": "Central",
-   "gp": 32,
-   "w": 16,
-   "l": 13,
-   "otl": 3,
-   "row": 14,
-   "gf": 105,
-   "ga": 115,
-   "pts": 35,
-   "pct": 0.5469,
-   "gd": -10,
-   "form": "WLWWLL",
    "rank": 16,
-   "drank": 7
+   "drank": 5
   },
   {
    "team": "NYI",

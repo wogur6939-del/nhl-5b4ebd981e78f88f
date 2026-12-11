@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T13:32:00+09:00",
+ "generated_at": "2026-12-11T13:47:16+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 32,
-   "hit_model": 0.7631578947368421
+   "n_games": 33,
+   "hit_model": 0.7619047619047619
   },
   "games": [
    {
@@ -1132,6 +1132,66 @@
     "end": "REG",
     "start_kst": "2026-12-11T11:00:00+09:00",
     "dog": "VAN"
+   },
+   {
+    "id": "2026020507",
+    "date": "2026-12-10",
+    "match": "STL @ UTA",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "UTA 승",
+      "p": null,
+      "odds": 1.69,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "UTA 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "UTA 3.5 초과",
+      "p": null,
+      "odds": 2.05,
+      "res": "lose"
+     },
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "UTA +1.5",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "UTA",
+    "away": "STL",
+    "hs": 3,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-11T11:00:00+09:00",
+    "dog": "UTA"
    }
   ]
  }
