@@ -3573,7 +3573,7 @@
    "home": "BUF",
    "away": "EDM",
    "start": "2026-12-11T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-11T08:53:57+09:00",
    "r": {
     "home": {
@@ -4587,7 +4587,7 @@
    "home": "CBJ",
    "away": "MIN",
    "start": "2026-12-11T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-11T08:44:24+09:00",
    "r": {
     "home": {
