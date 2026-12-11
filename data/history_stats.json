@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T14:35:59+09:00",
+ "generated_at": "2026-12-11T11:33:10+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 23,
-   "hit_model": 0.78125
+   "n_games": 24,
+   "hit_model": 0.7575757575757576
   },
   "games": [
    {
@@ -853,6 +853,40 @@
     "end": "REG",
     "start_kst": "2026-12-10T11:30:00+09:00",
     "dog": "SJS"
+   },
+   {
+    "id": "2026020501",
+    "date": "2026-12-10",
+    "match": "VGK @ OTT",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "VGK +1.5",
+      "p": null,
+      "odds": 1.42,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "OTT",
+    "away": "VGK",
+    "hs": 5,
+    "as": 2,
+    "end": "REG",
+    "start_kst": "2026-12-11T09:00:00+09:00",
+    "dog": "VGK"
    }
   ]
  }
