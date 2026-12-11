@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T11:04:50+09:00",
+ "at": "2026-12-11T11:23:09+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,25 @@
   "n": 27,
   "mean_overlap": 17.704
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "SEA": {
+   "ok": true,
+   "src": "@sound_hockey",
+   "at": "2026-12-10T17:57:17.286Z",
+   "matched": false,
+   "bad": [
+    "Oscar Fisker Mølgaard"
+   ]
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Mike Vogel",
+   "at": "2026-12-11T02:19:10.929Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020509"
+ ]
 }
