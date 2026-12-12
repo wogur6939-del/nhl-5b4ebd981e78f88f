@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T11:38:53+09:00",
+ "generated_at": "2026-12-12T11:48:03+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 35,
-   "hit_model": 0.8
+   "n_games": 37,
+   "hit_model": 0.7777777777777778
   },
   "games": [
    {
@@ -1312,6 +1312,91 @@
     "end": "REG",
     "start_kst": "2026-12-12T09:00:00+09:00",
     "dog": "PHI"
+   },
+   {
+    "id": "2026020510",
+    "date": "2026-12-11",
+    "match": "NYR @ DET",
+    "ai": [],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "DET",
+    "away": "NYR",
+    "hs": 4,
+    "as": 5,
+    "end": "OT",
+    "start_kst": "2026-12-12T09:00:00+09:00",
+    "dog": "DET"
+   },
+   {
+    "id": "2026020512",
+    "date": "2026-12-11",
+    "match": "NYI @ CAR",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "CAR 승",
+      "p": null,
+      "odds": 1.25,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "CAR 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "CAR 3.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "CAR",
+    "away": "NYI",
+    "hs": 3,
+    "as": 2,
+    "end": "OT",
+    "start_kst": "2026-12-12T09:00:00+09:00",
+    "dog": "NYI"
    }
   ]
  }
