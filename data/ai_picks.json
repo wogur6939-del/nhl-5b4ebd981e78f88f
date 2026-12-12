@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-13T08:39:58+09:00",
+ "generated_at": "2026-12-13T08:52:14+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -669,14 +669,14 @@
   "2026020519": {
    "gid": "2026020519",
    "match": "VGK @ TOR",
-   "mk": "three",
+   "mk": "t25",
    "key": "away",
-   "label": "VGK 정규승",
-   "p": 0.5241,
-   "pct": 0.6379,
+   "label": "VGK 2.5 초과",
+   "p": 0.6191,
+   "pct": 0.5829,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-13",
    "start": "2026-12-13T09:00:00+09:00",
    "status": "open",
