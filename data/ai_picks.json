@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-13T03:02:00+09:00",
+ "generated_at": "2026-12-13T05:03:19+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -615,18 +615,18 @@
   "2026020516": {
    "gid": "2026020516",
    "match": "PIT @ TBL",
-   "mk": "three",
-   "key": "home",
-   "label": "TBL 정규승",
-   "p": 0.5459,
-   "pct": 0.7207,
-   "top": false,
+   "mk": "dog",
+   "key": "dog",
+   "label": "PIT +1.5",
+   "p": 0.7115,
+   "pct": 0.8329,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-13",
    "start": "2026-12-13T05:30:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.52
   },
   "2026020517": {
    "gid": "2026020517",
