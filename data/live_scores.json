@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T06:11:07+09:00",
+ "generated_at": "2026-12-13T07:32:16+09:00",
  "games": [
   {
    "id": 2026020514,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020515,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
@@ -66,22 +66,22 @@
    "startTimeUTC": "2026-12-12T20:30:00Z",
    "awayTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "TBL",
     "score": 0
    },
-   "period": 1,
+   "period": 3,
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:18",
-    "secondsRemaining": 78,
-    "running": false,
+    "timeRemaining": "19:07",
+    "secondsRemaining": 1147,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -97,19 +97,19 @@
    },
    "homeTeam": {
     "abbrev": "MIN",
-    "score": 1
+    "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:57",
-    "secondsRemaining": 477,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "04:47",
+    "secondsRemaining": 287,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
