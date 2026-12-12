@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:23:28+09:00",
+ "generated_at": "2026-12-13T05:33:29+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:34",
-    "secondsRemaining": 814,
+    "timeRemaining": "08:05",
+    "secondsRemaining": 485,
     "running": false,
     "inIntermission": false
    },
@@ -30,16 +30,16 @@
   },
   {
    "id": 2026020515,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -48,12 +48,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:46",
-    "secondsRemaining": 226,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020516,
