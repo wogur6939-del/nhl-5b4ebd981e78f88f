@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-13T07:32:16+09:00",
+ "generated_at": "2026-12-13T08:05:17+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -731,18 +731,18 @@
   "2026020523": {
    "gid": "2026020523",
    "match": "STL @ DAL",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "DAL 정규승",
-   "p": 0.5468,
-   "pct": 0.76,
-   "top": false,
+   "label": "DAL 승",
+   "p": 0.7038,
+   "pct": 0.8577,
+   "top": true,
    "basis": "percentile",
    "variant": "full",
    "kd": "2026-12-13",
    "start": "2026-12-13T10:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.54
   },
   "2026020524": {
    "gid": "2026020524",
