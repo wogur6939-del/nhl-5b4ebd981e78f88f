@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T05:46:32+09:00",
+ "generated_at": "2026-12-13T08:18:11+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 40,
-   "hit_model": 0.7894736842105263
+   "n_games": 41,
+   "hit_model": 0.7931034482758621
   },
   "games": [
    {
@@ -1499,6 +1499,40 @@
     "end": "REG",
     "start_kst": "2026-12-13T03:00:00+09:00",
     "dog": "BOS"
+   },
+   {
+    "id": "2026020517",
+    "date": "2026-12-12",
+    "match": "WPG @ MIN",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "MIN 승",
+      "p": null,
+      "odds": 1.5,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "MIN",
+    "away": "WPG",
+    "hs": 3,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-13T05:30:00+09:00",
+    "dog": "WPG"
    }
   ]
  }
