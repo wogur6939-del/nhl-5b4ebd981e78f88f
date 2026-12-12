@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:11:27+09:00",
+ "generated_at": "2026-12-13T03:42:45+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -8,11 +8,11 @@
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
     "abbrev": "NJD",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "BOS",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:38",
-    "secondsRemaining": 1058,
-    "running": true,
+    "timeRemaining": "03:21",
+    "secondsRemaining": 201,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -35,11 +35,11 @@
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:32",
-    "secondsRemaining": 1052,
+    "timeRemaining": "02:11",
+    "secondsRemaining": 131,
     "running": true,
     "inIntermission": false
    },
