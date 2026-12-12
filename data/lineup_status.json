@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T04:15:53+09:00",
+ "at": "2026-12-13T04:21:58+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 45,
   "mean_overlap": 17.778
  },
- "dfo": {},
+ "dfo": {
+  "COL": {
+   "ok": true,
+   "src": "Evan Rawal",
+   "at": "2026-12-11T18:09:30.211Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-10)",
+   "at": "2026-12-11T15:40:16.996Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
