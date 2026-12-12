@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:08:05+09:00",
+ "generated_at": "2026-12-13T03:11:12+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -21,16 +21,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "17:53",
+    "secondsRemaining": 1073,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020515,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
@@ -41,9 +41,18 @@
     "abbrev": "CBJ",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:47",
+    "secondsRemaining": 1067,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
