@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T07:27:48+09:00",
+ "at": "2026-12-13T08:04:27+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -21,5 +21,7 @@
    "err": "요청 실패: https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations (HTTP Error 403: Forbidden)"
   }
  },
- "todo": []
+ "todo": [
+  "2026020523"
+ ]
 }
