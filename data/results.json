@@ -61163,5 +61163,31 @@
   "ga": 2,
   "winner": "SJS",
   "end": "REG"
+ },
+ {
+  "id": 2026020514,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-12",
+  "ny_day": "2026-12-12",
+  "home": "BOS",
+  "away": "NJD",
+  "gf": 3,
+  "ga": 5,
+  "winner": "NJD",
+  "end": "REG"
+ },
+ {
+  "id": 2026020515,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-12",
+  "ny_day": "2026-12-12",
+  "home": "CBJ",
+  "away": "MTL",
+  "gf": 2,
+  "ga": 5,
+  "winner": "MTL",
+  "end": "REG"
  }
 ]
