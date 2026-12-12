@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:04:33+09:00",
+ "generated_at": "2026-12-13T05:23:28+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -12,30 +12,30 @@
    },
    "homeTeam": {
     "abbrev": "BOS",
-    "score": 2
+    "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:54",
-    "secondsRemaining": 354,
+    "timeRemaining": "13:34",
+    "secondsRemaining": 814,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020515,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T18:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "CBJ",
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:21",
-    "secondsRemaining": 861,
-    "running": true,
+    "timeRemaining": "03:46",
+    "secondsRemaining": 226,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
