@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T02:24:45+09:00",
+ "at": "2026-12-13T02:28:05+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,107 +11,6 @@
   "n": 45,
   "mean_overlap": 17.778
  },
- "dfo": {
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:19:11.900Z",
-   "matched": false,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "@king_jemison",
-   "at": "2026-12-12T12:30:39.957Z",
-   "matched": true,
-   "bad": []
-  },
-  "MIN": {
-   "ok": true,
-   "src": "Joe Smith",
-   "at": "2026-12-11T19:09:04.762Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-11T18:12:58.483Z",
-   "matched": true,
-   "bad": []
-  },
-  "BUF": {
-   "ok": true,
-   "src": "Paul Hamilton",
-   "at": "2026-12-12T15:47:31.948Z",
-   "matched": true,
-   "bad": []
-  },
-  "ANA": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T14:57:23.149Z",
-   "matched": false,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Arun Srinivasan",
-   "at": "2026-12-11T18:11:17.787Z",
-   "matched": true,
-   "bad": []
-  },
-  "VGK": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-12T15:16:51.349Z",
-   "matched": true,
-   "bad": []
-  },
-  "OTT": {
-   "ok": true,
-   "src": "Andrew Wilimek",
-   "at": "2026-12-12T15:32:03.097Z",
-   "matched": true,
-   "bad": []
-  },
-  "EDM": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T14:52:09.977Z",
-   "matched": false,
-   "bad": []
-  },
-  "DET": {
-   "ok": true,
-   "src": "Last Game (2026-12-11)",
-   "at": "2026-12-12T15:04:19.468Z",
-   "matched": false,
-   "bad": []
-  },
-  "FLA": {
-   "ok": true,
-   "src": "Rob Darragh",
-   "at": "2026-12-12T17:21:31.369Z",
-   "matched": true,
-   "bad": []
-  },
-  "CHI": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-12T15:37:32.868Z",
-   "matched": false,
-   "bad": []
-  },
-  "UTA": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:37:43.054Z",
-   "matched": false,
-   "bad": []
-  }
- },
- "todo": [
-  "2026020521"
- ]
+ "dfo": {},
+ "todo": []
 }
