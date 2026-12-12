@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T11:48:03+09:00",
+ "generated_at": "2026-12-12T14:58:12+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 37,
-   "hit_model": 0.7777777777777778
+   "n_games": 38,
+   "hit_model": 0.7818181818181819
   },
   "games": [
    {
@@ -1397,6 +1397,40 @@
     "end": "OT",
     "start_kst": "2026-12-12T09:00:00+09:00",
     "dog": "NYI"
+   },
+   {
+    "id": "2026020513",
+    "date": "2026-12-11",
+    "match": "LAK @ SJS",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "SJS +1.5",
+      "p": null,
+      "odds": 1.45,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "SJS",
+    "away": "LAK",
+    "hs": 5,
+    "as": 2,
+    "end": "REG",
+    "start_kst": "2026-12-12T12:00:00+09:00",
+    "dog": "SJS"
    }
   ]
  }

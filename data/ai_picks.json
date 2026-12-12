@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-12T13:02:37+09:00",
+ "generated_at": "2026-12-12T14:58:12+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -575,7 +575,8 @@
    "start": "2026-12-12T12:00:00+09:00",
    "status": "frozen",
    "odds": null,
-   "frozen_at": "2026-12-12T13:02:37+09:00"
+   "frozen_at": "2026-12-12T13:02:37+09:00",
+   "res": "lose"
   },
   "2026020514": {
    "gid": "2026020514",
@@ -695,8 +696,8 @@
    "mk": "three",
    "key": "away",
    "label": "FLA 정규승",
-   "p": 0.5138,
-   "pct": 0.5944,
+   "p": 0.4599,
+   "pct": 0.3553,
    "top": false,
    "basis": "percentile",
    "variant": "early",
@@ -759,8 +760,8 @@
    "mk": "t35",
    "key": "home",
    "label": "LAK 3.5 초과",
-   "p": 0.5313,
-   "pct": 0.9486,
+   "p": 0.5254,
+   "pct": 0.9425,
    "top": true,
    "basis": "percentile",
    "variant": "early",
@@ -791,8 +792,8 @@
    "mk": "two",
    "key": "home",
    "label": "CAR 승",
-   "p": 0.7839,
-   "pct": 0.9853,
+   "p": 0.7828,
+   "pct": 0.9851,
    "top": true,
    "basis": "percentile",
    "variant": "early",
@@ -807,8 +808,8 @@
    "mk": "dog",
    "key": "dog",
    "label": "NYR +1.5",
-   "p": 0.7108,
-   "pct": 0.9586,
+   "p": 0.7161,
+   "pct": 0.9727,
    "top": true,
    "basis": "percentile",
    "variant": "early",
