@@ -1,16 +1,20 @@
 {
- "at": "2026-12-12T11:41:47+09:00",
+ "at": "2026-12-12T19:22:15+09:00",
  "errors": [],
  "catch_up": {
-  "days": 0,
-  "games": 0,
+  "days": 1,
+  "games": 4,
   "stopped": null
  },
  "dfo_trust": {
   "ok": true,
-  "n": 42,
-  "mean_overlap": 17.81
+  "n": 45,
+  "mean_overlap": 17.778
  },
  "dfo": {},
- "todo": []
+ "todo": [
+  "2026020525",
+  "2026020527",
+  "2026020528"
+ ]
 }
