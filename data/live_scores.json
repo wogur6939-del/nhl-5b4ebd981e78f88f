@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T08:55:23+09:00",
+ "generated_at": "2026-12-13T08:58:33+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020516,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-12T20:30:00Z",
    "awayTeam": {
