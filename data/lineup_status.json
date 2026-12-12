@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T23:34:15+09:00",
+ "at": "2026-12-12T23:37:18+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,35 +11,6 @@
   "n": 45,
   "mean_overlap": 17.778
  },
- "dfo": {
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:19:11.900Z",
-   "matched": false,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "@king_jemison",
-   "at": "2026-12-12T12:30:39.957Z",
-   "matched": true,
-   "bad": []
-  },
-  "MIN": {
-   "ok": true,
-   "src": "Joe Smith",
-   "at": "2026-12-11T19:09:04.762Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-11T18:12:58.483Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
