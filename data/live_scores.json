@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:12:09+09:00",
+ "generated_at": "2026-12-12T10:18:20+09:00",
  "games": [
   {
    "id": 2026020510,
@@ -8,22 +8,22 @@
    "startTimeUTC": "2026-12-12T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYR",
-    "score": 0
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "DET",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:01",
-    "secondsRemaining": 1021,
-    "running": false,
+    "timeRemaining": "12:25",
+    "secondsRemaining": 745,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -39,18 +39,18 @@
    },
    "homeTeam": {
     "abbrev": "PHI",
-    "score": 0
+    "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:40",
-    "secondsRemaining": 1060,
-    "running": true,
+    "timeRemaining": "11:43",
+    "secondsRemaining": 703,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -62,21 +62,21 @@
    "startTimeUTC": "2026-12-12T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYI",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:48",
-    "secondsRemaining": 1128,
+    "timeRemaining": "16:25",
+    "secondsRemaining": 985,
     "running": true,
     "inIntermission": false
    },
