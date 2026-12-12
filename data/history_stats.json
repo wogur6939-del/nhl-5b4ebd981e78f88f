@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T05:33:29+09:00",
+ "generated_at": "2026-12-13T05:46:32+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 39,
-   "hit_model": 0.7857142857142857
+   "n_games": 40,
+   "hit_model": 0.7894736842105263
   },
   "games": [
    {
@@ -1465,6 +1465,40 @@
     "end": "REG",
     "start_kst": "2026-12-13T03:00:00+09:00",
     "dog": "MTL"
+   },
+   {
+    "id": "2026020514",
+    "date": "2026-12-12",
+    "match": "NJD @ BOS",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "NJD 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "BOS",
+    "away": "NJD",
+    "hs": 3,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-13T03:00:00+09:00",
+    "dog": "BOS"
    }
   ]
  }
