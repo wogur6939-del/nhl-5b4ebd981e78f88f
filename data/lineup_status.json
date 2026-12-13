@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T07:39:14+09:00",
+ "at": "2026-12-14T07:42:17+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,42 +11,6 @@
   "n": 57,
   "mean_overlap": 17.772
  },
- "dfo": {
-  "NYR": {
-   "ok": true,
-   "src": "Last Game (2026-12-11)",
-   "at": "2026-12-12T15:03:31.746Z",
-   "matched": false,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-13T21:57:18.623Z",
-   "matched": true,
-   "bad": []
-  },
-  "ANA": {
-   "ok": true,
-   "src": "Last Game (2026-12-12)",
-   "at": "2026-12-13T20:17:14.848Z",
-   "matched": false,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Last Game (2026-12-12)",
-   "at": "2026-12-13T20:58:20.825Z",
-   "matched": false,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-12)",
-   "at": "2026-12-13T20:20:18.420Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
