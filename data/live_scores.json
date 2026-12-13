@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T12:07:29+09:00",
+ "generated_at": "2026-12-13T12:13:35+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -149,7 +149,7 @@
   },
   {
    "id": 2026020519,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -158,7 +158,7 @@
    },
    "homeTeam": {
     "abbrev": "TOR",
-    "score": 3
+    "score": 4
    },
    "period": 4,
    "periodDescriptor": {
@@ -167,16 +167,19 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:11",
-    "secondsRemaining": 71,
-    "running": true,
+    "timeRemaining": "01:09",
+    "secondsRemaining": 69,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020520,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -282,8 +285,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:57",
-    "secondsRemaining": 1137,
+    "timeRemaining": "14:18",
+    "secondsRemaining": 858,
     "running": true,
     "inIntermission": false
    },
@@ -309,16 +312,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:45",
-    "secondsRemaining": 945,
-    "running": true,
+    "timeRemaining": "12:37",
+    "secondsRemaining": 757,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020525,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T03:00:00Z",
    "awayTeam": {
@@ -329,9 +332,18 @@
     "abbrev": "LAK",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:56",
+    "secondsRemaining": 1076,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -345,7 +357,7 @@
    },
    "homeTeam": {
     "abbrev": "SEA",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -354,8 +366,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "17:07",
+    "secondsRemaining": 1027,
     "running": false,
     "inIntermission": false
    },
