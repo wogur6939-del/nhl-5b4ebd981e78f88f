@@ -6953,7 +6953,7 @@
    "home": "TOR",
    "away": "VGK",
    "start": "2026-12-13T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-13T09:04:41+09:00",
    "r": {
     "home": {
@@ -7629,7 +7629,7 @@
    "home": "DAL",
    "away": "STL",
    "start": "2026-12-13T01:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-13T09:32:31+09:00",
    "r": {
     "home": {
