@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:42:45+09:00",
+ "generated_at": "2026-12-13T11:45:54+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -167,16 +167,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:04",
-    "secondsRemaining": 544,
-    "running": false,
+    "timeRemaining": "06:41",
+    "secondsRemaining": 401,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020520,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -199,7 +199,10 @@
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020521,
@@ -214,15 +217,15 @@
     "abbrev": "DET",
     "score": 4
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:25",
-    "secondsRemaining": 25,
+    "timeRemaining": "04:58",
+    "secondsRemaining": 298,
     "running": true,
     "inIntermission": false
    },
@@ -277,8 +280,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:23",
-    "secondsRemaining": 143,
+    "timeRemaining": "00:36",
+    "secondsRemaining": 36,
     "running": true,
     "inIntermission": false
    },
@@ -304,10 +307,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:22",
-    "secondsRemaining": 22,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:19",
+    "secondsRemaining": 859,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
