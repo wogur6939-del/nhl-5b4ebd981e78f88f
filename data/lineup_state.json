@@ -7967,7 +7967,7 @@
    "home": "LAK",
    "away": "VAN",
    "start": "2026-12-13T03:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-13T11:42:29+09:00",
    "r": {
     "home": {
