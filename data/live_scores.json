@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T12:13:35+09:00",
+ "generated_at": "2026-12-13T12:47:18+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -149,7 +149,7 @@
   },
   {
    "id": 2026020519,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -209,7 +209,7 @@
   },
   {
    "id": 2026020521,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -267,16 +267,16 @@
   },
   {
    "id": 2026020523,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T01:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 4
+    "score": 8
    },
    "period": 3,
    "periodDescriptor": {
@@ -285,12 +285,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:18",
-    "secondsRemaining": 858,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020524,
@@ -312,10 +314,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:37",
-    "secondsRemaining": 757,
+    "timeRemaining": "08:21",
+    "secondsRemaining": 501,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -326,7 +328,7 @@
    "startTimeUTC": "2026-12-13T03:00:00Z",
    "awayTeam": {
     "abbrev": "VAN",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "LAK",
@@ -339,10 +341,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:56",
-    "secondsRemaining": 1076,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "15:16",
+    "secondsRemaining": 916,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -353,11 +355,11 @@
    "startTimeUTC": "2026-12-13T03:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "SEA",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -366,10 +368,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:07",
-    "secondsRemaining": 1027,
+    "timeRemaining": "15:38",
+    "secondsRemaining": 938,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   }
