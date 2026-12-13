@@ -7291,7 +7291,7 @@
    "home": "DET",
    "away": "FLA",
    "start": "2026-12-13T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-13T08:39:43+09:00",
    "r": {
     "home": {
@@ -7967,7 +7967,7 @@
    "home": "LAK",
    "away": "VAN",
    "start": "2026-12-13T03:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "at": "2026-12-13T10:18:32+09:00",
    "r": {
     "home": {
@@ -8137,7 +8137,7 @@
    "home": "SEA",
    "away": "NSH",
    "start": "2026-12-13T03:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "at": "2026-12-11T19:17:31+09:00",
    "r": {
     "home": {
