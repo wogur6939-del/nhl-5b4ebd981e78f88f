@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:11:20+09:00",
+ "generated_at": "2026-12-13T09:17:30+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -137,16 +137,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:31",
-    "secondsRemaining": 1051,
-    "running": true,
+    "timeRemaining": "13:50",
+    "secondsRemaining": 830,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020519,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -157,14 +157,23 @@
     "abbrev": "TOR",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:03",
+    "secondsRemaining": 1143,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020520,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -175,9 +184,18 @@
     "abbrev": "OTT",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:20",
+    "secondsRemaining": 1160,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -200,8 +218,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:38",
-    "secondsRemaining": 1118,
+    "timeRemaining": "14:08",
+    "secondsRemaining": 848,
     "running": true,
     "inIntermission": false
    },
@@ -227,8 +245,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:39",
-    "secondsRemaining": 1119,
+    "timeRemaining": "14:10",
+    "secondsRemaining": 850,
     "running": true,
     "inIntermission": false
    },
