@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:10:26+09:00",
+ "generated_at": "2026-12-14T08:22:49+09:00",
  "games": [
   {
    "id": 2026020527,
@@ -37,7 +37,7 @@
    "startTimeUTC": "2026-12-13T23:00:00Z",
    "awayTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NYR",
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:29",
-    "secondsRemaining": 1109,
+    "timeRemaining": "13:55",
+    "secondsRemaining": 835,
     "running": false,
     "inIntermission": false
    },
