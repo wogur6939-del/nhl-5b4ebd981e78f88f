@@ -7798,7 +7798,7 @@
    "home": "COL",
    "away": "WSH",
    "start": "2026-12-13T02:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-13T10:40:26+09:00",
    "r": {
     "home": {
