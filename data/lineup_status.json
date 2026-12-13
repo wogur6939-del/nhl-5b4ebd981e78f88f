@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T11:23:28+09:00",
+ "at": "2026-12-13T11:26:33+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,39 +11,6 @@
   "n": 45,
   "mean_overlap": 17.778
  },
- "dfo": {
-  "LAK": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-13T01:16:30.271Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Brendan Batchelor",
-   "at": "2026-12-12T19:09:39.253Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
-  },
-  "SEA": {
-   "ok": true,
-   "src": "@sound_hockey",
-   "at": "2026-12-11T20:18:15.317Z",
-   "matched": false,
-   "bad": [
-    "Oscar Fisker Mølgaard"
-   ]
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Last Game (2026-12-10)",
-   "at": "2026-12-11T15:38:37.355Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
