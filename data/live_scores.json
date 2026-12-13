@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:32:53+09:00",
+ "generated_at": "2026-12-13T09:48:26+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -124,7 +124,7 @@
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
     "abbrev": "ANA",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "BUF",
@@ -137,10 +137,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:03",
-    "secondsRemaining": 423,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:36",
+    "secondsRemaining": 756,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -164,8 +164,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:50",
-    "secondsRemaining": 650,
+    "timeRemaining": "03:49",
+    "secondsRemaining": 229,
     "running": true,
     "inIntermission": false
    },
@@ -191,9 +191,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:47",
-    "secondsRemaining": 527,
-    "running": false,
+    "timeRemaining": "00:29",
+    "secondsRemaining": 29,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -218,10 +218,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:20",
-    "secondsRemaining": 440,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:30",
+    "secondsRemaining": 750,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -232,7 +232,7 @@
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
     "abbrev": "UTA",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "CHI",
@@ -245,10 +245,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:17",
-    "secondsRemaining": 497,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:27",
+    "secondsRemaining": 867,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
