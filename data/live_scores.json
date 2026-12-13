@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:30:53+09:00",
+ "generated_at": "2026-12-13T11:33:13+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -137,9 +137,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:00",
-    "secondsRemaining": 300,
-    "running": false,
+    "timeRemaining": "04:13",
+    "secondsRemaining": 253,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -155,7 +155,7 @@
    },
    "homeTeam": {
     "abbrev": "TOR",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -164,16 +164,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:23",
-    "secondsRemaining": 803,
-    "running": true,
+    "timeRemaining": "12:39",
+    "secondsRemaining": 759,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020520,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -191,9 +191,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:27",
-    "secondsRemaining": 327,
-    "running": false,
+    "timeRemaining": "03:16",
+    "secondsRemaining": 196,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -218,16 +218,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:37",
-    "secondsRemaining": 217,
-    "running": true,
+    "timeRemaining": "02:45",
+    "secondsRemaining": 165,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020522,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
@@ -245,12 +245,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:53",
-    "secondsRemaining": 113,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020523,
@@ -263,7 +265,7 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 3
+    "score": 4
    },
    "period": 2,
    "periodDescriptor": {
@@ -272,8 +274,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:12",
-    "secondsRemaining": 372,
+    "timeRemaining": "05:08",
+    "secondsRemaining": 308,
     "running": false,
     "inIntermission": false
    },
@@ -299,8 +301,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:36",
-    "secondsRemaining": 456,
+    "timeRemaining": "05:38",
+    "secondsRemaining": 338,
     "running": false,
     "inIntermission": false
    },
