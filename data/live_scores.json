@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:12:36+09:00",
+ "generated_at": "2026-12-13T10:41:02+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -137,10 +137,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:36",
-    "secondsRemaining": 876,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:27",
+    "secondsRemaining": 747,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -155,7 +155,7 @@
    },
    "homeTeam": {
     "abbrev": "TOR",
-    "score": 0
+    "score": 2
    },
    "period": 2,
    "periodDescriptor": {
@@ -164,9 +164,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:50",
-    "secondsRemaining": 1190,
-    "running": true,
+    "timeRemaining": "05:16",
+    "secondsRemaining": 316,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -191,8 +191,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:57",
-    "secondsRemaining": 1017,
+    "timeRemaining": "03:06",
+    "secondsRemaining": 186,
     "running": true,
     "inIntermission": false
    },
@@ -205,7 +205,7 @@
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
     "abbrev": "FLA",
-    "score": 1
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "DET",
@@ -218,10 +218,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:07",
-    "secondsRemaining": 787,
+    "timeRemaining": "15:19",
+    "secondsRemaining": 919,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -232,7 +232,7 @@
    "startTimeUTC": "2026-12-13T00:00:00Z",
    "awayTeam": {
     "abbrev": "UTA",
-    "score": 2
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "CHI",
@@ -245,10 +245,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:22",
-    "secondsRemaining": 922,
+    "timeRemaining": "13:39",
+    "secondsRemaining": 819,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -259,11 +259,11 @@
    "startTimeUTC": "2026-12-13T01:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -272,8 +272,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:12",
-    "secondsRemaining": 1152,
+    "timeRemaining": "02:18",
+    "secondsRemaining": 138,
     "running": true,
     "inIntermission": false
    },
@@ -281,7 +281,7 @@
   },
   {
    "id": 2026020524,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T02:00:00Z",
    "awayTeam": {

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-13T10:12:36+09:00",
+ "generated_at": "2026-12-13T10:41:02+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -755,18 +755,18 @@
   "2026020524": {
    "gid": "2026020524",
    "match": "WSH @ COL",
-   "mk": "dog",
-   "key": "dog",
-   "label": "WSH +1.5",
-   "p": 0.6515,
-   "pct": 0.6436,
+   "mk": "two",
+   "key": "away",
+   "label": "WSH 승",
+   "p": 0.6004,
+   "pct": 0.5072,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-13",
    "start": "2026-12-13T11:00:00+09:00",
    "status": "open",
-   "odds": 1.5
+   "odds": 2.17
   },
   "2026020525": {
    "gid": "2026020525",
