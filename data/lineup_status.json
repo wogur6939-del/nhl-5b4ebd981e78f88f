@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T11:45:38+09:00",
+ "at": "2026-12-13T11:48:44+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,24 +11,7 @@
   "n": 45,
   "mean_overlap": 17.778
  },
- "dfo": {
-  "SEA": {
-   "ok": true,
-   "src": "Emerald City Hockey",
-   "at": "2026-12-13T02:44:19.536Z",
-   "matched": false,
-   "bad": [
-    "Oscar Fisker Mølgaard"
-   ]
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Brooks Bratten",
-   "at": "2026-12-13T02:36:55.673Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": [
   "2026020526"
  ]
