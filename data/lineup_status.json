@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T02:47:49+09:00",
+ "at": "2026-12-14T02:48:02+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 57,
   "mean_overlap": 17.772
  },
- "dfo": {
-  "NYR": {
-   "ok": true,
-   "src": "Last Game (2026-12-11)",
-   "at": "2026-12-12T15:03:31.746Z",
-   "matched": false,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "Mark Scheig",
-   "at": "2026-12-12T17:37:40.172Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
