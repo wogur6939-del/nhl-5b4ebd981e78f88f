@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T11:45:54+09:00",
+ "generated_at": "2026-12-13T11:58:25+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 45,
-   "hit_model": 0.8153846153846154
+   "n_games": 46,
+   "hit_model": 0.8181818181818182
   },
   "games": [
    {
@@ -1695,6 +1695,40 @@
     "end": "OT",
     "start_kst": "2026-12-13T09:00:00+09:00",
     "dog": "EDM"
+   },
+   {
+    "id": "2026020521",
+    "date": "2026-12-12",
+    "match": "FLA @ DET",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "FLA 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "DET",
+    "away": "FLA",
+    "hs": 4,
+    "as": 5,
+    "end": "SO",
+    "start_kst": "2026-12-13T09:00:00+09:00",
+    "dog": "DET"
    }
   ]
  }
