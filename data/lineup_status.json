@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T04:51:14+09:00",
+ "at": "2026-12-14T05:09:24+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,51 @@
   "n": 57,
   "mean_overlap": 17.772
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "NYR": {
+   "ok": true,
+   "src": "Last Game (2026-12-11)",
+   "at": "2026-12-12T15:03:31.746Z",
+   "matched": false,
+   "bad": []
+  },
+  "CBJ": {
+   "ok": true,
+   "src": "Mark Scheig",
+   "at": "2026-12-12T17:37:40.172Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-13T19:59:34.250Z",
+   "matched": true,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Last Game (2026-12-13)",
+   "at": "2026-12-13T20:02:56.307Z",
+   "matched": false,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "Jeremy Rutherford",
+   "at": "2026-12-12T18:38:38.340Z",
+   "matched": true,
+   "bad": []
+  },
+  "TBL": {
+   "ok": true,
+   "src": "Benjamin Pierce",
+   "at": "2026-12-12T20:05:58.838Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020529"
+ ]
 }
