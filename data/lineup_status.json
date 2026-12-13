@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T03:27:32+09:00",
+ "at": "2026-12-14T03:30:36+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,17 +12,17 @@
   "mean_overlap": 17.772
  },
  "dfo": {
-  "TOR": {
+  "NYR": {
    "ok": true,
-   "src": "DFO Projections",
-   "at": "2026-12-13T04:59:26.606Z",
-   "matched": true,
+   "src": "Last Game (2026-12-11)",
+   "at": "2026-12-12T15:03:31.746Z",
+   "matched": false,
    "bad": []
   },
-  "ANA": {
+  "CBJ": {
    "ok": true,
-   "src": "@AnaheimDucks",
-   "at": "2026-12-12T23:56:40.569Z",
+   "src": "Mark Scheig",
+   "at": "2026-12-12T17:37:40.172Z",
    "matched": true,
    "bad": []
   }
