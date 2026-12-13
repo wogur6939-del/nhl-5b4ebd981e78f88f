@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-14T02:02:26+09:00",
+ "generated_at": "2026-12-14T02:32:49+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -818,8 +818,8 @@
    "mk": "three",
    "key": "home",
    "label": "CAR 정규승",
-   "p": 0.7729,
-   "pct": 0.999,
+   "p": 0.7473,
+   "pct": 0.9959,
    "top": true,
    "basis": "percentile",
    "variant": "full",
