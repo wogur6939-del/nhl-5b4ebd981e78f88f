@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T13:41:58+09:00",
+ "generated_at": "2026-12-13T14:36:47+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 49,
-   "hit_model": 0.8208955223880597
+   "n_games": 51,
+   "hit_model": 0.7777777777777778
   },
   "games": [
    {
@@ -1813,6 +1813,100 @@
     "end": "REG",
     "start_kst": "2026-12-13T11:00:00+09:00",
     "dog": "WSH"
+   },
+   {
+    "id": "2026020525",
+    "date": "2026-12-12",
+    "match": "VAN @ LAK",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "LAK 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "LAK 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "LAK 3.5 초과",
+      "p": null,
+      "odds": 1.71,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "LAK",
+    "away": "VAN",
+    "hs": 2,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-13T12:00:00+09:00",
+    "dog": "VAN"
+   },
+   {
+    "id": "2026020526",
+    "date": "2026-12-12",
+    "match": "NSH @ SEA",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "NSH 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     },
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "NSH 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "SEA",
+    "away": "NSH",
+    "hs": 2,
+    "as": 3,
+    "end": "OT",
+    "start_kst": "2026-12-13T12:00:00+09:00",
+    "dog": "SEA"
    }
   ]
  }

@@ -5,7 +5,7 @@
   "2026-12-12T14:10:50+00:00"
  ],
  "quota_left": 407,
- "all_final": false,
+ "all_final": true,
  "odds_roll": "2026-12-12T10:30:30+00:00",
  "odds_pre": "2026-12-12T14:10:50+00:00",
  "tt_error": null,
