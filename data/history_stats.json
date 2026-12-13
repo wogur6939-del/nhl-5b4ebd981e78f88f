@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T14:36:47+09:00",
+ "generated_at": "2026-12-14T05:40:27+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 51,
-   "hit_model": 0.7777777777777778
+   "n_games": 52,
+   "hit_model": 0.7894736842105263
   },
   "games": [
    {
@@ -1907,6 +1907,66 @@
     "end": "OT",
     "start_kst": "2026-12-13T12:00:00+09:00",
     "dog": "SEA"
+   },
+   {
+    "id": "2026020527",
+    "date": "2026-12-13",
+    "match": "BOS @ CAR",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "CAR 승",
+      "p": null,
+      "odds": 1.23,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "CAR 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "CAR 3.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "CAR",
+    "away": "BOS",
+    "hs": 4,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-14T03:00:00+09:00",
+    "dog": "BOS"
    }
   ]
  }
