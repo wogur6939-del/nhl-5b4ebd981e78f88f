@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T03:03:10+09:00",
+ "at": "2026-12-14T03:06:11+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 57,
   "mean_overlap": 17.772
  },
- "dfo": {},
+ "dfo": {
+  "TOR": {
+   "ok": true,
+   "src": "DFO Projections",
+   "at": "2026-12-13T04:59:26.606Z",
+   "matched": true,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "@AnaheimDucks",
+   "at": "2026-12-12T23:56:40.569Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
