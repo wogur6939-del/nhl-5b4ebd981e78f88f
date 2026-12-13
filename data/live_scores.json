@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:46:07+09:00",
+ "generated_at": "2026-12-14T05:04:26+09:00",
  "games": [
   {
    "id": 2026020527,
@@ -12,18 +12,18 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 1
+    "score": 3
    },
-   "period": 1,
+   "period": 3,
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:01",
-    "secondsRemaining": 61,
-    "running": true,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
