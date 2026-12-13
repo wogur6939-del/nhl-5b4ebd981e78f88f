@@ -6784,7 +6784,7 @@
    "home": "BUF",
    "away": "ANA",
    "start": "2026-12-13T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-13T08:55:08+09:00",
    "r": {
     "home": {
@@ -7291,7 +7291,7 @@
    "home": "DET",
    "away": "FLA",
    "start": "2026-12-13T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-13T08:39:43+09:00",
    "r": {
     "home": {
@@ -7460,7 +7460,7 @@
    "home": "CHI",
    "away": "UTA",
    "start": "2026-12-13T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-13T08:33:16+09:00",
    "r": {
     "home": {
