@@ -7967,7 +7967,7 @@
    "home": "LAK",
    "away": "VAN",
    "start": "2026-12-13T03:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-13T11:42:29+09:00",
    "r": {
     "home": {
@@ -8136,7 +8136,7 @@
    "home": "SEA",
    "away": "NSH",
    "start": "2026-12-13T03:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-13T11:51:54+09:00",
    "r": {
     "home": {

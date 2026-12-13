@@ -1,8 +1,6 @@
 {
- "at": "2026-12-13T16:03:06+09:00",
- "errors": [
-  "일정 실패: RuntimeError('요청 실패: https://api-web.nhle.com/v1/schedule/2026-12-12 (The read operation timed out)')"
- ],
+ "at": "2026-12-13T17:59:49+09:00",
+ "errors": [],
  "catch_up": {
   "days": 0,
   "games": 0,
