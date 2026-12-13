@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:48:26+09:00",
+ "generated_at": "2026-12-13T10:12:36+09:00",
  "games": [
   {
    "id": 2026020514,
@@ -130,17 +130,17 @@
     "abbrev": "BUF",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:36",
-    "secondsRemaining": 756,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "14:36",
+    "secondsRemaining": 876,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -157,15 +157,15 @@
     "abbrev": "TOR",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:49",
-    "secondsRemaining": 229,
+    "timeRemaining": "19:50",
+    "secondsRemaining": 1190,
     "running": true,
     "inIntermission": false
    },
@@ -184,15 +184,15 @@
     "abbrev": "OTT",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:29",
-    "secondsRemaining": 29,
+    "timeRemaining": "16:57",
+    "secondsRemaining": 1017,
     "running": true,
     "inIntermission": false
    },
@@ -211,17 +211,17 @@
     "abbrev": "DET",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:30",
-    "secondsRemaining": 750,
+    "timeRemaining": "13:07",
+    "secondsRemaining": 787,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -238,23 +238,23 @@
     "abbrev": "CHI",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:27",
-    "secondsRemaining": 867,
+    "timeRemaining": "15:22",
+    "secondsRemaining": 922,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020523,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-13T01:00:00Z",
    "awayTeam": {
@@ -265,9 +265,18 @@
     "abbrev": "DAL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:12",
+    "secondsRemaining": 1152,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
