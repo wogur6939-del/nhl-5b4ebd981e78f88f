@@ -1,32 +1,35 @@
 {
- "generated_at": "2026-12-15T05:45:33+09:00",
+ "generated_at": "2026-12-15T06:47:14+09:00",
  "games": [
   {
    "id": 2026020531,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-14T19:00:00Z",
    "awayTeam": {
     "abbrev": "BUF",
-    "score": 2
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "OTT",
     "score": 3
    },
-   "period": 2,
+   "period": 4,
    "periodDescriptor": {
-    "number": 2,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:30",
-    "secondsRemaining": 990,
+    "timeRemaining": "02:58",
+    "secondsRemaining": 178,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020532,
