@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T07:27:46+09:00",
+ "at": "2026-12-15T07:33:49+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,37 @@
   "n": 62,
   "mean_overlap": 17.774
  },
- "dfo": {},
+ "dfo": {
+  "MTL": {
+   "ok": true,
+   "src": "Marc Antoine Godin",
+   "at": "2026-12-14T17:38:37.183Z",
+   "matched": true,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "Bob Stauffer",
+   "at": "2026-12-14T17:14:00.712Z",
+   "matched": true,
+   "bad": []
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Sheng Peng",
+   "at": "2026-12-14T19:02:03.018Z",
+   "matched": true,
+   "bad": []
+  },
+  "VAN": {
+   "ok": true,
+   "src": "Brendan Batchelor",
+   "at": "2026-12-14T19:59:19.341Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  }
+ },
  "todo": []
 }
