@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-15T02:54:29+09:00",
+ "generated_at": "2026-12-15T03:37:34+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -887,18 +887,18 @@
   "2026020531": {
    "gid": "2026020531",
    "match": "BUF @ OTT",
-   "mk": "three",
-   "key": "home",
-   "label": "OTT 정규승",
-   "p": 0.5304,
-   "pct": 0.6712,
+   "mk": "dog",
+   "key": "dog",
+   "label": "BUF +1.5",
+   "p": 0.6446,
+   "pct": 0.525,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-15",
    "start": "2026-12-15T04:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.61
   },
   "2026020532": {
    "gid": "2026020532",
