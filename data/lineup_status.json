@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T06:29:29+09:00",
+ "at": "2026-12-15T06:32:35+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,35 +12,19 @@
   "mean_overlap": 17.774
  },
  "dfo": {
-  "MTL": {
+  "COL": {
    "ok": true,
-   "src": "Marc Antoine Godin",
-   "at": "2026-12-14T17:38:37.183Z",
+   "src": "Aarif Deen",
+   "at": "2026-12-14T19:00:30.694Z",
    "matched": true,
    "bad": []
   },
-  "EDM": {
+  "UTA": {
    "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-14T17:14:00.712Z",
+   "src": "Utah Mammoth",
+   "at": "2026-12-12T23:38:03.921Z",
    "matched": true,
    "bad": []
-  },
-  "SJS": {
-   "ok": true,
-   "src": "Sheng Peng",
-   "at": "2026-12-14T19:02:03.018Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Brendan Batchelor",
-   "at": "2026-12-14T19:59:19.341Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
   }
  },
  "todo": []
