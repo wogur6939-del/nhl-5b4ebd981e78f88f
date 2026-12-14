@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T05:40:27+09:00",
+ "generated_at": "2026-12-14T10:53:11+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 52,
-   "hit_model": 0.7894736842105263
+   "n_games": 53,
+   "hit_model": 0.7922077922077922
   },
   "games": [
    {
@@ -1967,6 +1967,40 @@
     "end": "REG",
     "start_kst": "2026-12-14T03:00:00+09:00",
     "dog": "BOS"
+   },
+   {
+    "id": "2026020528",
+    "date": "2026-12-13",
+    "match": "CBJ @ NYR",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "NYR +1.5",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "NYR",
+    "away": "CBJ",
+    "hs": 2,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-14T08:00:00+09:00",
+    "dog": "NYR"
    }
   ]
  }
