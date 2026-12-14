@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:22:02+09:00",
+ "generated_at": "2026-12-14T11:38:53+09:00",
  "games": [
   {
    "id": 2026020527,
@@ -61,12 +61,12 @@
   },
   {
    "id": 2026020529,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-14T00:00:00Z",
    "awayTeam": {
     "abbrev": "ANA",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "TOR",
@@ -79,12 +79,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:06",
-    "secondsRemaining": 546,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020530,
@@ -106,9 +108,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:20",
-    "secondsRemaining": 740,
-    "running": true,
+    "timeRemaining": "03:32",
+    "secondsRemaining": 212,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T10:53:11+09:00",
- "n_games": 528,
+ "generated_at": "2026-12-14T11:38:53+09:00",
+ "n_games": 529,
  "teams": [
   {
    "team": "CAR",
@@ -309,6 +309,23 @@
    "drank": 4
   },
   {
+   "team": "ANA",
+   "div": "Pacific",
+   "gp": 35,
+   "w": 16,
+   "l": 16,
+   "otl": 3,
+   "row": 16,
+   "gf": 129,
+   "ga": 132,
+   "pts": 35,
+   "pct": 0.5,
+   "gd": -3,
+   "form": "WWLWLW",
+   "rank": 19,
+   "drank": 3
+  },
+  {
    "team": "WSH",
    "div": "Metropolitan",
    "gp": 30,
@@ -322,7 +339,7 @@
    "pct": 0.5667,
    "gd": 10,
    "form": "WLWWWW",
-   "rank": 19,
+   "rank": 20,
    "drank": 5
   },
   {
@@ -339,25 +356,8 @@
    "pct": 0.5156,
    "gd": -7,
    "form": "LWWLLW",
-   "rank": 20,
-   "drank": 6
-  },
-  {
-   "team": "ANA",
-   "div": "Pacific",
-   "gp": 34,
-   "w": 15,
-   "l": 16,
-   "otl": 3,
-   "row": 15,
-   "gf": 125,
-   "ga": 129,
-   "pts": 33,
-   "pct": 0.4853,
-   "gd": -4,
-   "form": "LWWLWL",
    "rank": 21,
-   "drank": 3
+   "drank": 6
   },
   {
    "team": "SJS",
@@ -430,17 +430,17 @@
   {
    "team": "TOR",
    "div": "Atlantic",
-   "gp": 33,
+   "gp": 34,
    "w": 12,
-   "l": 16,
+   "l": 17,
    "otl": 5,
    "row": 12,
-   "gf": 98,
-   "ga": 110,
+   "gf": 101,
+   "ga": 114,
    "pts": 29,
-   "pct": 0.4394,
-   "gd": -12,
-   "form": "LWLLLW",
+   "pct": 0.4265,
+   "gd": -13,
+   "form": "WLLLWL",
    "rank": 26,
    "drank": 7
   },
