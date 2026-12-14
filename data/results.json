@@ -61345,5 +61345,44 @@
   "ga": 1,
   "winner": "CAR",
   "end": "REG"
+ },
+ {
+  "id": 2026020528,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-13",
+  "ny_day": "2026-12-13",
+  "home": "NYR",
+  "away": "CBJ",
+  "gf": 2,
+  "ga": 1,
+  "winner": "NYR",
+  "end": "REG"
+ },
+ {
+  "id": 2026020529,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-13",
+  "ny_day": "2026-12-13",
+  "home": "TOR",
+  "away": "ANA",
+  "gf": 3,
+  "ga": 4,
+  "winner": "ANA",
+  "end": "REG"
+ },
+ {
+  "id": 2026020530,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-13",
+  "ny_day": "2026-12-13",
+  "home": "STL",
+  "away": "TBL",
+  "gf": 2,
+  "ga": 7,
+  "winner": "TBL",
+  "end": "REG"
  }
 ]
