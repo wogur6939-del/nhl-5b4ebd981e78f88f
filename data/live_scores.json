@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:09:01+09:00",
+ "generated_at": "2026-12-14T09:25:03+09:00",
  "games": [
   {
    "id": 2026020527,
@@ -43,17 +43,17 @@
     "abbrev": "NYR",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:49",
-    "secondsRemaining": 49,
+    "timeRemaining": "13:20",
+    "secondsRemaining": 800,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:08",
-    "secondsRemaining": 1148,
+    "timeRemaining": "09:00",
+    "secondsRemaining": 540,
     "running": true,
     "inIntermission": false
    },
