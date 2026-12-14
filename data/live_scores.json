@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:38:53+09:00",
+ "generated_at": "2026-12-14T12:51:55+09:00",
  "games": [
   {
    "id": 2026020527,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020529,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-14T00:00:00Z",
    "awayTeam": {
@@ -90,30 +90,32 @@
   },
   {
    "id": 2026020530,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-14T01:00:00Z",
    "awayTeam": {
     "abbrev": "TBL",
-    "score": 4
+    "score": 7
    },
    "homeTeam": {
     "abbrev": "STL",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:32",
-    "secondsRemaining": 212,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }
