@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:53:25+09:00",
+ "at": "2026-12-15T00:11:31+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 62,
   "mean_overlap": 17.774
  },
- "dfo": {},
+ "dfo": {
+  "OTT": {
+   "ok": true,
+   "src": "Andrew Wilimek",
+   "at": "2026-12-12T15:32:03.097Z",
+   "matched": true,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Last Game (2026-12-12)",
+   "at": "2026-12-13T20:17:10.999Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
