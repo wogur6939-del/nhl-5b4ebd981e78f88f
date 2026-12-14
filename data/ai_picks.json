@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-14T09:05:57+09:00",
+ "generated_at": "2026-12-14T09:36:54+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -867,18 +867,18 @@
   "2026020530": {
    "gid": "2026020530",
    "match": "TBL @ STL",
-   "mk": "dog",
-   "key": "dog",
-   "label": "STL +1.5",
-   "p": 0.646,
-   "pct": 0.6189,
-   "top": false,
+   "mk": "t35",
+   "key": "away",
+   "label": "TBL 3.5 초과",
+   "p": 0.5123,
+   "pct": 0.8987,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-14",
    "start": "2026-12-14T10:00:00+09:00",
    "status": "open",
-   "odds": 1.42
+   "odds": null
   },
   "2026020531": {
    "gid": "2026020531",
