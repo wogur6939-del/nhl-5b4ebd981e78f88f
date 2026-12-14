@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T03:49:31+09:00",
+ "at": "2026-12-15T03:52:33+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 62,
   "mean_overlap": 17.774
  },
- "dfo": {
-  "PHI": {
-   "ok": true,
-   "src": "Jackie Spiegel",
-   "at": "2026-12-14T00:15:06.708Z",
-   "matched": true,
-   "bad": []
-  },
-  "FLA": {
-   "ok": true,
-   "src": "Rob Darragh",
-   "at": "2026-12-14T18:24:08.922Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
