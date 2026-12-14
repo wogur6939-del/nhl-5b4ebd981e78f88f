@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T05:28:02+09:00",
+ "at": "2026-12-15T05:31:06+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 62,
   "mean_overlap": 17.774
  },
- "dfo": {
-  "COL": {
-   "ok": true,
-   "src": "Aarif Deen",
-   "at": "2026-12-14T19:00:30.694Z",
-   "matched": true,
-   "bad": []
-  },
-  "UTA": {
-   "ok": true,
-   "src": "Utah Mammoth",
-   "at": "2026-12-12T23:38:03.921Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
