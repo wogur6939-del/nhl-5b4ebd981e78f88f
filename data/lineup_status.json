@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T09:27:13+09:00",
+ "at": "2026-12-14T09:30:17+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 57,
   "mean_overlap": 17.772
  },
- "dfo": {
-  "STL": {
-   "ok": true,
-   "src": "St. Louis Blues",
-   "at": "2026-12-13T23:47:00.726Z",
-   "matched": true,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-12)",
-   "at": "2026-12-13T20:20:18.420Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
