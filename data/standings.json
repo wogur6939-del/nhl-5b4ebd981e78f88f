@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:47:14+09:00",
- "n_games": 531,
+ "generated_at": "2026-12-15T11:59:15+09:00",
+ "n_games": 532,
  "teams": [
   {
    "team": "CAR",
@@ -105,6 +105,23 @@
    "drank": 2
   },
   {
+   "team": "FLA",
+   "div": "Atlantic",
+   "gp": 34,
+   "w": 20,
+   "l": 10,
+   "otl": 4,
+   "row": 19,
+   "gf": 112,
+   "ga": 97,
+   "pts": 44,
+   "pct": 0.6471,
+   "gd": 15,
+   "form": "WLWWWL",
+   "rank": 7,
+   "drank": 2
+  },
+  {
    "team": "COL",
    "div": "Central",
    "gp": 32,
@@ -118,23 +135,6 @@
    "pct": 0.6719,
    "gd": 36,
    "form": "WWWWLL",
-   "rank": 7,
-   "drank": 2
-  },
-  {
-   "team": "FLA",
-   "div": "Atlantic",
-   "gp": 33,
-   "w": 20,
-   "l": 10,
-   "otl": 3,
-   "row": 19,
-   "gf": 109,
-   "ga": 93,
-   "pts": 43,
-   "pct": 0.6515,
-   "gd": 16,
-   "form": "WWLWWW",
    "rank": 8,
    "drank": 2
   },
@@ -411,6 +411,23 @@
    "drank": 6
   },
   {
+   "team": "PHI",
+   "div": "Metropolitan",
+   "gp": 35,
+   "w": 12,
+   "l": 17,
+   "otl": 6,
+   "row": 11,
+   "gf": 92,
+   "ga": 114,
+   "pts": 30,
+   "pct": 0.4286,
+   "gd": -22,
+   "form": "LLLLWW",
+   "rank": 25,
+   "drank": 6
+  },
+  {
    "team": "CBJ",
    "div": "Metropolitan",
    "gp": 31,
@@ -424,8 +441,8 @@
    "pct": 0.4677,
    "gd": -14,
    "form": "WWWWLL",
-   "rank": 25,
-   "drank": 6
+   "rank": 26,
+   "drank": 7
   },
   {
    "team": "TOR",
@@ -441,7 +458,7 @@
    "pct": 0.4265,
    "gd": -13,
    "form": "WLLLWL",
-   "rank": 26,
+   "rank": 27,
    "drank": 7
   },
   {
@@ -458,7 +475,7 @@
    "pct": 0.4667,
    "gd": -7,
    "form": "WLWWLL",
-   "rank": 27,
+   "rank": 28,
    "drank": 7
   },
   {
@@ -475,23 +492,6 @@
    "pct": 0.4242,
    "gd": -15,
    "form": "WLWWLW",
-   "rank": 28,
-   "drank": 7
-  },
-  {
-   "team": "PHI",
-   "div": "Metropolitan",
-   "gp": 34,
-   "w": 11,
-   "l": 17,
-   "otl": 6,
-   "row": 11,
-   "gf": 88,
-   "ga": 111,
-   "pts": 28,
-   "pct": 0.4118,
-   "gd": -23,
-   "form": "LLLLLW",
    "rank": 29,
    "drank": 8
   },

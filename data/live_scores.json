@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:44:03+09:00",
+ "generated_at": "2026-12-15T11:59:15+09:00",
  "games": [
   {
    "id": 2026020531,
@@ -33,7 +33,7 @@
   },
   {
    "id": 2026020532,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-15T00:00:00Z",
    "awayTeam": {
@@ -42,21 +42,23 @@
    },
    "homeTeam": {
     "abbrev": "PHI",
-    "score": 3
+    "score": 4
    },
-   "period": 4,
+   "period": 5,
    "periodDescriptor": {
-    "number": 4,
-    "periodType": "OT",
+    "number": 5,
+    "periodType": "SO",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:02",
-    "secondsRemaining": 122,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   }
   },
   {
    "id": 2026020533,
@@ -78,9 +80,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:54",
-    "secondsRemaining": 954,
-    "running": true,
+    "timeRemaining": "07:34",
+    "secondsRemaining": 454,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -98,17 +100,17 @@
     "abbrev": "COL",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:12",
-    "secondsRemaining": 912,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
