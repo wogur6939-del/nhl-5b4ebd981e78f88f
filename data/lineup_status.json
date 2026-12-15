@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:14:14+09:00",
+ "at": "2026-12-16T06:20:18+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,15 @@
   "n": 67,
   "mean_overlap": 17.791
  },
- "dfo": {},
+ "dfo": {
+  "DAL": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations (HTTP Error 403: Forbidden)"
+  },
+  "WSH": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations (HTTP Error 403: Forbidden)"
+  }
+ },
  "todo": []
 }
