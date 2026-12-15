@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:20:18+09:00",
+ "at": "2026-12-16T06:33:35+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,13 +12,13 @@
   "mean_overlap": 17.791
  },
  "dfo": {
-  "DAL": {
+  "BOS": {
    "ok": false,
-   "err": "요청 실패: https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations (HTTP Error 403: Forbidden)"
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations (HTTP Error 403: Forbidden)"
   },
-  "WSH": {
+  "FLA": {
    "ok": false,
-   "err": "요청 실패: https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations (HTTP Error 403: Forbidden)"
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations (HTTP Error 403: Forbidden)"
   }
  },
  "todo": []
