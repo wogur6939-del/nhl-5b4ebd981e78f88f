@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:22:02+09:00",
+ "generated_at": "2026-12-15T09:43:20+09:00",
  "games": [
   {
    "id": 2026020531,
@@ -42,7 +42,7 @@
    },
    "homeTeam": {
     "abbrev": "PHI",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -51,8 +51,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:40",
-    "secondsRemaining": 700,
+    "timeRemaining": "00:48",
+    "secondsRemaining": 48,
     "running": false,
     "inIntermission": false
    },
@@ -60,7 +60,7 @@
   },
   {
    "id": 2026020533,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-15T00:30:00Z",
    "awayTeam": {
@@ -71,9 +71,18 @@
     "abbrev": "MTL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
