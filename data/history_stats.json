@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T11:59:15+09:00",
+ "generated_at": "2026-12-15T12:14:27+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 57,
+   "n_games": 58,
    "hit_model": 0.8
   },
   "games": [
@@ -2128,6 +2128,31 @@
     "end": "SO",
     "start_kst": "2026-12-15T09:00:00+09:00",
     "dog": "PHI"
+   },
+   {
+    "id": "2026020533",
+    "date": "2026-12-14",
+    "match": "EDM @ MTL",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "MTL",
+    "away": "EDM",
+    "hs": 4,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-15T09:30:00+09:00",
+    "dog": "MTL"
    }
   ]
  }
