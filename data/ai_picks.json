@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-15T09:43:20+09:00",
+ "generated_at": "2026-12-15T10:38:46+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -939,14 +939,14 @@
   "2026020534": {
    "gid": "2026020534",
    "match": "UTA @ COL",
-   "mk": "three",
+   "mk": "t25",
    "key": "home",
-   "label": "COL 정규승",
-   "p": 0.5429,
-   "pct": 0.7114,
+   "label": "COL 2.5 초과",
+   "p": 0.6334,
+   "pct": 0.6554,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-15",
    "start": "2026-12-15T11:00:00+09:00",
    "status": "open",
