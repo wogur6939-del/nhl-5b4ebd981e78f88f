@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:45:51+09:00",
+ "generated_at": "2026-12-15T14:18:16+09:00",
  "games": [
   {
    "id": 2026020531,
@@ -130,19 +130,19 @@
    },
    "homeTeam": {
     "abbrev": "SJS",
-    "score": 3
+    "score": 4
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:56",
-    "secondsRemaining": 716,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "09:06",
+    "secondsRemaining": 546,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   }
