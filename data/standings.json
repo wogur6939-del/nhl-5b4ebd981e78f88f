@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T12:14:27+09:00",
- "n_games": 533,
+ "generated_at": "2026-12-15T13:45:51+09:00",
+ "n_games": 534,
  "teams": [
   {
    "team": "CAR",
@@ -105,6 +105,23 @@
    "drank": 2
   },
   {
+   "team": "COL",
+   "div": "Central",
+   "gp": 33,
+   "w": 20,
+   "l": 9,
+   "otl": 4,
+   "row": 18,
+   "gf": 126,
+   "ga": 91,
+   "pts": 44,
+   "pct": 0.6667,
+   "gd": 35,
+   "form": "WWWLLL",
+   "rank": 7,
+   "drank": 2
+  },
+  {
    "team": "FLA",
    "div": "Atlantic",
    "gp": 34,
@@ -118,23 +135,6 @@
    "pct": 0.6471,
    "gd": 15,
    "form": "WLWWWL",
-   "rank": 7,
-   "drank": 2
-  },
-  {
-   "team": "COL",
-   "div": "Central",
-   "gp": 32,
-   "w": 20,
-   "l": 9,
-   "otl": 3,
-   "row": 18,
-   "gf": 124,
-   "ga": 88,
-   "pts": 43,
-   "pct": 0.6719,
-   "gd": 36,
-   "form": "WWWWLL",
    "rank": 8,
    "drank": 2
   },
@@ -173,6 +173,23 @@
    "drank": 4
   },
   {
+   "team": "UTA",
+   "div": "Central",
+   "gp": 35,
+   "w": 19,
+   "l": 13,
+   "otl": 3,
+   "row": 17,
+   "gf": 118,
+   "ga": 119,
+   "pts": 41,
+   "pct": 0.5857,
+   "gd": -1,
+   "form": "WLLWWW",
+   "rank": 11,
+   "drank": 5
+  },
+  {
    "team": "TBL",
    "div": "Atlantic",
    "gp": 32,
@@ -186,7 +203,7 @@
    "pct": 0.625,
    "gd": 7,
    "form": "WLLLLW",
-   "rank": 11,
+   "rank": 12,
    "drank": 3
   },
   {
@@ -203,25 +220,8 @@
    "pct": 0.5714,
    "gd": -3,
    "form": "WLLLWW",
-   "rank": 12,
-   "drank": 4
-  },
-  {
-   "team": "UTA",
-   "div": "Central",
-   "gp": 34,
-   "w": 18,
-   "l": 13,
-   "otl": 3,
-   "row": 16,
-   "gf": 115,
-   "ga": 117,
-   "pts": 39,
-   "pct": 0.5735,
-   "gd": -2,
-   "form": "WWLLWW",
    "rank": 13,
-   "drank": 5
+   "drank": 4
   },
   {
    "team": "BOS",
