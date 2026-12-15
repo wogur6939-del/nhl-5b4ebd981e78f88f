@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T05:34:27+09:00",
+ "at": "2026-12-16T05:37:29+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 67,
   "mean_overlap": 17.791
  },
- "dfo": {},
+ "dfo": {
+  "DAL": {
+   "ok": true,
+   "src": "Robert Tiffin",
+   "at": "2026-12-15T17:17:44.959Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "John Walton",
+   "at": "2026-12-14T19:02:34.482Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
