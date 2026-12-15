@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-16T08:39:06+09:00",
+ "generated_at": "2026-12-16T08:55:04+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -993,18 +993,18 @@
   "2026020537": {
    "gid": "2026020537",
    "match": "CGY @ BUF",
-   "mk": "dog",
-   "key": "dog",
-   "label": "CGY +1.5",
-   "p": 0.6737,
-   "pct": 0.8184,
-   "top": true,
+   "mk": "two",
+   "key": "home",
+   "label": "BUF 승",
+   "p": 0.6444,
+   "pct": 0.659,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-16",
    "start": "2026-12-16T09:00:00+09:00",
    "status": "open",
-   "odds": 1.54
+   "odds": 1.65
   },
   "2026020539": {
    "gid": "2026020539",
@@ -1028,8 +1028,8 @@
    "mk": "dog",
    "key": "dog",
    "label": "PIT +1.5",
-   "p": 0.6363,
-   "pct": 0.4769,
+   "p": 0.6371,
+   "pct": 0.4794,
    "top": false,
    "basis": "percentile",
    "variant": "full",
