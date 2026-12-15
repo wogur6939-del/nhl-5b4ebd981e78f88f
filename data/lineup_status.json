@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:01:26+09:00",
+ "at": "2026-12-16T03:04:39+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,55 +11,6 @@
   "n": 67,
   "mean_overlap": 17.791
  },
- "dfo": {
-  "STL": {
-   "ok": true,
-   "src": "Matthew DeFranks",
-   "at": "2026-12-15T17:25:15.699Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-15T13:09:31.118Z",
-   "matched": true,
-   "bad": []
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Brooks Bratten",
-   "at": "2026-12-15T13:10:19.833Z",
-   "matched": true,
-   "bad": []
-  },
-  "SEA": {
-   "ok": true,
-   "src": "Emerald City Hockey",
-   "at": "2026-12-13T02:44:19.536Z",
-   "matched": false,
-   "bad": [
-    "Oscar Fisker Mølgaard"
-   ]
-  },
-  "MIN": {
-   "ok": true,
-   "src": "Michael Russo",
-   "at": "2026-12-14T18:54:15.607Z",
-   "matched": true,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "David Alter",
-   "at": "2026-12-15T17:21:36.948Z",
-   "matched": true,
-   "bad": []
-  }
- },
- "todo": [
-  "2026020542",
-  "2026020543",
-  "2026020544"
- ]
+ "dfo": {},
+ "todo": []
 }
