@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-15T11:09:29+09:00",
+ "generated_at": "2026-12-15T11:44:03+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -959,11 +959,11 @@
    "mk": "three",
    "key": "home",
    "label": "SJS 정규승",
-   "p": 0.5388,
-   "pct": 0.698,
-   "top": false,
+   "p": 0.5626,
+   "pct": 0.8094,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-15",
    "start": "2026-12-15T12:00:00+09:00",
    "status": "open",
