@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:14:27+09:00",
+ "generated_at": "2026-12-15T12:32:39+09:00",
  "games": [
   {
    "id": 2026020531,
@@ -33,7 +33,7 @@
   },
   {
    "id": 2026020532,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-15T00:00:00Z",
    "awayTeam": {
@@ -96,7 +96,7 @@
    "startTimeUTC": "2026-12-15T02:00:00Z",
    "awayTeam": {
     "abbrev": "UTA",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "COL",
@@ -109,8 +109,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:24",
-    "secondsRemaining": 804,
+    "timeRemaining": "05:52",
+    "secondsRemaining": 352,
     "running": false,
     "inIntermission": false
    },
@@ -136,9 +136,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:10",
-    "secondsRemaining": 1090,
-    "running": false,
+    "timeRemaining": "08:06",
+    "secondsRemaining": 486,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
