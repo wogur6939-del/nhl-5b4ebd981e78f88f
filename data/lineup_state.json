@@ -8625,7 +8625,7 @@
    "home": "MTL",
    "away": "EDM",
    "start": "2026-12-15T00:30:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-15T09:21:30+09:00",
    "r": {
     "home": {
@@ -8963,7 +8963,7 @@
    "home": "SJS",
    "away": "VAN",
    "start": "2026-12-15T03:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-15T11:43:31+09:00",
    "r": {
     "home": {
