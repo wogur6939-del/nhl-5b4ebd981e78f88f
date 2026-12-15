@@ -61384,5 +61384,70 @@
   "ga": 7,
   "winner": "TBL",
   "end": "REG"
+ },
+ {
+  "id": 2026020531,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-14",
+  "ny_day": "2026-12-14",
+  "home": "OTT",
+  "away": "BUF",
+  "gf": 3,
+  "ga": 3,
+  "winner": "BUF",
+  "end": "OT"
+ },
+ {
+  "id": 2026020532,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-14",
+  "ny_day": "2026-12-14",
+  "home": "PHI",
+  "away": "FLA",
+  "gf": 3,
+  "ga": 3,
+  "winner": "PHI",
+  "end": "SO"
+ },
+ {
+  "id": 2026020533,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-14",
+  "ny_day": "2026-12-14",
+  "home": "MTL",
+  "away": "EDM",
+  "gf": 4,
+  "ga": 1,
+  "winner": "MTL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020534,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-14",
+  "ny_day": "2026-12-14",
+  "home": "COL",
+  "away": "UTA",
+  "gf": 2,
+  "ga": 2,
+  "winner": "UTA",
+  "end": "OT"
+ },
+ {
+  "id": 2026020535,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-14",
+  "ny_day": "2026-12-14",
+  "home": "SJS",
+  "away": "VAN",
+  "gf": 5,
+  "ga": 2,
+  "winner": "SJS",
+  "end": "REG"
  }
 ]
