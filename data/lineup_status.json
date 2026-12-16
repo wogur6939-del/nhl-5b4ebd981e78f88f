@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T09:32:18+09:00",
+ "at": "2026-12-16T09:35:21+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,52 @@
   "n": 67,
   "mean_overlap": 17.791
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Matthew DeFranks",
+   "at": "2026-12-15T17:25:15.699Z",
+   "matched": true,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Mike McIntyre",
+   "at": "2026-12-15T18:40:05.420Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Last Game (2026-12-14)",
+   "at": "2026-12-15T15:11:16.536Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Stefen Rosner",
+   "at": "2026-12-14T00:13:17.955Z",
+   "matched": true,
+   "bad": []
+  },
+  "DAL": {
+   "ok": true,
+   "src": "Robert Tiffin",
+   "at": "2026-12-15T17:17:44.959Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "John Walton",
+   "at": "2026-12-14T19:02:34.482Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020543",
+  "2026020544"
+ ]
 }
