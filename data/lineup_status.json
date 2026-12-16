@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:58:46+09:00",
+ "at": "2026-12-17T08:01:49+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,35 +11,6 @@
   "n": 78,
   "mean_overlap": 17.821
  },
- "dfo": {
-  "COL": {
-   "ok": true,
-   "src": "Aarif Deen",
-   "at": "2026-12-16T19:18:53.072Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:39:00.675Z",
-   "matched": false,
-   "bad": []
-  },
-  "ANA": {
-   "ok": true,
-   "src": "Patrick Present",
-   "at": "2026-12-15T18:47:17.009Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Last Game (2026-12-14)",
-   "at": "2026-12-15T15:14:43.967Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
