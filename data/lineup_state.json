@@ -9301,7 +9301,7 @@
    "home": "DET",
    "away": "LAK",
    "start": "2026-12-16T00:30:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-16T09:22:35+09:00",
    "r": {
     "home": {
@@ -9470,7 +9470,7 @@
    "home": "STL",
    "away": "WPG",
    "start": "2026-12-16T01:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-16T09:54:07+09:00",
    "r": {
     "home": {
