@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T11:33:13+09:00",
+ "generated_at": "2026-12-16T11:39:21+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 61,
-   "hit_model": 0.7857142857142857
+   "n_games": 62,
+   "hit_model": 0.7954545454545454
   },
   "games": [
    {
@@ -2262,6 +2262,66 @@
     "end": "REG",
     "start_kst": "2026-12-16T09:00:00+09:00",
     "dog": "NYR"
+   },
+   {
+    "id": "2026020541",
+    "date": "2026-12-15",
+    "match": "CAR @ CBJ",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "away",
+      "label": "CAR 승",
+      "p": null,
+      "odds": 1.38,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "CAR 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "away",
+      "label": "CAR 3.5 초과",
+      "p": null,
+      "odds": 1.72,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "CBJ",
+    "away": "CAR",
+    "hs": 2,
+    "as": 8,
+    "end": "REG",
+    "start_kst": "2026-12-16T09:00:00+09:00",
+    "dog": "CBJ"
    }
   ]
  }
