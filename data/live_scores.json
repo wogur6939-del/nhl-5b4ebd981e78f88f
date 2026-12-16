@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:13:35+09:00",
+ "generated_at": "2026-12-16T09:22:57+09:00",
  "games": [
   {
    "id": 2026020536,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:06",
-    "secondsRemaining": 1026,
-    "running": true,
+    "timeRemaining": "11:52",
+    "secondsRemaining": 712,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -39,7 +39,7 @@
    },
    "homeTeam": {
     "abbrev": "BUF",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:49",
-    "secondsRemaining": 949,
-    "running": true,
+    "timeRemaining": "10:33",
+    "secondsRemaining": 633,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -66,7 +66,7 @@
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 0
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:55",
-    "secondsRemaining": 1015,
+    "timeRemaining": "12:45",
+    "secondsRemaining": 765,
     "running": true,
     "inIntermission": false
    },
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 1
+    "score": 0
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:06",
-    "secondsRemaining": 1146,
+    "timeRemaining": "14:12",
+    "secondsRemaining": 852,
     "running": false,
     "inIntermission": false
    },
@@ -116,7 +116,7 @@
    "startTimeUTC": "2026-12-16T00:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "CBJ",
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:55",
-    "secondsRemaining": 1015,
-    "running": true,
+    "timeRemaining": "12:39",
+    "secondsRemaining": 759,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
