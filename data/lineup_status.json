@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T09:07:09+09:00",
+ "at": "2026-12-16T09:13:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,79 @@
   "n": 67,
   "mean_overlap": 17.791
  },
- "dfo": {},
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Matthew DeFranks",
+   "at": "2026-12-15T17:25:15.699Z",
+   "matched": true,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Mike McIntyre",
+   "at": "2026-12-15T18:40:05.420Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Brooks Bratten",
+   "at": "2026-12-15T13:10:19.833Z",
+   "matched": true,
+   "bad": []
+  },
+  "SEA": {
+   "ok": true,
+   "src": "Emerald City Hockey",
+   "at": "2026-12-13T02:44:19.536Z",
+   "matched": false,
+   "bad": [
+    "Oscar Fisker Mølgaard"
+   ]
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Michael Russo",
+   "at": "2026-12-14T18:54:15.607Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "David Alter",
+   "at": "2026-12-15T18:48:32.776Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Last Game (2026-12-14)",
+   "at": "2026-12-15T15:11:16.536Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Stefen Rosner",
+   "at": "2026-12-14T00:13:17.955Z",
+   "matched": true,
+   "bad": []
+  },
+  "DAL": {
+   "ok": true,
+   "src": "Robert Tiffin",
+   "at": "2026-12-15T17:17:44.959Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "John Walton",
+   "at": "2026-12-14T19:02:34.482Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
