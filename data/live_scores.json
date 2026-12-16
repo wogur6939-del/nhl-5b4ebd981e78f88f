@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:54:23+09:00",
+ "generated_at": "2026-12-16T10:06:37+09:00",
  "games": [
   {
    "id": 2026020536,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:52",
-    "secondsRemaining": 832,
+    "timeRemaining": "01:52",
+    "secondsRemaining": 112,
     "running": false,
     "inIntermission": true
    },
@@ -41,17 +41,17 @@
     "abbrev": "BUF",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:11",
-    "secondsRemaining": 551,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "19:20",
+    "secondsRemaining": 1160,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -68,17 +68,17 @@
     "abbrev": "NJD",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:13",
-    "secondsRemaining": 433,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "17:24",
+    "secondsRemaining": 1044,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:07",
-    "secondsRemaining": 907,
+    "timeRemaining": "03:09",
+    "secondsRemaining": 189,
     "running": false,
     "inIntermission": true
    },
@@ -122,17 +122,17 @@
     "abbrev": "CBJ",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:37",
-    "secondsRemaining": 637,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -156,16 +156,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:58",
-    "secondsRemaining": 778,
-    "running": false,
+    "timeRemaining": "06:33",
+    "secondsRemaining": 393,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020542,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-16T01:00:00Z",
    "awayTeam": {
@@ -176,9 +176,18 @@
     "abbrev": "STL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
