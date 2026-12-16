@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:35:54+09:00",
+ "generated_at": "2026-12-16T09:39:03+09:00",
  "games": [
   {
    "id": 2026020536,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:55",
-    "secondsRemaining": 355,
-    "running": false,
+    "timeRemaining": "05:50",
+    "secondsRemaining": 350,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:38",
-    "secondsRemaining": 338,
+    "timeRemaining": "03:20",
+    "secondsRemaining": 200,
     "running": false,
     "inIntermission": false
    },
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:46",
-    "secondsRemaining": 346,
-    "running": false,
+    "timeRemaining": "04:06",
+    "secondsRemaining": 246,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:16",
-    "secondsRemaining": 496,
+    "timeRemaining": "06:59",
+    "secondsRemaining": 419,
     "running": true,
     "inIntermission": false
    },
@@ -129,16 +129,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:51",
-    "secondsRemaining": 411,
-    "running": false,
+    "timeRemaining": "05:36",
+    "secondsRemaining": 336,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020538,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-16T00:30:00Z",
    "awayTeam": {
@@ -149,9 +149,18 @@
     "abbrev": "DET",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:50",
+    "secondsRemaining": 1190,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
