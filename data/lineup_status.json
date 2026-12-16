@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:56:18+09:00",
+ "at": "2026-12-17T02:59:21+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 78,
   "mean_overlap": 17.821
  },
- "dfo": {
-  "PHI": {
-   "ok": true,
-   "src": "Jackie Spiegel",
-   "at": "2026-12-16T15:40:00.498Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYR": {
-   "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:23:16.346Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
