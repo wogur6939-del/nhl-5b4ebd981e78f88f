@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-16T09:35:54+09:00",
+ "generated_at": "2026-12-16T09:54:23+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1098,8 +1098,8 @@
    "mk": "three",
    "key": "home",
    "label": "NSH 정규승",
-   "p": 0.7026,
-   "pct": 0.9784,
+   "p": 0.6665,
+   "pct": 0.9607,
    "top": true,
    "basis": "percentile",
    "variant": "full",
