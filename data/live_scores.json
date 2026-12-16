@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:54:32+09:00",
+ "generated_at": "2026-12-16T11:59:45+09:00",
  "games": [
   {
    "id": 2026020536,
@@ -168,8 +168,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:34",
-    "secondsRemaining": 574,
+    "timeRemaining": "07:42",
+    "secondsRemaining": 462,
     "running": false,
     "inIntermission": false
    },
@@ -195,9 +195,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:25",
-    "secondsRemaining": 1165,
-    "running": true,
+    "timeRemaining": "15:15",
+    "secondsRemaining": 915,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -215,17 +215,17 @@
     "abbrev": "NSH",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:40",
-    "secondsRemaining": 220,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -249,8 +249,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "19:01",
+    "secondsRemaining": 1141,
     "running": false,
     "inIntermission": false
    },
@@ -276,8 +276,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:37",
-    "secondsRemaining": 397,
+    "timeRemaining": "01:17",
+    "secondsRemaining": 77,
     "running": false,
     "inIntermission": true
    },
@@ -303,9 +303,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:59",
-    "secondsRemaining": 959,
-    "running": true,
+    "timeRemaining": "13:13",
+    "secondsRemaining": 793,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
