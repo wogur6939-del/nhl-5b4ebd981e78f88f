@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:37:41+09:00",
+ "generated_at": "2026-12-16T11:08:09+09:00",
  "games": [
   {
    "id": 2026020536,
@@ -8,22 +8,22 @@
    "startTimeUTC": "2026-12-16T00:00:00Z",
    "awayTeam": {
     "abbrev": "FLA",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "BOS",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:51",
-    "secondsRemaining": 171,
-    "running": true,
+    "timeRemaining": "15:19",
+    "secondsRemaining": 919,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -41,16 +41,16 @@
     "abbrev": "BUF",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:36",
-    "secondsRemaining": 156,
-    "running": false,
+    "timeRemaining": "15:58",
+    "secondsRemaining": 958,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -62,23 +62,23 @@
    "startTimeUTC": "2026-12-16T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYR",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 2
+    "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:32",
-    "secondsRemaining": 752,
+    "timeRemaining": "10:19",
+    "secondsRemaining": 619,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 3
+    "score": 4
    },
    "period": 2,
    "periodDescriptor": {
@@ -102,10 +102,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:36",
-    "secondsRemaining": 396,
+    "timeRemaining": "02:34",
+    "secondsRemaining": 154,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -116,22 +116,22 @@
    "startTimeUTC": "2026-12-16T00:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 6
+    "score": 7
    },
    "homeTeam": {
     "abbrev": "CBJ",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:43",
-    "secondsRemaining": 163,
-    "running": false,
+    "timeRemaining": "16:08",
+    "secondsRemaining": 968,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -147,7 +147,7 @@
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 0
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "05:07",
+    "secondsRemaining": 307,
     "running": false,
     "inIntermission": false
    },
@@ -176,15 +176,15 @@
     "abbrev": "STL",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:10",
-    "secondsRemaining": 190,
+    "timeRemaining": "15:51",
+    "secondsRemaining": 951,
     "running": true,
     "inIntermission": false
    },
@@ -197,22 +197,22 @@
    "startTimeUTC": "2026-12-16T01:00:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "NSH",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:24",
-    "secondsRemaining": 204,
-    "running": true,
+    "timeRemaining": "16:43",
+    "secondsRemaining": 1003,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -224,29 +224,29 @@
    "startTimeUTC": "2026-12-16T01:00:00Z",
    "awayTeam": {
     "abbrev": "TOR",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "MIN",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:11",
-    "secondsRemaining": 191,
-    "running": true,
+    "timeRemaining": "17:54",
+    "secondsRemaining": 1074,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020545,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-16T02:00:00Z",
    "awayTeam": {
@@ -257,14 +257,23 @@
     "abbrev": "UTA",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020546,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-16T02:30:00Z",
    "awayTeam": {
