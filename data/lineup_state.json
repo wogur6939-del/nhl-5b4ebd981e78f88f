@@ -8456,7 +8456,7 @@
    "home": "BOS",
    "away": "FLA",
    "start": "2026-12-16T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-16T08:32:08+09:00",
    "r": {
     "home": {
@@ -9808,7 +9808,7 @@
    "home": "MIN",
    "away": "TOR",
    "start": "2026-12-16T01:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-16T09:35:21+09:00",
    "r": {
     "home": {
