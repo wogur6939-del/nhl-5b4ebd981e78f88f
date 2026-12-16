@@ -8456,7 +8456,7 @@
    "home": "BOS",
    "away": "FLA",
    "start": "2026-12-16T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-16T08:32:08+09:00",
    "r": {
     "home": {
@@ -8625,7 +8625,7 @@
    "home": "BUF",
    "away": "CGY",
    "start": "2026-12-16T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-16T08:54:43+09:00",
    "r": {
     "home": {
