@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:27:05+09:00",
+ "at": "2026-12-18T02:30:07+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 82,
   "mean_overlap": 17.817
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-17T16:16:58.060Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:37:19.992Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020553"
+ ]
 }
