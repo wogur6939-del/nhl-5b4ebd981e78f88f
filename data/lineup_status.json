@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:46:58+09:00",
+ "at": "2026-12-18T05:50:15+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 82,
   "mean_overlap": 17.817
  },
- "dfo": {},
+ "dfo": {
+  "UTA": {
+   "ok": true,
+   "src": "Cole Bagley",
+   "at": "2026-12-17T18:30:35.156Z",
+   "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:30:52.671Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
