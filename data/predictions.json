@@ -113,7 +113,57 @@
      "label": "TBL 2.5 초과"
     }
    ],
-   "full": null,
+   "full": {
+    "m": {
+     "two": {
+      "p_home": 0.7844
+     },
+     "three": [
+      0.7008,
+      0.1682,
+      0.131
+     ],
+     "t25": {
+      "home": 0.7867,
+      "away": 0.4139
+     },
+     "t35": {
+      "home": 0.5587,
+      "away": 0.2545
+     },
+     "dog": {
+      "team": "CGY",
+      "p": 0.5014
+     }
+    },
+    "picks": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "TBL 승"
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "TBL 정규승"
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "TBL 2.5 초과"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "TBL 3.5 초과"
+     }
+    ],
+    "src": {
+     "home": "dfo",
+     "away": "dfo"
+    },
+    "at": "2026-12-18T02:23:52+09:00"
+   },
    "odds": {
     "book": "평균 9곳",
     "t": "2026-12-17T19:14:20+09:00",

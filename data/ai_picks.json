@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-17T23:19:01+09:00",
+ "generated_at": "2026-12-18T02:24:16+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1263,18 +1263,18 @@
   "2026020552": {
    "gid": "2026020552",
    "match": "CGY @ TBL",
-   "mk": "two",
+   "mk": "three",
    "key": "home",
-   "label": "TBL 승",
-   "p": 0.751,
-   "pct": 0.9572,
+   "label": "TBL 정규승",
+   "p": 0.7008,
+   "pct": 0.9782,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-18",
    "start": "2026-12-18T09:00:00+09:00",
    "status": "open",
-   "odds": 1.42
+   "odds": null
   },
   "2026020554": {
    "gid": "2026020554",
