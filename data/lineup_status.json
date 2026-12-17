@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:38:00+09:00",
+ "at": "2026-12-18T07:41:06+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,17 +12,17 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "UTA": {
+  "EDM": {
    "ok": true,
-   "src": "Cole Bagley",
-   "at": "2026-12-17T18:30:35.156Z",
+   "src": "Bob Stauffer",
+   "at": "2026-12-16T17:17:10.444Z",
    "matched": true,
    "bad": []
   },
-  "CAR": {
+  "DAL": {
    "ok": true,
-   "src": "Walt Ruff",
-   "at": "2026-12-17T21:05:14.594Z",
+   "src": "Mike Heika",
+   "at": "2026-12-17T19:20:28.125Z",
    "matched": true,
    "bad": []
   }
