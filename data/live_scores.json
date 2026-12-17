@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T09:25:20+09:00",
+ "generated_at": "2026-12-17T09:37:32+09:00",
  "games": [
   {
    "id": 2026020547,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-17T00:30:00Z",
    "awayTeam": {
@@ -14,9 +14,18 @@
     "abbrev": "PHI",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
