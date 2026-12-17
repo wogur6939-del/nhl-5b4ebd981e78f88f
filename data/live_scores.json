@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:29:43+09:00",
+ "generated_at": "2026-12-17T11:45:04+09:00",
  "games": [
   {
    "id": 2026020547,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "11:04",
+    "secondsRemaining": 664,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -39,7 +39,7 @@
    },
    "homeTeam": {
     "abbrev": "COL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:56",
-    "secondsRemaining": 476,
-    "running": false,
+    "timeRemaining": "00:37",
+    "secondsRemaining": 37,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -62,7 +62,7 @@
    "startTimeUTC": "2026-12-17T02:00:00Z",
    "awayTeam": {
     "abbrev": "VAN",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "ANA",
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:50",
-    "secondsRemaining": 710,
-    "running": true,
+    "timeRemaining": "05:02",
+    "secondsRemaining": 302,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
