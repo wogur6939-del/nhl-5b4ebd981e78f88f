@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T08:08:36+09:00",
+ "at": "2026-12-18T08:11:41+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,79 +11,6 @@
   "n": 82,
   "mean_overlap": 17.817
  },
- "dfo": {
-  "BOS": {
-   "ok": true,
-   "src": "Scott McLaughlin",
-   "at": "2026-12-17T16:13:37.039Z",
-   "matched": true,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Lou Korac",
-   "at": "2026-12-16T21:17:12.740Z",
-   "matched": true,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-17T16:11:05.727Z",
-   "matched": true,
-   "bad": []
-  },
-  "CGY": {
-   "ok": true,
-   "src": "Derek Wills",
-   "at": "2026-12-17T17:21:30.025Z",
-   "matched": true,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-17T16:16:32.820Z",
-   "matched": true,
-   "bad": []
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Zach Dooley",
-   "at": "2026-12-17T18:38:47.137Z",
-   "matched": true,
-   "bad": []
-  },
-  "WSH": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-17T16:32:44.419Z",
-   "matched": true,
-   "bad": []
-  },
-  "DET": {
-   "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:22:28.242Z",
-   "matched": false,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "Columbus Blue Jackets",
-   "at": "2026-12-17T18:37:46.491Z",
-   "matched": true,
-   "bad": []
-  },
-  "SEA": {
-   "ok": true,
-   "src": "Mike Benton",
-   "at": "2026-12-16T18:09:02.831Z",
-   "matched": false,
-   "bad": [
-    "Oscar Fisker Mølgaard"
-   ]
-  }
- },
+ "dfo": {},
  "todo": []
 }
