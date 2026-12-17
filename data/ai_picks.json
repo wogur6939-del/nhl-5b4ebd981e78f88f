@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-17T11:51:14+09:00",
+ "generated_at": "2026-12-17T12:03:33+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1229,15 +1229,16 @@
    "mk": "three",
    "key": "home",
    "label": "VGK 정규승",
-   "p": 0.511,
-   "pct": 0.6433,
+   "p": 0.5115,
+   "pct": 0.6443,
    "top": false,
    "basis": "percentile",
    "variant": "full",
    "kd": "2026-12-17",
    "start": "2026-12-17T12:00:00+09:00",
-   "status": "open",
-   "odds": null
+   "status": "frozen",
+   "odds": null,
+   "frozen_at": "2026-12-17T12:03:33+09:00"
   },
   "2026020551": {
    "gid": "2026020551",
