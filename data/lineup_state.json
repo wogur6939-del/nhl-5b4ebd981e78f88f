@@ -8625,7 +8625,7 @@
    "home": "PHI",
    "away": "NYR",
    "start": "2026-12-17T00:30:00Z",
-   "state": "OVER",
+   "state": "FINAL",
    "at": "2026-12-17T09:25:03+09:00",
    "r": {
     "home": {
@@ -9132,7 +9132,7 @@
    "home": "VGK",
    "away": "SJS",
    "start": "2026-12-17T03:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-17T12:03:14+09:00",
    "r": {
     "home": {
