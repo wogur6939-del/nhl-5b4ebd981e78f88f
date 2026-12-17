@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T06:12:05+09:00",
+ "generated_at": "2026-12-18T08:34:12+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1311,18 +1311,18 @@
   "2026020556": {
    "gid": "2026020556",
    "match": "SEA @ CBJ",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "CBJ 정규승",
-   "p": 0.5248,
-   "pct": 0.6382,
+   "label": "CBJ 승",
+   "p": 0.685,
+   "pct": 0.7971,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-18",
    "start": "2026-12-18T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.52
   },
   "2026020553": {
    "gid": "2026020553",
