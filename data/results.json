@@ -61592,5 +61592,44 @@
   "ga": 3,
   "winner": "WSH",
   "end": "REG"
+ },
+ {
+  "id": 2026020547,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-16",
+  "ny_day": "2026-12-16",
+  "home": "PHI",
+  "away": "NYR",
+  "gf": 4,
+  "ga": 2,
+  "winner": "PHI",
+  "end": "REG"
+ },
+ {
+  "id": 2026020548,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-16",
+  "ny_day": "2026-12-16",
+  "home": "COL",
+  "away": "NYI",
+  "gf": 5,
+  "ga": 3,
+  "winner": "COL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020549,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-16",
+  "ny_day": "2026-12-16",
+  "home": "ANA",
+  "away": "VAN",
+  "gf": 4,
+  "ga": 2,
+  "winner": "ANA",
+  "end": "REG"
  }
 ]
