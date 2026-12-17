@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-17T09:22:09+09:00",
+ "generated_at": "2026-12-17T09:25:20+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1178,8 +1178,8 @@
    "mk": "three",
    "key": "home",
    "label": "PHI 정규승",
-   "p": 0.626,
-   "pct": 0.9246,
+   "p": 0.6145,
+   "pct": 0.9089,
    "top": true,
    "basis": "percentile",
    "variant": "full",
