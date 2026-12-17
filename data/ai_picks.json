@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T08:34:12+09:00",
+ "generated_at": "2026-12-18T08:37:20+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1250,11 +1250,11 @@
    "mk": "dog",
    "key": "dog",
    "label": "STL +1.5",
-   "p": 0.6663,
-   "pct": 0.7701,
+   "p": 0.6772,
+   "pct": 0.6832,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-18",
    "start": "2026-12-18T09:00:00+09:00",
    "status": "open",
@@ -1266,8 +1266,8 @@
    "mk": "three",
    "key": "home",
    "label": "TBL 정규승",
-   "p": 0.7008,
-   "pct": 0.9782,
+   "p": 0.6911,
+   "pct": 0.9734,
    "top": true,
    "basis": "percentile",
    "variant": "full",
