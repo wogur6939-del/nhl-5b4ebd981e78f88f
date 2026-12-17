@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-17T10:42:26+09:00",
+ "generated_at": "2026-12-17T10:52:18+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1208,18 +1208,18 @@
   "2026020549": {
    "gid": "2026020549",
    "match": "VAN @ ANA",
-   "mk": "t35",
+   "mk": "two",
    "key": "home",
-   "label": "ANA 3.5 초과",
-   "p": 0.5116,
-   "pct": 0.9256,
+   "label": "ANA 승",
+   "p": 0.7466,
+   "pct": 0.9227,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-17",
    "start": "2026-12-17T11:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.37
   },
   "2026020550": {
    "gid": "2026020550",
