@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:07:17+09:00",
+ "at": "2026-12-18T05:10:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "UTA": {
+  "EDM": {
    "ok": true,
-   "src": "Cole Bagley",
-   "at": "2026-12-17T18:30:35.156Z",
+   "src": "Bob Stauffer",
+   "at": "2026-12-16T17:17:10.444Z",
    "matched": true,
    "bad": []
   },
-  "CAR": {
+  "DAL": {
    "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:30:52.671Z",
-   "matched": false,
+   "src": "Mike Heika",
+   "at": "2026-12-17T19:20:28.125Z",
+   "matched": true,
    "bad": []
   }
  },
