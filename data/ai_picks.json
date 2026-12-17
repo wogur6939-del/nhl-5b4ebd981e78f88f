@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T08:49:48+09:00",
+ "generated_at": "2026-12-18T08:59:06+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1266,8 +1266,8 @@
    "mk": "three",
    "key": "home",
    "label": "TBL 정규승",
-   "p": 0.6732,
-   "pct": 0.9632,
+   "p": 0.6898,
+   "pct": 0.9723,
    "top": true,
    "basis": "percentile",
    "variant": "full",
