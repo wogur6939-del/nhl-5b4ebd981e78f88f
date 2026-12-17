@@ -61631,5 +61631,18 @@
   "ga": 2,
   "winner": "ANA",
   "end": "REG"
+ },
+ {
+  "id": 2026020550,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-16",
+  "ny_day": "2026-12-16",
+  "home": "VGK",
+  "away": "SJS",
+  "gf": 3,
+  "ga": 3,
+  "winner": "SJS",
+  "end": "SO"
  }
 ]
