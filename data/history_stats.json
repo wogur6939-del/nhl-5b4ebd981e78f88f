@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T14:21:21+09:00",
+ "generated_at": "2026-12-17T12:16:40+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 71,
-   "hit_model": 0.7551020408163265
+   "n_games": 72,
+   "hit_model": 0.7623762376237624
   },
   "games": [
    {
@@ -2636,6 +2636,58 @@
     "end": "REG",
     "start_kst": "2026-12-16T11:30:00+09:00",
     "dog": "WSH"
+   },
+   {
+    "id": "2026020547",
+    "date": "2026-12-16",
+    "match": "NYR @ PHI",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "PHI 승",
+      "p": null,
+      "odds": 1.65,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "PHI 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "PHI +1.5",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "PHI",
+    "away": "NYR",
+    "hs": 4,
+    "as": 2,
+    "end": "REG",
+    "start_kst": "2026-12-17T09:30:00+09:00",
+    "dog": "PHI"
    }
   ]
  }
