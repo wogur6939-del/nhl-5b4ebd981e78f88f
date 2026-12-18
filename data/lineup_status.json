@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T21:50:48+09:00",
+ "at": "2026-12-18T22:08:53+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "OTT": {
+   "ok": true,
+   "src": "Graeme Nichols",
+   "at": "2026-12-18T12:48:12.586Z",
+   "matched": true,
+   "bad": []
+  },
+  "CHI": {
+   "ok": true,
+   "src": "Ben Pope",
+   "at": "2026-12-18T12:49:04.974Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020560"
+ ]
 }
