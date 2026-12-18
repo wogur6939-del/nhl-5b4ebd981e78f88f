@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T14:47:56+09:00",
- "n_games": 550,
+ "generated_at": "2026-12-18T11:34:04+09:00",
+ "n_games": 551,
  "teams": [
   {
    "team": "CAR",
@@ -224,20 +224,37 @@
    "drank": 4
   },
   {
+   "team": "STL",
+   "div": "Central",
+   "gp": 36,
+   "w": 18,
+   "l": 14,
+   "otl": 4,
+   "row": 16,
+   "gf": 118,
+   "ga": 119,
+   "pts": 40,
+   "pct": 0.5556,
+   "gd": -1,
+   "form": "WLLLLW",
+   "rank": 14,
+   "drank": 6
+  },
+  {
    "team": "BOS",
    "div": "Atlantic",
-   "gp": 33,
+   "gp": 34,
    "w": 19,
-   "l": 13,
+   "l": 14,
    "otl": 1,
    "row": 18,
-   "gf": 115,
-   "ga": 100,
+   "gf": 118,
+   "ga": 105,
    "pts": 39,
-   "pct": 0.5909,
-   "gd": 15,
-   "form": "WLWLLW",
-   "rank": 14,
+   "pct": 0.5735,
+   "gd": 13,
+   "form": "LWLLWL",
+   "rank": 15,
    "drank": 5
   },
   {
@@ -254,8 +271,8 @@
    "pct": 0.5417,
    "gd": -3,
    "form": "LLWWLW",
-   "rank": 15,
-   "drank": 6
+   "rank": 16,
+   "drank": 7
   },
   {
    "team": "NYR",
@@ -271,25 +288,8 @@
    "pct": 0.5429,
    "gd": -9,
    "form": "LLWWWL",
-   "rank": 16,
-   "drank": 3
-  },
-  {
-   "team": "STL",
-   "div": "Central",
-   "gp": 35,
-   "w": 17,
-   "l": 14,
-   "otl": 4,
-   "row": 15,
-   "gf": 113,
-   "ga": 116,
-   "pts": 38,
-   "pct": 0.5429,
-   "gd": -3,
-   "form": "WWLLLL",
    "rank": 17,
-   "drank": 7
+   "drank": 3
   },
   {
    "team": "BUF",

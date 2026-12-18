@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T14:47:56+09:00",
+ "generated_at": "2026-12-18T11:34:04+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 75,
+   "n_games": 76,
    "hit_model": 0.7636363636363637
   },
   "games": [
@@ -2842,6 +2842,31 @@
     "end": "SO",
     "start_kst": "2026-12-17T12:00:00+09:00",
     "dog": "SJS"
+   },
+   {
+    "id": "2026020551",
+    "date": "2026-12-17",
+    "match": "STL @ BOS",
+    "ai": [],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "BOS",
+    "away": "STL",
+    "hs": 3,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-18T09:00:00+09:00",
+    "dog": "STL"
    }
   ]
  }

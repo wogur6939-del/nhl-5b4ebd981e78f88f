@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T11:09:44+09:00",
+ "generated_at": "2026-12-18T11:34:04+09:00",
  "games": [
   {
    "id": 2026020551,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "BOS",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -21,12 +21,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:14",
-    "secondsRemaining": 734,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020552,
@@ -39,7 +41,7 @@
    },
    "homeTeam": {
     "abbrev": "TBL",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -48,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:56",
-    "secondsRemaining": 956,
+    "timeRemaining": "05:48",
+    "secondsRemaining": 348,
     "running": true,
     "inIntermission": false
    },
@@ -57,12 +59,12 @@
   },
   {
    "id": 2026020554,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -75,21 +77,21 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:26",
-    "secondsRemaining": 1046,
-    "running": true,
+    "timeRemaining": "04:56",
+    "secondsRemaining": 296,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020555,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
     "abbrev": "DET",
-    "score": 2
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "WSH",
@@ -102,8 +104,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:21",
-    "secondsRemaining": 861,
+    "timeRemaining": "03:13",
+    "secondsRemaining": 193,
     "running": false,
     "inIntermission": false
    },
@@ -111,26 +113,26 @@
   },
   {
    "id": 2026020556,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "CBJ",
     "score": 3
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:48",
-    "secondsRemaining": 708,
+    "timeRemaining": "05:00",
+    "secondsRemaining": 300,
     "running": false,
     "inIntermission": false
    },
@@ -149,17 +151,17 @@
     "abbrev": "NJD",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:30",
-    "secondsRemaining": 990,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "15:02",
+    "secondsRemaining": 902,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -183,9 +185,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:53",
-    "secondsRemaining": 1133,
-    "running": false,
+    "timeRemaining": "07:06",
+    "secondsRemaining": 426,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -210,9 +212,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:18",
-    "secondsRemaining": 1158,
-    "running": true,
+    "timeRemaining": "04:24",
+    "secondsRemaining": 264,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
