@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:01:10+09:00",
+ "at": "2026-12-19T04:04:14+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {
-  "COL": {
-   "ok": true,
-   "src": "Last Game (2026-12-16)",
-   "at": "2026-12-17T15:07:54.615Z",
-   "matched": false,
-   "bad": []
-  },
-  "CAR": {
-   "ok": true,
-   "src": "Walt Ruff",
-   "at": "2026-12-17T21:05:14.594Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
