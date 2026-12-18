@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:08:45+09:00",
+ "generated_at": "2026-12-19T05:15:51+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -14,17 +14,17 @@
     "abbrev": "OTT",
     "score": 0
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:07",
-    "secondsRemaining": 127,
+    "timeRemaining": "18:30",
+    "secondsRemaining": 1110,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
