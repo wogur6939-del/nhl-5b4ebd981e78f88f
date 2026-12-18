@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:59:06+09:00",
+ "generated_at": "2026-12-18T09:02:12+09:00",
  "games": [
   {
    "id": 2026020551,
@@ -93,7 +93,7 @@
   },
   {
    "id": 2026020553,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:30:00Z",
    "awayTeam": {
