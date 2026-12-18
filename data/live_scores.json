@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:54:33+09:00",
+ "generated_at": "2026-12-18T10:58:51+09:00",
  "games": [
   {
    "id": 2026020551,
@@ -14,17 +14,17 @@
     "abbrev": "BOS",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:01",
-    "secondsRemaining": 121,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "19:40",
+    "secondsRemaining": 1180,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -41,17 +41,17 @@
     "abbrev": "TBL",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:44",
-    "secondsRemaining": 284,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:12",
-    "secondsRemaining": 612,
+    "timeRemaining": "05:59",
+    "secondsRemaining": 359,
     "running": false,
     "inIntermission": true
    },
@@ -95,17 +95,17 @@
     "abbrev": "WSH",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:01",
-    "secondsRemaining": 121,
+    "timeRemaining": "19:54",
+    "secondsRemaining": 1194,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -122,17 +122,17 @@
     "abbrev": "CBJ",
     "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:01",
-    "secondsRemaining": 121,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "19:38",
+    "secondsRemaining": 1178,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -156,9 +156,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:30",
-    "secondsRemaining": 450,
-    "running": false,
+    "timeRemaining": "05:10",
+    "secondsRemaining": 310,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -183,8 +183,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:48",
-    "secondsRemaining": 648,
+    "timeRemaining": "06:36",
+    "secondsRemaining": 396,
     "running": false,
     "inIntermission": true
    },
