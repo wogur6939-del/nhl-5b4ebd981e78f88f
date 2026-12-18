@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T12:08:41+09:00",
+ "generated_at": "2026-12-18T12:28:35+09:00",
  "games": [
   {
    "id": 2026020551,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -121,7 +121,7 @@
   },
   {
    "id": 2026020556,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -185,11 +185,11 @@
    "startTimeUTC": "2026-12-18T01:00:00Z",
    "awayTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "EDM",
-    "score": 3
+    "score": 4
    },
    "period": 3,
    "periodDescriptor": {
@@ -198,8 +198,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:02",
-    "secondsRemaining": 1082,
+    "timeRemaining": "08:56",
+    "secondsRemaining": 536,
     "running": true,
     "inIntermission": false
    },
@@ -216,7 +216,7 @@
    },
    "homeTeam": {
     "abbrev": "UTA",
-    "score": 0
+    "score": 1
    },
    "period": 2,
    "periodDescriptor": {
@@ -225,9 +225,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:11",
-    "secondsRemaining": 971,
-    "running": false,
+    "timeRemaining": "07:42",
+    "secondsRemaining": 462,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
