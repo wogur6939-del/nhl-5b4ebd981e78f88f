@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:45:10+09:00",
+ "generated_at": "2026-12-18T12:08:41+09:00",
  "games": [
   {
    "id": 2026020551,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020552,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -41,30 +41,33 @@
    },
    "homeTeam": {
     "abbrev": "TBL",
-    "score": 3
+    "score": 4
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:00",
-    "secondsRemaining": 0,
+    "timeRemaining": "01:22",
+    "secondsRemaining": 82,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020554,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -77,16 +80,19 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:30",
-    "secondsRemaining": 270,
-    "running": true,
+    "timeRemaining": "00:15",
+    "secondsRemaining": 15,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020555,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -145,12 +151,12 @@
   },
   {
    "id": 2026020553,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:30:00Z",
    "awayTeam": {
     "abbrev": "TOR",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NJD",
@@ -163,12 +169,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:51",
-    "secondsRemaining": 591,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020557,
@@ -183,15 +191,15 @@
     "abbrev": "EDM",
     "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:54",
-    "secondsRemaining": 54,
+    "timeRemaining": "18:02",
+    "secondsRemaining": 1082,
     "running": true,
     "inIntermission": false
    },
@@ -210,17 +218,17 @@
     "abbrev": "UTA",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:42",
-    "secondsRemaining": 882,
+    "timeRemaining": "16:11",
+    "secondsRemaining": 971,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   }

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T11:40:57+09:00",
+ "generated_at": "2026-12-18T12:08:41+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 78,
-   "hit_model": 0.7433628318584071
+   "n_games": 81,
+   "hit_model": 0.7355371900826446
   },
   "games": [
    {
@@ -2944,6 +2944,152 @@
     "end": "OT",
     "start_kst": "2026-12-18T09:00:00+09:00",
     "dog": "SEA"
+   },
+   {
+    "id": "2026020552",
+    "date": "2026-12-17",
+    "match": "CGY @ TBL",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "TBL 승",
+      "p": null,
+      "odds": 1.42,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "TBL 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "TBL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "TBL 3.5 초과",
+      "p": null,
+      "odds": 1.68,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "TBL",
+    "away": "CGY",
+    "hs": 4,
+    "as": 3,
+    "end": "OT",
+    "start_kst": "2026-12-18T09:00:00+09:00",
+    "dog": "CGY"
+   },
+   {
+    "id": "2026020554",
+    "date": "2026-12-17",
+    "match": "LAK @ PIT",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "LAK +1.5",
+      "p": null,
+      "odds": 1.41,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "PIT",
+    "away": "LAK",
+    "hs": 2,
+    "as": 3,
+    "end": "OT",
+    "start_kst": "2026-12-18T09:00:00+09:00",
+    "dog": "LAK"
+   },
+   {
+    "id": "2026020553",
+    "date": "2026-12-17",
+    "match": "TOR @ NJD",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "NJD 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "NJD 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "NJD 3.5 초과",
+      "p": null,
+      "odds": 1.76,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "NJD",
+    "away": "TOR",
+    "hs": 2,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-18T09:30:00+09:00",
+    "dog": "TOR"
    }
   ]
  }
