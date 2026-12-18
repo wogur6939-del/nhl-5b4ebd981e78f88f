@@ -8794,7 +8794,7 @@
    "home": "BOS",
    "away": "STL",
    "start": "2026-12-18T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-18T08:37:05+09:00",
    "r": {
     "home": {
@@ -9470,7 +9470,7 @@
    "home": "CBJ",
    "away": "SEA",
    "start": "2026-12-18T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-18T08:33:38+09:00",
    "r": {
     "home": {
