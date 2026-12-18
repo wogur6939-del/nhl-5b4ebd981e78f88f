@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T02:35:17+09:00",
+ "at": "2026-12-19T02:44:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,53 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "NYR": {
+   "ok": true,
+   "src": "Vince Mercogliano",
+   "at": "2026-12-18T17:35:19.203Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:36:35.994Z",
+   "matched": false,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Jordan Hall",
+   "at": "2026-12-17T18:35:59.202Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T17:17:07.933Z",
+   "matched": false,
+   "bad": []
+  },
+  "PIT": {
+   "ok": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T16:43:14.560Z",
+   "matched": false,
+   "bad": []
+  },
+  "SEA": {
+   "ok": true,
+   "src": "@sound_hockey",
+   "at": "2026-12-17T23:43:33.914Z",
+   "matched": false,
+   "bad": [
+    "Oscar Fisker Mølgaard"
+   ]
+  }
+ },
+ "todo": [
+  "2026020561"
+ ]
 }
