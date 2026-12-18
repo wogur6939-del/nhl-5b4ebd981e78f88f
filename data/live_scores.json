@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:28:35+09:00",
+ "generated_at": "2026-12-18T12:48:58+09:00",
  "games": [
   {
    "id": 2026020551,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020552,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -62,7 +62,7 @@
   },
   {
    "id": 2026020554,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T00:00:00Z",
    "awayTeam": {
@@ -180,7 +180,7 @@
   },
   {
    "id": 2026020557,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-18T01:00:00Z",
    "awayTeam": {
@@ -189,7 +189,7 @@
    },
    "homeTeam": {
     "abbrev": "EDM",
-    "score": 4
+    "score": 5
    },
    "period": 3,
    "periodDescriptor": {
@@ -198,12 +198,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:56",
-    "secondsRemaining": 536,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020558,
@@ -225,10 +227,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:42",
-    "secondsRemaining": 462,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "13:20",
+    "secondsRemaining": 800,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   }
