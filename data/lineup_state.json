@@ -9301,7 +9301,7 @@
    "home": "WSH",
    "away": "DET",
    "start": "2026-12-18T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-18T08:55:40+09:00",
    "r": {
     "home": {
@@ -9639,7 +9639,7 @@
    "home": "NJD",
    "away": "TOR",
    "start": "2026-12-18T00:30:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-18T09:05:05+09:00",
    "r": {
     "home": {
