@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:59:07+09:00",
+ "generated_at": "2026-12-18T14:07:11+09:00",
  "auto_switch": true,
  "rules": {
   "min_n": 200,
@@ -12,13 +12,13 @@
    "var": "early",
    "mk": "2way",
    "champion": "로지스틱 시드 1·2·3·4 평균",
-   "n": 74,
+   "n": 82,
    "need": 200,
    "best": {
     "cand": "LightGBM 시드 3",
-    "gain": 0.0032,
-    "t": 0.29,
-    "n": 74
+    "gain": 0.003,
+    "t": 0.3,
+    "n": 82
    },
    "state": "wait"
   },
@@ -26,13 +26,13 @@
    "var": "early",
    "mk": "3way",
    "champion": "로지스틱 시드 2",
-   "n": 74,
+   "n": 82,
    "need": 200,
    "best": {
     "cand": "로지스틱 시드 4",
-    "gain": 0.021,
-    "t": 1.21,
-    "n": 74
+    "gain": 0.028,
+    "t": 1.67,
+    "n": 82
    },
    "state": "wait"
   },
@@ -40,13 +40,13 @@
    "var": "early",
    "mk": "team25",
    "champion": "로지스틱 시드 2",
-   "n": 74,
+   "n": 82,
    "need": 200,
    "best": {
     "cand": "로지스틱 시드 4",
-    "gain": -0.0003,
-    "t": -0.03,
-    "n": 74
+    "gain": 0.0005,
+    "t": 0.05,
+    "n": 82
    },
    "state": "wait"
   },
@@ -54,13 +54,13 @@
    "var": "early",
    "mk": "team35",
    "champion": "로지스틱 시드 2",
-   "n": 74,
+   "n": 82,
    "need": 200,
    "best": {
-    "cand": "LightGBM 시드 1",
-    "gain": 0.0133,
-    "t": 2.29,
-    "n": 74
+    "cand": "로지스틱 시드 4",
+    "gain": 0.0123,
+    "t": 1.58,
+    "n": 82
    },
    "state": "wait"
   },
@@ -68,13 +68,13 @@
    "var": "early",
    "mk": "dog15",
    "champion": "튜닝 LightGBM",
-   "n": 74,
+   "n": 82,
    "need": 200,
    "best": {
     "cand": "로지스틱 시드 1",
-    "gain": 0.0078,
-    "t": 1.07,
-    "n": 74
+    "gain": 0.002,
+    "t": 0.29,
+    "n": 82
    },
    "state": "wait"
   },
@@ -82,13 +82,13 @@
    "var": "full",
    "mk": "2way",
    "champion": "LightGBM 시드 1",
-   "n": 70,
+   "n": 78,
    "need": 200,
    "best": {
     "cand": "로지스틱 시드 4",
-    "gain": -0.0082,
-    "t": -0.53,
-    "n": 70
+    "gain": -0.0073,
+    "t": -0.5,
+    "n": 78
    },
    "state": "wait"
   },
@@ -96,13 +96,13 @@
    "var": "full",
    "mk": "3way",
    "champion": "LightGBM 시드 1",
-   "n": 70,
+   "n": 78,
    "need": 200,
    "best": {
-    "cand": "로지스틱 시드 3",
-    "gain": 0.0018,
-    "t": 0.12,
-    "n": 70
+    "cand": "LightGBM 시드 3",
+    "gain": 0.0139,
+    "t": 0.67,
+    "n": 78
    },
    "state": "wait"
   },
@@ -110,13 +110,13 @@
    "var": "full",
    "mk": "team25",
    "champion": "LightGBM 시드 1",
-   "n": 70,
+   "n": 78,
    "need": 200,
    "best": {
     "cand": "LightGBM 시드 3",
-    "gain": 0.0131,
-    "t": 1.69,
-    "n": 70
+    "gain": 0.0135,
+    "t": 1.85,
+    "n": 78
    },
    "state": "wait"
   },
@@ -124,13 +124,13 @@
    "var": "full",
    "mk": "team35",
    "champion": "로지스틱 시드 2",
-   "n": 70,
+   "n": 78,
    "need": 200,
    "best": {
     "cand": "로지스틱 시드 4",
-    "gain": 0.0078,
-    "t": 0.68,
-    "n": 70
+    "gain": 0.0076,
+    "t": 0.74,
+    "n": 78
    },
    "state": "wait"
   },
@@ -138,13 +138,13 @@
    "var": "full",
    "mk": "dog15",
    "champion": "튜닝 LightGBM",
-   "n": 70,
+   "n": 78,
    "need": 200,
    "best": {
     "cand": "LightGBM 시드 3",
-    "gain": 0.0305,
-    "t": 1.84,
-    "n": 70
+    "gain": 0.0193,
+    "t": 1.18,
+    "n": 78
    },
    "state": "wait"
   }
