@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:13:23+09:00",
+ "at": "2026-12-19T04:19:28+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {},
+ "dfo": {
+  "BUF": {
+   "ok": true,
+   "src": "Paul Hamilton",
+   "at": "2026-12-17T16:36:42.717Z",
+   "matched": true,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Last Game (2026-12-14)",
+   "at": "2026-12-15T15:09:34.960Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
