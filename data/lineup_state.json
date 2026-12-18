@@ -9639,7 +9639,7 @@
    "home": "NJD",
    "away": "TOR",
    "start": "2026-12-18T00:30:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-18T09:05:05+09:00",
    "r": {
     "home": {
