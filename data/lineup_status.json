@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:41:29+09:00",
+ "at": "2026-12-19T04:44:32+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "COL": {
+   "ok": true,
+   "src": "Aarif Deen",
+   "at": "2026-12-18T19:43:11.971Z",
+   "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Walt Ruff",
+   "at": "2026-12-17T21:05:14.594Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020565"
+ ]
 }
