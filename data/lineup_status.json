@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T08:37:21+09:00",
+ "at": "2026-12-19T08:40:25+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,34 +12,36 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "NYR": {
+  "BUF": {
    "ok": true,
-   "src": "Vince Mercogliano",
-   "at": "2026-12-18T18:59:59.359Z",
+   "src": "Paul Hamilton",
+   "at": "2026-12-17T16:36:42.717Z",
    "matched": true,
    "bad": []
   },
-  "NSH": {
+  "MTL": {
    "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:36:35.994Z",
+   "src": "Last Game (2026-12-14)",
+   "at": "2026-12-15T15:09:34.960Z",
    "matched": false,
    "bad": []
   },
-  "VGK": {
+  "COL": {
    "ok": true,
-   "src": "Last Game (2026-12-16)",
-   "at": "2026-12-17T15:13:05.157Z",
-   "matched": false,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Andrew Gross",
-   "at": "2026-12-18T19:03:57.773Z",
+   "src": "Aarif Deen",
+   "at": "2026-12-18T19:43:11.971Z",
    "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T21:10:01.093Z",
+   "matched": false,
    "bad": []
   }
  },
- "todo": []
+ "todo": [
+  "2026020561"
+ ]
 }
