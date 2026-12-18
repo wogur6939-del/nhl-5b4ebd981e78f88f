@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:07:28+09:00",
+ "at": "2026-12-19T05:12:21+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,20 +12,22 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "COL": {
+  "MIN": {
    "ok": true,
-   "src": "Aarif Deen",
-   "at": "2026-12-18T19:43:11.971Z",
-   "matched": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:38:15.891Z",
+   "matched": false,
    "bad": []
   },
-  "CAR": {
+  "ANA": {
    "ok": true,
-   "src": "Walt Ruff",
-   "at": "2026-12-17T21:05:14.594Z",
+   "src": "Projected",
+   "at": "2026-12-18T19:55:05.680Z",
    "matched": true,
    "bad": []
   }
  },
- "todo": []
+ "todo": [
+  "2026020564"
+ ]
 }
