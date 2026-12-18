@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:21:42+09:00",
+ "at": "2026-12-19T05:24:46+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "VGK": {
+  "BUF": {
    "ok": true,
-   "src": "Last Game (2026-12-16)",
-   "at": "2026-12-17T15:13:05.157Z",
-   "matched": false,
+   "src": "Paul Hamilton",
+   "at": "2026-12-17T16:36:42.717Z",
+   "matched": true,
    "bad": []
   },
-  "NYI": {
+  "MTL": {
    "ok": true,
-   "src": "Andrew Gross",
-   "at": "2026-12-18T19:03:57.773Z",
-   "matched": true,
+   "src": "Last Game (2026-12-14)",
+   "at": "2026-12-15T15:09:34.960Z",
+   "matched": false,
    "bad": []
   }
  },
