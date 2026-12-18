@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:03:52+09:00",
+ "at": "2026-12-19T05:07:28+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "BUF": {
+  "COL": {
    "ok": true,
-   "src": "Paul Hamilton",
-   "at": "2026-12-17T16:36:42.717Z",
+   "src": "Aarif Deen",
+   "at": "2026-12-18T19:43:11.971Z",
    "matched": true,
    "bad": []
   },
-  "MTL": {
+  "CAR": {
    "ok": true,
-   "src": "Last Game (2026-12-14)",
-   "at": "2026-12-15T15:09:34.960Z",
-   "matched": false,
+   "src": "Walt Ruff",
+   "at": "2026-12-17T21:05:14.594Z",
+   "matched": true,
    "bad": []
   }
  },
