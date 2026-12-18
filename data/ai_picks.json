@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T09:02:12+09:00",
+ "generated_at": "2026-12-18T09:05:21+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1332,18 +1332,18 @@
   "2026020553": {
    "gid": "2026020553",
    "match": "TOR @ NJD",
-   "mk": "t35",
+   "mk": "two",
    "key": "home",
-   "label": "NJD 3.5 초과",
-   "p": 0.546,
-   "pct": 0.9625,
-   "top": true,
+   "label": "NJD 승",
+   "p": 0.5829,
+   "pct": 0.4335,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-18",
    "start": "2026-12-18T09:30:00+09:00",
    "status": "open",
-   "odds": 1.76
+   "odds": 1.48
   },
   "2026020557": {
    "gid": "2026020557",
