@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T19:18:23+09:00",
+ "generated_at": "2026-12-18T22:09:22+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1391,18 +1391,18 @@
   "2026020560": {
    "gid": "2026020560",
    "match": "CHI @ OTT",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "OTT 정규승",
-   "p": 0.6751,
-   "pct": 0.9558,
+   "label": "OTT 승",
+   "p": 0.768,
+   "pct": 0.9387,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-19",
    "start": "2026-12-19T03:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.28
   },
   "2026020561": {
    "gid": "2026020561",
