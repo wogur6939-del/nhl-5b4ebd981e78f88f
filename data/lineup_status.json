@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T08:33:56+09:00",
+ "at": "2026-12-19T08:37:21+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,9 +11,35 @@
   "n": 93,
   "mean_overlap": 17.817
  },
- "dfo": {},
- "todo": [
-  "2026020562",
-  "2026020563"
- ]
+ "dfo": {
+  "NYR": {
+   "ok": true,
+   "src": "Vince Mercogliano",
+   "at": "2026-12-18T18:59:59.359Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:36:35.994Z",
+   "matched": false,
+   "bad": []
+  },
+  "VGK": {
+   "ok": true,
+   "src": "Last Game (2026-12-16)",
+   "at": "2026-12-17T15:13:05.157Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Andrew Gross",
+   "at": "2026-12-18T19:03:57.773Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": []
 }
