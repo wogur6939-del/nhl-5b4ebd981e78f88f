@@ -8963,7 +8963,7 @@
    "home": "TBL",
    "away": "CGY",
    "start": "2026-12-18T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-18T08:58:50+09:00",
    "r": {
     "home": {
@@ -9132,7 +9132,7 @@
    "home": "PIT",
    "away": "LAK",
    "start": "2026-12-18T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-18T08:33:38+09:00",
    "r": {
     "home": {
