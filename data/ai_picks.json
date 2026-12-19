@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-20T08:44:23+09:00",
+ "generated_at": "2026-12-20T08:59:52+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1637,18 +1637,18 @@
   "2026020573": {
    "gid": "2026020573",
    "match": "MTL @ MIN",
-   "mk": "dog",
-   "key": "dog",
-   "label": "MTL +1.5",
-   "p": 0.657,
-   "pct": 0.698,
+   "mk": "two",
+   "key": "home",
+   "label": "MIN 승",
+   "p": 0.6523,
+   "pct": 0.6744,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-20",
    "start": "2026-12-20T09:00:00+09:00",
    "status": "open",
-   "odds": 1.49
+   "odds": 1.66
   },
   "2026020574": {
    "gid": "2026020574",
