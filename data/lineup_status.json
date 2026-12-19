@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T04:58:48+09:00",
+ "at": "2026-12-20T05:01:51+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,20 @@
   "mean_overlap": 17.822
  },
  "dfo": {
-  "EDM": {
+  "VAN": {
    "ok": true,
-   "src": "DFO Projections",
-   "at": "2026-12-18T18:30:31.134Z",
-   "matched": true,
-   "bad": []
-  },
-  "UTA": {
-   "ok": true,
-   "src": "Last Game (2026-12-17)",
-   "at": "2026-12-18T21:11:39.151Z",
+   "src": "Jeff Paterson",
+   "at": "2026-12-19T12:58:24.958Z",
    "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Sheng Peng",
+   "at": "2026-12-19T12:58:50.398Z",
+   "matched": true,
    "bad": []
   }
  },
