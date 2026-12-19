@@ -61826,5 +61826,31 @@
   "ga": 2,
   "winner": "MIN",
   "end": "REG"
+ },
+ {
+  "id": 2026020565,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-18",
+  "ny_day": "2026-12-18",
+  "home": "COL",
+  "away": "CAR",
+  "gf": 3,
+  "ga": 3,
+  "winner": "CAR",
+  "end": "OT"
+ },
+ {
+  "id": 2026020566,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-18",
+  "ny_day": "2026-12-18",
+  "home": "VGK",
+  "away": "NYI",
+  "gf": 2,
+  "ga": 2,
+  "winner": "NYI",
+  "end": "OT"
  }
 ]
