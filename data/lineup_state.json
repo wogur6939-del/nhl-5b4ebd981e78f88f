@@ -8963,7 +8963,7 @@
    "home": "BUF",
    "away": "MTL",
    "start": "2026-12-19T00:30:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-19T09:06:05+09:00",
    "r": {
     "home": {
