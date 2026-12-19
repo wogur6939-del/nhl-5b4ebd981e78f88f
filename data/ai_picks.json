@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-20T08:34:15+09:00",
+ "generated_at": "2026-12-20T08:41:12+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1589,18 +1589,18 @@
   "2026020570": {
    "gid": "2026020570",
    "match": "TBL @ TOR",
-   "mk": "three",
+   "mk": "two",
    "key": "away",
-   "label": "TBL 정규승",
-   "p": 0.5515,
-   "pct": 0.7728,
+   "label": "TBL 승",
+   "p": 0.6639,
+   "pct": 0.7229,
    "top": false,
    "basis": "percentile",
    "variant": "full",
    "kd": "2026-12-20",
    "start": "2026-12-20T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.67
   },
   "2026020571": {
    "gid": "2026020571",
@@ -1653,18 +1653,18 @@
   "2026020574": {
    "gid": "2026020574",
    "match": "DAL @ WPG",
-   "mk": "two",
+   "mk": "three",
    "key": "away",
-   "label": "DAL 승",
-   "p": 0.6152,
-   "pct": 0.6108,
+   "label": "DAL 정규승",
+   "p": 0.499,
+   "pct": 0.6042,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-20",
    "start": "2026-12-20T09:00:00+09:00",
    "status": "open",
-   "odds": 1.7
+   "odds": null
   },
   "2026020575": {
    "gid": "2026020575",
