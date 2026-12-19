@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:43:57+09:00",
+ "generated_at": "2026-12-20T04:23:51+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -14,15 +14,15 @@
     "abbrev": "NJD",
     "score": 4
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:08",
-    "secondsRemaining": 128,
+    "timeRemaining": "09:56",
+    "secondsRemaining": 596,
     "running": true,
     "inIntermission": false
    },
@@ -35,22 +35,22 @@
    "startTimeUTC": "2026-12-19T18:00:00Z",
    "awayTeam": {
     "abbrev": "CGY",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "FLA",
     "score": 3
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:34",
-    "secondsRemaining": 34,
-    "running": true,
+    "timeRemaining": "07:44",
+    "secondsRemaining": 464,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
