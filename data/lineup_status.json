@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T10:26:14+09:00",
+ "at": "2026-12-19T10:29:18+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.817
  },
  "dfo": {
-  "VGK": {
+  "COL": {
    "ok": true,
-   "src": "Last Game (2026-12-16)",
-   "at": "2026-12-17T15:13:05.157Z",
-   "matched": false,
+   "src": "Aarif Deen",
+   "at": "2026-12-18T19:43:11.971Z",
+   "matched": true,
    "bad": []
   },
-  "NYI": {
+  "CAR": {
    "ok": true,
-   "src": "Andrew Gross",
-   "at": "2026-12-18T19:03:57.773Z",
-   "matched": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T21:10:01.093Z",
+   "matched": false,
    "bad": []
   }
  },
