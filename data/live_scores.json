@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:06:34+09:00",
+ "generated_at": "2026-12-19T09:09:31+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "19:09",
+    "secondsRemaining": 1149,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -77,16 +77,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "19:36",
+    "secondsRemaining": 1176,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020563,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T00:00:00Z",
    "awayTeam": {
@@ -97,9 +97,18 @@
     "abbrev": "PIT",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:51",
+    "secondsRemaining": 1131,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
