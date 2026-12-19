@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:07:29+09:00",
+ "generated_at": "2026-12-19T12:07:57+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -138,8 +138,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:20",
-    "secondsRemaining": 140,
+    "timeRemaining": "02:06",
+    "secondsRemaining": 126,
     "running": true,
     "inIntermission": false
    },
@@ -165,9 +165,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:04",
-    "secondsRemaining": 1024,
-    "running": false,
+    "timeRemaining": "16:54",
+    "secondsRemaining": 1014,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -192,8 +192,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:20",
-    "secondsRemaining": 140,
+    "timeRemaining": "02:04",
+    "secondsRemaining": 124,
     "running": false,
     "inIntermission": true
    },
