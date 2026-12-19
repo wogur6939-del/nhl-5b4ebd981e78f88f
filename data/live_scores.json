@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:38:55+09:00",
+ "generated_at": "2026-12-20T08:09:19+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -61,28 +61,28 @@
   },
   {
    "id": 2026020569,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T20:30:00Z",
    "awayTeam": {
     "abbrev": "UTA",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "EDM",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:57",
-    "secondsRemaining": 57,
+    "timeRemaining": "00:35",
+    "secondsRemaining": 35,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
