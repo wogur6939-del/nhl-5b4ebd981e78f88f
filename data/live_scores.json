@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:39:29+09:00",
+ "generated_at": "2026-12-19T11:40:03+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:01",
-    "secondsRemaining": 181,
+    "timeRemaining": "02:50",
+    "secondsRemaining": 170,
     "running": false,
     "inIntermission": false
    },
@@ -99,15 +99,15 @@
     "abbrev": "PIT",
     "score": 4
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:00",
-    "secondsRemaining": 0,
+    "timeRemaining": "05:00",
+    "secondsRemaining": 300,
     "running": false,
     "inIntermission": false
    },
@@ -133,9 +133,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:44",
-    "secondsRemaining": 944,
-    "running": false,
+    "timeRemaining": "15:26",
+    "secondsRemaining": 926,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -160,9 +160,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:29",
-    "secondsRemaining": 149,
-    "running": false,
+    "timeRemaining": "02:04",
+    "secondsRemaining": 124,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -187,8 +187,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:09",
-    "secondsRemaining": 429,
+    "timeRemaining": "06:23",
+    "secondsRemaining": 383,
     "running": true,
     "inIntermission": false
    },
