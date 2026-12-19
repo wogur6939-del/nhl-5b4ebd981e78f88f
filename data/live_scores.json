@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:44:39+09:00",
+ "generated_at": "2026-12-19T14:03:38+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -179,30 +179,33 @@
   },
   {
    "id": 2026020565,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T02:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "COL",
-    "score": 2
+    "score": 3
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:30",
-    "secondsRemaining": 150,
-    "running": true,
+    "timeRemaining": "00:14",
+    "secondsRemaining": 14,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020566,
@@ -215,19 +218,19 @@
    },
    "homeTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:43",
-    "secondsRemaining": 823,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "18:12",
+    "secondsRemaining": 1092,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   }
