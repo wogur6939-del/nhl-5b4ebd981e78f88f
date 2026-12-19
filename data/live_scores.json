@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T04:23:51+09:00",
+ "generated_at": "2026-12-20T04:43:49+09:00",
  "games": [
   {
    "id": 2026020567,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T17:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 4
+    "score": 5
    },
    "period": 3,
    "periodDescriptor": {
@@ -21,12 +21,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:56",
-    "secondsRemaining": 596,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020568,
@@ -39,7 +41,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 3
+    "score": 4
    },
    "period": 2,
    "periodDescriptor": {
@@ -48,10 +50,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:44",
-    "secondsRemaining": 464,
+    "timeRemaining": "15:43",
+    "secondsRemaining": 943,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:49:38+09:00",
- "n_games": 566,
+ "generated_at": "2026-12-20T04:43:49+09:00",
+ "n_games": 567,
  "teams": [
   {
    "team": "CAR",
@@ -20,6 +20,23 @@
    "drank": 1
   },
   {
+   "team": "NJD",
+   "div": "Metropolitan",
+   "gp": 36,
+   "w": 27,
+   "l": 9,
+   "otl": 0,
+   "row": 25,
+   "gf": 148,
+   "ga": 100,
+   "pts": 54,
+   "pct": 0.75,
+   "gd": 48,
+   "form": "WWWLWW",
+   "rank": 2,
+   "drank": 2
+  },
+  {
    "team": "MIN",
    "div": "Central",
    "gp": 37,
@@ -33,7 +50,7 @@
    "pct": 0.7297,
    "gd": 35,
    "form": "WLLWWW",
-   "rank": 2,
+   "rank": 3,
    "drank": 1
   },
   {
@@ -50,25 +67,8 @@
    "pct": 0.7297,
    "gd": 34,
    "form": "WWWWLW",
-   "rank": 3,
-   "drank": 1
-  },
-  {
-   "team": "NJD",
-   "div": "Metropolitan",
-   "gp": 35,
-   "w": 26,
-   "l": 9,
-   "otl": 0,
-   "row": 24,
-   "gf": 143,
-   "ga": 98,
-   "pts": 52,
-   "pct": 0.7429,
-   "gd": 45,
-   "form": "WWWWLW",
    "rank": 4,
-   "drank": 2
+   "drank": 1
   },
   {
    "team": "OTT",
@@ -243,17 +243,17 @@
   {
    "team": "BOS",
    "div": "Atlantic",
-   "gp": 34,
+   "gp": 35,
    "w": 19,
-   "l": 14,
+   "l": 15,
    "otl": 1,
    "row": 18,
-   "gf": 118,
-   "ga": 105,
+   "gf": 120,
+   "ga": 110,
    "pts": 39,
-   "pct": 0.5735,
-   "gd": 13,
-   "form": "LWLLWL",
+   "pct": 0.5571,
+   "gd": 10,
+   "form": "WLLWLL",
    "rank": 15,
    "drank": 5
   },
