@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:00:13+09:00",
+ "generated_at": "2026-12-20T06:37:00+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020568,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T18:00:00Z",
    "awayTeam": {
@@ -79,10 +79,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:35",
-    "secondsRemaining": 695,
+    "timeRemaining": "01:30",
+    "secondsRemaining": 90,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
