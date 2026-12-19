@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T20:24:05+09:00",
+ "at": "2026-12-19T20:27:07+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.822
  },
  "dfo": {
-  "FLA": {
+  "NJD": {
    "ok": true,
-   "src": "Last Game (2026-12-15)",
-   "at": "2026-12-16T16:16:19.502Z",
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T16:33:39.953Z",
    "matched": false,
    "bad": []
   },
-  "CGY": {
+  "BOS": {
    "ok": true,
-   "src": "Last Game (2026-12-17)",
-   "at": "2026-12-18T16:30:51.234Z",
-   "matched": false,
+   "src": "Jack Studley",
+   "at": "2026-12-18T19:03:28.266Z",
+   "matched": true,
    "bad": []
   }
  },
