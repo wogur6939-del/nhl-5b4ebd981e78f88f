@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:39:35+09:00",
+ "generated_at": "2026-12-19T10:56:53+09:00",
  "games": [
   {
    "id": 2026020560,
@@ -50,10 +50,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:37",
-    "secondsRemaining": 37,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "00:18",
+    "secondsRemaining": 18,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -77,10 +77,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:28",
-    "secondsRemaining": 88,
+    "timeRemaining": "01:45",
+    "secondsRemaining": 105,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -95,7 +95,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 2
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -104,10 +104,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:24",
-    "secondsRemaining": 84,
+    "timeRemaining": "03:12",
+    "secondsRemaining": 192,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -131,9 +131,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:36",
-    "secondsRemaining": 936,
-    "running": false,
+    "timeRemaining": "08:03",
+    "secondsRemaining": 483,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -145,7 +145,7 @@
    "startTimeUTC": "2026-12-19T01:00:00Z",
    "awayTeam": {
     "abbrev": "ANA",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -158,10 +158,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:24",
-    "secondsRemaining": 204,
+    "timeRemaining": "06:05",
+    "secondsRemaining": 365,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
