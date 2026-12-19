@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T05:20:24+09:00",
+ "at": "2026-12-20T05:23:54+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,17 +12,19 @@
   "mean_overlap": 17.822
  },
  "dfo": {
-  "EDM": {
+  "VAN": {
    "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-19T20:07:24.753Z",
-   "matched": true,
-   "bad": []
+   "src": "Jeff Paterson",
+   "at": "2026-12-19T12:58:24.958Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
   },
-  "UTA": {
+  "SJS": {
    "ok": true,
-   "src": "Utah Mammoth",
-   "at": "2026-12-19T20:13:54.209Z",
+   "src": "Sheng Peng",
+   "at": "2026-12-19T12:58:50.398Z",
    "matched": true,
    "bad": []
   }
