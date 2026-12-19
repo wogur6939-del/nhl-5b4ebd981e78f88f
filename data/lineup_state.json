@@ -9808,7 +9808,7 @@
    "home": "FLA",
    "away": "CGY",
    "start": "2026-12-19T18:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-20T02:53:02+09:00",
    "r": {
     "home": {
