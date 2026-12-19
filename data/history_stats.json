@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T05:39:44+09:00",
+ "generated_at": "2026-12-20T08:18:57+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 93,
-   "hit_model": 0.7111111111111111
+   "n_games": 94,
+   "hit_model": 0.7132352941176471
   },
   "games": [
    {
@@ -3513,6 +3513,40 @@
     "end": "REG",
     "start_kst": "2026-12-20T03:00:00+09:00",
     "dog": "CGY"
+   },
+   {
+    "id": "2026020569",
+    "date": "2026-12-19",
+    "match": "UTA @ EDM",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "UTA +1.5",
+      "p": null,
+      "odds": 1.4,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "EDM",
+    "away": "UTA",
+    "hs": 3,
+    "as": 2,
+    "end": "OT",
+    "start_kst": "2026-12-20T05:30:00+09:00",
+    "dog": "UTA"
    }
   ]
  }

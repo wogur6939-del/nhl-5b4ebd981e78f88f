@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:09:19+09:00",
+ "generated_at": "2026-12-20T08:18:57+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020569,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-19T20:30:00Z",
    "awayTeam": {
@@ -70,21 +70,24 @@
    },
    "homeTeam": {
     "abbrev": "EDM",
-    "score": 2
+    "score": 3
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:35",
-    "secondsRemaining": 35,
+    "timeRemaining": "04:13",
+    "secondsRemaining": 253,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020570,
