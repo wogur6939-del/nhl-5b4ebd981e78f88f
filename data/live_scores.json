@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:07:31+09:00",
+ "generated_at": "2026-12-20T07:38:55+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -70,7 +70,7 @@
    },
    "homeTeam": {
     "abbrev": "EDM",
-    "score": 1
+    "score": 2
    },
    "period": 2,
    "periodDescriptor": {
@@ -79,10 +79,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:30",
-    "secondsRemaining": 390,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "00:57",
+    "secondsRemaining": 57,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
