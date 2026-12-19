@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T08:40:50+09:00",
+ "at": "2026-12-20T08:44:00+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,9 +11,55 @@
   "n": 101,
   "mean_overlap": 17.822
  },
- "dfo": {},
+ "dfo": {
+  "WSH": {
+   "ok": true,
+   "src": "Sammi Silber",
+   "at": "2026-12-19T23:38:07.650Z",
+   "matched": true,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "Chris Pinkert",
+   "at": "2026-12-19T22:50:07.252Z",
+   "matched": true,
+   "bad": []
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-19T23:24:54.685Z",
+   "matched": true,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Last Game (2026-12-18)",
+   "at": "2026-12-19T16:11:53.890Z",
+   "matched": false,
+   "bad": []
+  },
+  "VAN": {
+   "ok": true,
+   "src": "Jeff Paterson",
+   "at": "2026-12-19T12:58:24.958Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Sheng Peng",
+   "at": "2026-12-19T12:58:50.398Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": [
   "2026020570",
-  "2026020574"
+  "2026020571",
+  "2026020573"
  ]
 }
