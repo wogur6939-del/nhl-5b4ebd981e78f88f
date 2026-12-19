@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T22:16:47+09:00",
+ "at": "2026-12-19T22:31:53+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,35 @@
   "n": 101,
   "mean_overlap": 17.822
  },
- "dfo": {},
+ "dfo": {
+  "FLA": {
+   "ok": true,
+   "src": "Last Game (2026-12-15)",
+   "at": "2026-12-16T16:16:19.502Z",
+   "matched": false,
+   "bad": []
+  },
+  "CGY": {
+   "ok": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T16:30:51.234Z",
+   "matched": false,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "DFO Projections",
+   "at": "2026-12-18T18:30:31.134Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Last Game (2026-12-17)",
+   "at": "2026-12-18T21:11:39.151Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
