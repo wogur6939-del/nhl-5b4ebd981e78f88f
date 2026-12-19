@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-20T04:43:49+09:00",
+ "generated_at": "2026-12-20T05:21:03+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1570,18 +1570,18 @@
   "2026020569": {
    "gid": "2026020569",
    "match": "UTA @ EDM",
-   "mk": "dog",
-   "key": "dog",
-   "label": "UTA +1.5",
-   "p": 0.6716,
-   "pct": 0.8077,
-   "top": true,
+   "mk": "three",
+   "key": "home",
+   "label": "EDM 정규승",
+   "p": 0.4739,
+   "pct": 0.4968,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-20",
    "start": "2026-12-20T05:30:00+09:00",
    "status": "open",
-   "odds": 1.4
+   "odds": null
   },
   "2026020570": {
    "gid": "2026020570",
