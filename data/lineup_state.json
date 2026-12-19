@@ -8625,7 +8625,7 @@
    "home": "PHI",
    "away": "DET",
    "start": "2026-12-19T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-19T08:53:23+09:00",
    "r": {
     "home": {
@@ -9470,7 +9470,7 @@
    "home": "VGK",
    "away": "NYI",
    "start": "2026-12-19T03:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-19T11:39:42+09:00",
    "r": {
     "home": {
