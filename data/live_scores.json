@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:18:57+09:00",
+ "generated_at": "2026-12-20T08:34:15+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020570,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -109,7 +109,7 @@
   },
   {
    "id": 2026020571,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -127,7 +127,7 @@
   },
   {
    "id": 2026020572,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -145,7 +145,7 @@
   },
   {
    "id": 2026020573,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -163,7 +163,7 @@
   },
   {
    "id": 2026020574,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
