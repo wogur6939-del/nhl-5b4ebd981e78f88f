@@ -8456,7 +8456,7 @@
    "home": "NYR",
    "away": "NSH",
    "start": "2026-12-19T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-19T08:56:49+09:00",
    "r": {
     "home": {
@@ -8625,7 +8625,7 @@
    "home": "PHI",
    "away": "DET",
    "start": "2026-12-19T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-19T08:53:23+09:00",
    "r": {
     "home": {
