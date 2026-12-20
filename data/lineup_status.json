@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T02:02:47+09:00",
+ "at": "2026-12-21T02:05:49+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,46 +12,32 @@
   "mean_overlap": 17.829
  },
  "dfo": {
-  "NJD": {
+  "BOS": {
    "ok": true,
-   "src": "New Jersey Devils",
-   "at": "2026-12-19T16:58:22.429Z",
+   "src": "Jack Studley",
+   "at": "2026-12-18T19:03:28.266Z",
    "matched": true,
    "bad": []
   },
-  "NSH": {
+  "PHI": {
    "ok": true,
    "src": "Last Game (2026-12-18)",
-   "at": "2026-12-19T16:17:08.016Z",
+   "at": "2026-12-19T16:20:54.898Z",
    "matched": false,
    "bad": []
   },
-  "NYI": {
+  "BUF": {
    "ok": true,
-   "src": "Last Game (2026-12-18)",
-   "at": "2026-12-19T16:28:54.629Z",
-   "matched": false,
-   "bad": []
-  },
-  "NYR": {
-   "ok": true,
-   "src": "Andrew Crane",
-   "at": "2026-12-19T18:17:34.080Z",
+   "src": "Rachel Lenzi",
+   "at": "2026-12-20T15:13:59.935Z",
    "matched": true,
    "bad": []
   },
-  "EDM": {
+  "LAK": {
    "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-19T20:07:24.753Z",
+   "src": "Zach Dooley",
+   "at": "2026-12-19T23:39:52.837Z",
    "matched": true,
-   "bad": []
-  },
-  "ANA": {
-   "ok": true,
-   "src": "Last Game (2026-12-18)",
-   "at": "2026-12-19T16:25:18.853Z",
-   "matched": false,
    "bad": []
   }
  },
