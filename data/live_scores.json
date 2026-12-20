@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:35:35+09:00",
+ "generated_at": "2026-12-21T08:38:46+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -70,7 +70,7 @@
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 1
+    "score": 2
    },
    "period": 2,
    "periodDescriptor": {
@@ -79,8 +79,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:35",
-    "secondsRemaining": 215,
+    "timeRemaining": "01:34",
+    "secondsRemaining": 94,
     "running": true,
     "inIntermission": false
    },
@@ -106,9 +106,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:38",
-    "secondsRemaining": 338,
-    "running": false,
+    "timeRemaining": "03:47",
+    "secondsRemaining": 227,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -133,9 +133,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:57",
-    "secondsRemaining": 357,
-    "running": true,
+    "timeRemaining": "04:19",
+    "secondsRemaining": 259,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null

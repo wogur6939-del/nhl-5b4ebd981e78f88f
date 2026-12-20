@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-21T08:35:35+09:00",
+ "generated_at": "2026-12-21T08:38:46+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1787,8 +1787,8 @@
    "mk": "dog",
    "key": "dog",
    "label": "NSH +1.5",
-   "p": 0.6704,
-   "pct": 0.6527,
+   "p": 0.6751,
+   "pct": 0.6762,
    "top": false,
    "basis": "percentile",
    "variant": "full",
