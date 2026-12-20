@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:51:48+09:00",
+ "generated_at": "2026-12-20T12:07:19+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -120,7 +120,7 @@
   },
   {
    "id": 2026020571,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -149,7 +149,7 @@
   },
   {
    "id": 2026020572,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -158,12 +158,12 @@
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 5
+    "score": 6
    },
-   "period": 3,
+   "period": 5,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 5,
+    "periodType": "SO",
     "maxRegulationPeriods": 3
    },
    "clock": {
@@ -172,7 +172,9 @@
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   }
   },
   {
    "id": 2026020573,
@@ -235,7 +237,7 @@
   },
   {
    "id": 2026020575,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T03:00:00Z",
    "awayTeam": {
@@ -246,9 +248,18 @@
     "abbrev": "VAN",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
