@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:21:36+09:00",
+ "generated_at": "2026-12-20T09:58:30+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -96,7 +96,7 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "TBL",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "TOR",
@@ -109,10 +109,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:29",
-    "secondsRemaining": 929,
+    "timeRemaining": "12:12",
+    "secondsRemaining": 732,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -136,10 +136,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:23",
-    "secondsRemaining": 863,
+    "timeRemaining": "05:51",
+    "secondsRemaining": 351,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -150,11 +150,11 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -163,10 +163,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:34",
-    "secondsRemaining": 754,
+    "timeRemaining": "07:45",
+    "secondsRemaining": 465,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -177,7 +177,7 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -190,10 +190,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:24",
-    "secondsRemaining": 984,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "08:59",
+    "secondsRemaining": 539,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -204,11 +204,11 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "WPG",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -217,10 +217,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:52",
-    "secondsRemaining": 1012,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "11:37",
+    "secondsRemaining": 697,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
