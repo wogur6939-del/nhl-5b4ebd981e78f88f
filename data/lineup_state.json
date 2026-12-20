@@ -9639,7 +9639,7 @@
    "home": "WSH",
    "away": "STL",
    "start": "2026-12-20T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-20T08:59:29+09:00",
    "r": {
     "home": {
@@ -9808,7 +9808,7 @@
    "home": "CBJ",
    "away": "LAK",
    "start": "2026-12-20T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-20T08:37:22+09:00",
    "r": {
     "home": {
