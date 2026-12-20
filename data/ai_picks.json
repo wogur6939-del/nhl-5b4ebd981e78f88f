@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-21T06:50:19+09:00",
+ "generated_at": "2026-12-21T06:53:28+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1736,8 +1736,8 @@
    "mk": "dog",
    "key": "dog",
    "label": "DET +1.5",
-   "p": 0.6555,
-   "pct": 0.6028,
+   "p": 0.6601,
+   "pct": 0.6256,
    "top": false,
    "basis": "percentile",
    "variant": "full",
@@ -1749,18 +1749,18 @@
   "2026020580": {
    "gid": "2026020580",
    "match": "DAL @ WPG",
-   "mk": "t25",
-   "key": "away",
-   "label": "DAL 2.5 초과",
-   "p": 0.6459,
-   "pct": 0.7124,
+   "mk": "dog",
+   "key": "dog",
+   "label": "WPG +1.5",
+   "p": 0.688,
+   "pct": 0.7395,
    "top": false,
    "basis": "percentile",
    "variant": "full",
    "kd": "2026-12-21",
    "start": "2026-12-21T07:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.41
   },
   "2026020579": {
    "gid": "2026020579",
