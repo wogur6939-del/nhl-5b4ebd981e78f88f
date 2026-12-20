@@ -9470,7 +9470,7 @@
    "home": "TOR",
    "away": "TBL",
    "start": "2026-12-20T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-20T08:44:00+09:00",
    "r": {
     "home": {
@@ -9639,7 +9639,7 @@
    "home": "WSH",
    "away": "STL",
    "start": "2026-12-20T00:00:00Z",
-   "state": "OVER",
+   "state": "FINAL",
    "at": "2026-12-20T08:59:29+09:00",
    "r": {
     "home": {
@@ -10146,7 +10146,7 @@
    "home": "WPG",
    "away": "DAL",
    "start": "2026-12-20T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-20T09:05:50+09:00",
    "r": {
     "home": {
