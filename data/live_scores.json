@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:08:55+09:00",
+ "generated_at": "2026-12-20T14:44:20+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -237,7 +237,7 @@
   },
   {
    "id": 2026020575,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T03:00:00Z",
    "awayTeam": {
@@ -255,9 +255,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:04",
-    "secondsRemaining": 1144,
-    "running": true,
+    "timeRemaining": "02:09",
+    "secondsRemaining": 129,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
