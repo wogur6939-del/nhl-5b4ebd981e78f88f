@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:38:46+09:00",
+ "generated_at": "2026-12-21T08:44:46+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -79,10 +79,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:34",
-    "secondsRemaining": 94,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "13:11",
+    "secondsRemaining": 791,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -97,7 +97,7 @@
    },
    "homeTeam": {
     "abbrev": "WPG",
-    "score": 0
+    "score": 1
    },
    "period": 2,
    "periodDescriptor": {
@@ -106,10 +106,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:47",
-    "secondsRemaining": 227,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "16:24",
+    "secondsRemaining": 984,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -133,8 +133,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:19",
-    "secondsRemaining": 259,
+    "timeRemaining": "01:30",
+    "secondsRemaining": 90,
     "running": false,
     "inIntermission": false
    },
