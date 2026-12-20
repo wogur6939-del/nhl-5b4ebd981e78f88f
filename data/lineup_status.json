@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T01:08:02+09:00",
+ "at": "2026-12-21T01:23:09+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,35 @@
   "n": 111,
   "mean_overlap": 17.829
  },
- "dfo": {},
+ "dfo": {
+  "BOS": {
+   "ok": true,
+   "src": "Jack Studley",
+   "at": "2026-12-18T19:03:28.266Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Last Game (2026-12-18)",
+   "at": "2026-12-19T16:20:54.898Z",
+   "matched": false,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Rachel Lenzi",
+   "at": "2026-12-20T15:13:59.935Z",
+   "matched": true,
+   "bad": []
+  },
+  "LAK": {
+   "ok": true,
+   "src": "Zach Dooley",
+   "at": "2026-12-19T23:39:52.837Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
