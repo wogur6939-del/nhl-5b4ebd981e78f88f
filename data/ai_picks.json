@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-21T06:37:25+09:00",
+ "generated_at": "2026-12-21T06:50:19+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1749,14 +1749,14 @@
   "2026020580": {
    "gid": "2026020580",
    "match": "DAL @ WPG",
-   "mk": "three",
+   "mk": "t25",
    "key": "away",
-   "label": "DAL 정규승",
-   "p": 0.4863,
-   "pct": 0.4603,
+   "label": "DAL 2.5 초과",
+   "p": 0.6459,
+   "pct": 0.7124,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-21",
    "start": "2026-12-21T07:00:00+09:00",
    "status": "open",
