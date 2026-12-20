@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:08:21+09:00",
+ "generated_at": "2026-12-20T12:48:57+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020570,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -149,7 +149,7 @@
   },
   {
    "id": 2026020572,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -178,7 +178,7 @@
   },
   {
    "id": 2026020573,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -208,7 +208,7 @@
   },
   {
    "id": 2026020574,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -242,7 +242,7 @@
    "startTimeUTC": "2026-12-20T03:00:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "VAN",
@@ -255,9 +255,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "02:26",
+    "secondsRemaining": 146,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
