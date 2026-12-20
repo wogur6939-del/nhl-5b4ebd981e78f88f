@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T11:39:14+09:00",
+ "generated_at": "2026-12-20T11:48:39+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 95,
-   "hit_model": 0.6928571428571428
+   "n_games": 97,
+   "hit_model": 0.6901408450704225
   },
   "games": [
    {
@@ -3607,6 +3607,74 @@
     "end": "REG",
     "start_kst": "2026-12-20T09:00:00+09:00",
     "dog": "STL"
+   },
+   {
+    "id": "2026020573",
+    "date": "2026-12-19",
+    "match": "MTL @ MIN",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "MIN 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "MIN",
+    "away": "MTL",
+    "hs": 3,
+    "as": 4,
+    "end": "OT",
+    "start_kst": "2026-12-20T09:00:00+09:00",
+    "dog": "MTL"
+   },
+   {
+    "id": "2026020574",
+    "date": "2026-12-19",
+    "match": "DAL @ WPG",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "DAL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "WPG",
+    "away": "DAL",
+    "hs": 4,
+    "as": 2,
+    "end": "REG",
+    "start_kst": "2026-12-20T09:00:00+09:00",
+    "dog": "WPG"
    }
   ]
  }
