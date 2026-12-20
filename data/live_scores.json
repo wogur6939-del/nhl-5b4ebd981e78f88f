@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:48:57+09:00",
+ "generated_at": "2026-12-20T13:26:49+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -246,18 +246,18 @@
    },
    "homeTeam": {
     "abbrev": "VAN",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:26",
-    "secondsRemaining": 146,
-    "running": true,
+    "timeRemaining": "10:34",
+    "secondsRemaining": 634,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
