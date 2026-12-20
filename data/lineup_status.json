@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T01:04:59+09:00",
+ "at": "2026-12-21T01:08:02+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,37 +11,6 @@
   "n": 111,
   "mean_overlap": 17.829
  },
- "dfo": {
-  "DET": {
-   "ok": true,
-   "src": "Last Game (2026-12-18)",
-   "at": "2026-12-19T16:19:44.079Z",
-   "matched": false,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Gabby Shirley",
-   "at": "2026-12-19T23:43:24.093Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Connor Hrabchak",
-   "at": "2026-12-19T23:47:36.018Z",
-   "matched": false,
-   "bad": [
-    "Brayden Yager"
-   ]
-  },
-  "DAL": {
-   "ok": true,
-   "src": "Mike Heika",
-   "at": "2026-12-19T23:46:58.586Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
