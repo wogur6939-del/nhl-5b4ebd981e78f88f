@@ -61878,5 +61878,83 @@
   "ga": 1,
   "winner": "FLA",
   "end": "REG"
+ },
+ {
+  "id": 2026020569,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "EDM",
+  "away": "UTA",
+  "gf": 2,
+  "ga": 2,
+  "winner": "EDM",
+  "end": "OT"
+ },
+ {
+  "id": 2026020570,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "TOR",
+  "away": "TBL",
+  "gf": 1,
+  "ga": 5,
+  "winner": "TBL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020571,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "WSH",
+  "away": "STL",
+  "gf": 2,
+  "ga": 5,
+  "winner": "STL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020572,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "CBJ",
+  "away": "LAK",
+  "gf": 5,
+  "ga": 5,
+  "winner": "CBJ",
+  "end": "SO"
+ },
+ {
+  "id": 2026020573,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "MIN",
+  "away": "MTL",
+  "gf": 3,
+  "ga": 3,
+  "winner": "MTL",
+  "end": "OT"
+ },
+ {
+  "id": 2026020574,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-19",
+  "ny_day": "2026-12-19",
+  "home": "WPG",
+  "away": "DAL",
+  "gf": 4,
+  "ga": 2,
+  "winner": "WPG",
+  "end": "REG"
  }
 ]
