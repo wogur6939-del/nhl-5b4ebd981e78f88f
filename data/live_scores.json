@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:26:49+09:00",
+ "generated_at": "2026-12-20T14:08:55+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -242,22 +242,22 @@
    "startTimeUTC": "2026-12-20T03:00:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "VAN",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:34",
-    "secondsRemaining": 634,
-    "running": false,
+    "timeRemaining": "19:04",
+    "secondsRemaining": 1144,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
