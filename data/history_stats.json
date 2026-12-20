@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T00:54:53+09:00",
+ "generated_at": "2026-12-21T05:39:01+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 101,
-   "hit_model": 0.6959459459459459
+   "n_games": 102,
+   "hit_model": 0.697986577181208
   },
   "games": [
    {
@@ -3827,6 +3827,40 @@
     "end": "REG",
     "start_kst": "2026-12-20T22:00:00+09:00",
     "dog": "CHI"
+   },
+   {
+    "id": "2026020576",
+    "date": "2026-12-20",
+    "match": "PHI @ BOS",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "PHI +1.5",
+      "p": null,
+      "odds": 1.36,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "BOS",
+    "away": "PHI",
+    "hs": 1,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-21T03:00:00+09:00",
+    "dog": "PHI"
    }
   ]
  }
