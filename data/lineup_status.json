@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T06:30:48+09:00",
+ "at": "2026-12-21T06:36:52+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 111,
   "mean_overlap": 17.829
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "COL": {
+   "ok": true,
+   "src": "Colleen Flynn",
+   "at": "2026-12-20T14:12:51.546Z",
+   "matched": true,
+   "bad": []
+  },
+  "SEA": {
+   "ok": true,
+   "src": "Last Game (2026-12-18)",
+   "at": "2026-12-19T16:22:20.829Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020578"
+ ]
 }
