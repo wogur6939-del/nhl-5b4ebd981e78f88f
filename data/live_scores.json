@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:22:23+09:00",
+ "generated_at": "2026-12-20T11:39:14+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020570,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -109,8 +109,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:12",
-    "secondsRemaining": 792,
+    "timeRemaining": "03:49",
+    "secondsRemaining": 229,
     "running": true,
     "inIntermission": false
    },
@@ -118,16 +118,16 @@
   },
   {
    "id": 2026020571,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 2
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "WSH",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -136,12 +136,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:52",
-    "secondsRemaining": 412,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020572,
@@ -150,11 +152,11 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 3
+    "score": 4
    },
    "period": 3,
    "periodDescriptor": {
@@ -163,16 +165,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:05",
-    "secondsRemaining": 725,
-    "running": true,
+    "timeRemaining": "06:45",
+    "secondsRemaining": 405,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020573,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -181,7 +183,7 @@
    },
    "homeTeam": {
     "abbrev": "MIN",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -190,8 +192,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:37",
-    "secondsRemaining": 697,
+    "timeRemaining": "02:42",
+    "secondsRemaining": 162,
     "running": false,
     "inIntermission": false
    },
@@ -199,7 +201,7 @@
   },
   {
    "id": 2026020574,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -217,16 +219,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:58",
-    "secondsRemaining": 598,
-    "running": false,
+    "timeRemaining": "03:35",
+    "secondsRemaining": 215,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020575,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T03:00:00Z",
    "awayTeam": {

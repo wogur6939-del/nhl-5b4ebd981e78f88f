@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T08:18:57+09:00",
+ "generated_at": "2026-12-20T11:39:14+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 94,
-   "hit_model": 0.7132352941176471
+   "n_games": 95,
+   "hit_model": 0.6928571428571428
   },
   "games": [
    {
@@ -3547,6 +3547,66 @@
     "end": "OT",
     "start_kst": "2026-12-20T05:30:00+09:00",
     "dog": "UTA"
+   },
+   {
+    "id": "2026020571",
+    "date": "2026-12-19",
+    "match": "STL @ WSH",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "WSH 승",
+      "p": null,
+      "odds": 1.57,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "WSH 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "WSH 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "WSH 3.5 초과",
+      "p": null,
+      "odds": 1.88,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "WSH",
+    "away": "STL",
+    "hs": 2,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-20T09:00:00+09:00",
+    "dog": "STL"
    }
   ]
  }
