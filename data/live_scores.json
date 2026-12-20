@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:17:25+09:00",
+ "generated_at": "2026-12-21T07:49:11+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -79,10 +79,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:24",
-    "secondsRemaining": 804,
+    "timeRemaining": "13:58",
+    "secondsRemaining": 838,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -93,7 +93,7 @@
    "startTimeUTC": "2026-12-20T22:00:00Z",
    "awayTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "WPG",
@@ -106,16 +106,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:12",
-    "secondsRemaining": 1032,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "15:30",
+    "secondsRemaining": 930,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
   {
    "id": 2026020579,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T23:00:00Z",
    "awayTeam": {

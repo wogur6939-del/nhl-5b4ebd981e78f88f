@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-21T07:08:51+09:00",
+ "generated_at": "2026-12-21T07:49:11+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1767,18 +1767,18 @@
   "2026020579": {
    "gid": "2026020579",
    "match": "LAK @ BUF",
-   "mk": "two",
-   "key": "home",
-   "label": "BUF 승",
-   "p": 0.661,
-   "pct": 0.7857,
-   "top": false,
+   "mk": "dog",
+   "key": "dog",
+   "label": "LAK +1.5",
+   "p": 0.7015,
+   "pct": 0.8132,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-21",
    "start": "2026-12-21T08:00:00+09:00",
    "status": "open",
-   "odds": 1.63
+   "odds": 1.53
   },
   "2026020581": {
    "gid": "2026020581",
