@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:58:30+09:00",
+ "generated_at": "2026-12-20T10:45:25+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -100,19 +100,19 @@
    },
    "homeTeam": {
     "abbrev": "TOR",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:12",
-    "secondsRemaining": 732,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "03:31",
+    "secondsRemaining": 211,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -123,21 +123,21 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "WSH",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:51",
-    "secondsRemaining": 351,
+    "timeRemaining": "14:14",
+    "secondsRemaining": 854,
     "running": false,
     "inIntermission": true
    },
@@ -150,23 +150,23 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "CBJ",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:45",
-    "secondsRemaining": 465,
+    "timeRemaining": "02:34",
+    "secondsRemaining": 154,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -181,19 +181,19 @@
    },
    "homeTeam": {
     "abbrev": "MIN",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:59",
-    "secondsRemaining": 539,
+    "timeRemaining": "00:50",
+    "secondsRemaining": 50,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -208,19 +208,19 @@
    },
    "homeTeam": {
     "abbrev": "WPG",
-    "score": 1
+    "score": 3
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:37",
-    "secondsRemaining": 697,
+    "timeRemaining": "02:04",
+    "secondsRemaining": 124,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
