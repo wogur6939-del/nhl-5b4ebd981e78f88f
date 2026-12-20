@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-20T19:10:14+09:00",
+ "generated_at": "2026-12-20T21:40:27+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1700,11 +1700,11 @@
    "mk": "three",
    "key": "away",
    "label": "OTT 정규승",
-   "p": 0.5707,
-   "pct": 0.7861,
-   "top": false,
+   "p": 0.5948,
+   "pct": 0.8744,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-20",
    "start": "2026-12-20T22:00:00+09:00",
    "status": "open",
