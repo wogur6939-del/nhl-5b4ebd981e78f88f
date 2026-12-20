@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T08:07:14+09:00",
+ "at": "2026-12-21T08:10:19+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,49 @@
   "n": 111,
   "mean_overlap": 17.829
  },
- "dfo": {},
+ "dfo": {
+  "NJD": {
+   "ok": true,
+   "src": "New Jersey Devils",
+   "at": "2026-12-19T16:58:22.429Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-18)",
+   "at": "2026-12-19T16:17:08.016Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "DFO Projections",
+   "at": "2026-12-20T22:43:48.886Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Andrew Crane",
+   "at": "2026-12-19T18:17:34.080Z",
+   "matched": true,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "Bob Stauffer",
+   "at": "2026-12-19T20:07:24.753Z",
+   "matched": true,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Last Game (2026-12-18)",
+   "at": "2026-12-19T16:25:18.853Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
