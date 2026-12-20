@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:29:24+09:00",
+ "generated_at": "2026-12-21T00:14:37+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -8,21 +8,21 @@
    "startTimeUTC": "2026-12-20T13:00:00Z",
    "awayTeam": {
     "abbrev": "OTT",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "CHI",
     "score": 0
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:10",
-    "secondsRemaining": 670,
+    "timeRemaining": "19:30",
+    "secondsRemaining": 1170,
     "running": true,
     "inIntermission": false
    },
