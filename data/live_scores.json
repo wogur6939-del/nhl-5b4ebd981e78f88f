@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:09:16+09:00",
+ "generated_at": "2026-12-20T09:15:26+09:00",
  "games": [
   {
    "id": 2026020567,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020570,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -102,9 +102,18 @@
     "abbrev": "TOR",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:54",
+    "secondsRemaining": 1194,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -127,9 +136,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:29",
-    "secondsRemaining": 1169,
-    "running": true,
+    "timeRemaining": "16:52",
+    "secondsRemaining": 1012,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -141,10 +150,37 @@
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CBJ",
+    "score": 0
+   },
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "16:32",
+    "secondsRemaining": 992,
+    "running": false,
+    "inIntermission": false
+   },
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020573,
+   "gameState": "LIVE",
+   "gameType": 2,
+   "startTimeUTC": "2026-12-20T00:00:00Z",
+   "awayTeam": {
+    "abbrev": "MTL",
+    "score": 0
+   },
+   "homeTeam": {
+    "abbrev": "MIN",
     "score": 0
    },
    "period": 1,
@@ -162,26 +198,8 @@
    "gameOutcome": null
   },
   {
-   "id": 2026020573,
-   "gameState": "PRE",
-   "gameType": 2,
-   "startTimeUTC": "2026-12-20T00:00:00Z",
-   "awayTeam": {
-    "abbrev": "MTL",
-    "score": 0
-   },
-   "homeTeam": {
-    "abbrev": "MIN",
-    "score": 0
-   },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
-   "gameOutcome": null
-  },
-  {
    "id": 2026020574,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T00:00:00Z",
    "awayTeam": {
@@ -192,9 +210,18 @@
     "abbrev": "WPG",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
