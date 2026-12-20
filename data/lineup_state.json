@@ -9808,7 +9808,7 @@
    "home": "CBJ",
    "away": "LAK",
    "start": "2026-12-20T00:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-20T08:37:22+09:00",
    "r": {
     "home": {
@@ -10315,7 +10315,7 @@
    "home": "VAN",
    "away": "SJS",
    "start": "2026-12-20T03:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-20T11:51:28+09:00",
    "r": {
     "home": {
