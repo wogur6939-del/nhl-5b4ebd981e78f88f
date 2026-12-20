@@ -61969,5 +61969,31 @@
   "ga": 2,
   "winner": "SJS",
   "end": "REG"
+ },
+ {
+  "id": 2026020576,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-20",
+  "ny_day": "2026-12-20",
+  "home": "BOS",
+  "away": "PHI",
+  "gf": 1,
+  "ga": 4,
+  "winner": "PHI",
+  "end": "REG"
+ },
+ {
+  "id": 2026020577,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-20",
+  "ny_day": "2026-12-20",
+  "home": "CHI",
+  "away": "OTT",
+  "gf": 2,
+  "ga": 5,
+  "winner": "OTT",
+  "end": "REG"
  }
 ]
