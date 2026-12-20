@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:07:30+09:00",
+ "generated_at": "2026-12-21T08:35:35+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -66,11 +66,11 @@
    "startTimeUTC": "2026-12-20T22:00:00Z",
    "awayTeam": {
     "abbrev": "TBL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 0
+    "score": 1
    },
    "period": 2,
    "periodDescriptor": {
@@ -79,8 +79,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:10",
-    "secondsRemaining": 1090,
+    "timeRemaining": "03:35",
+    "secondsRemaining": 215,
     "running": true,
     "inIntermission": false
    },
@@ -93,7 +93,7 @@
    "startTimeUTC": "2026-12-20T22:00:00Z",
    "awayTeam": {
     "abbrev": "DAL",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "WPG",
@@ -106,9 +106,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:05",
-    "secondsRemaining": 1145,
-    "running": true,
+    "timeRemaining": "05:38",
+    "secondsRemaining": 338,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -120,11 +120,11 @@
    "startTimeUTC": "2026-12-20T23:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "BUF",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -133,16 +133,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "05:57",
+    "secondsRemaining": 357,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020581,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T00:00:00Z",
    "awayTeam": {
@@ -160,7 +160,7 @@
   },
   {
    "id": 2026020582,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T00:00:00Z",
    "awayTeam": {
@@ -178,7 +178,7 @@
   },
   {
    "id": 2026020583,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T00:00:00Z",
    "awayTeam": {
