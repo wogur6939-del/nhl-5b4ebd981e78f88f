@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-21T05:39:01+09:00",
+ "generated_at": "2026-12-21T06:29:16+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1877,11 +1877,11 @@
   "2026020587": {
    "gid": "2026020587",
    "match": "CBJ @ PHI",
-   "mk": "t25",
-   "key": "home",
-   "label": "PHI 2.5 초과",
-   "p": 0.5881,
-   "pct": 0.4134,
+   "mk": "dog",
+   "key": "dog",
+   "label": "PHI +1.5",
+   "p": 0.6378,
+   "pct": 0.5912,
    "top": false,
    "basis": "percentile",
    "variant": "early",
@@ -1944,8 +1944,8 @@
    "mk": "dog",
    "key": "dog",
    "label": "NYI +1.5",
-   "p": 0.6827,
-   "pct": 0.8757,
+   "p": 0.6894,
+   "pct": 0.9102,
    "top": true,
    "basis": "percentile",
    "variant": "early",
