@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:07:46+09:00",
+ "generated_at": "2026-12-22T05:49:44+09:00",
  "games": [
   {
    "id": 2026020585,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-21T19:00:00Z",
    "awayTeam": {
     "abbrev": "WSH",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "TOR",
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:39",
-    "secondsRemaining": 999,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "01:48",
+    "secondsRemaining": 108,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
