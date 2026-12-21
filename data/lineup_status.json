@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T03:25:23+09:00",
+ "at": "2026-12-22T03:28:42+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,22 +12,36 @@
   "mean_overlap": 17.829
  },
  "dfo": {
-  "TOR": {
+  "FLA": {
    "ok": true,
-   "src": "Andre Leal",
-   "at": "2026-12-20T17:17:07.646Z",
+   "src": "Jameson Coop",
+   "at": "2026-12-19T17:40:12.065Z",
    "matched": true,
    "bad": []
   },
-  "WSH": {
+  "STL": {
    "ok": true,
-   "src": "Mike Vogel",
-   "at": "2026-12-21T18:12:55.822Z",
+   "src": "Chris Pinkert",
+   "at": "2026-12-21T18:09:37.548Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:19:45.269Z",
+   "matched": false,
+   "bad": []
+  },
+  "CBJ": {
+   "ok": true,
+   "src": "Mark Scheig",
+   "at": "2026-12-21T14:48:21.759Z",
    "matched": true,
    "bad": []
   }
  },
  "todo": [
-  "2026020585"
+  "2026020586"
  ]
 }
