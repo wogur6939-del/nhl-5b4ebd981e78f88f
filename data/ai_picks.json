@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-22T06:43:41+09:00",
+ "generated_at": "2026-12-22T07:48:22+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -1877,18 +1877,18 @@
   "2026020586": {
    "gid": "2026020586",
    "match": "STL @ FLA",
-   "mk": "dog",
-   "key": "dog",
-   "label": "STL +1.5",
-   "p": 0.6798,
-   "pct": 0.8494,
+   "mk": "two",
+   "key": "home",
+   "label": "FLA 승",
+   "p": 0.7091,
+   "pct": 0.857,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-22",
    "start": "2026-12-22T09:00:00+09:00",
    "status": "open",
-   "odds": 1.66
+   "odds": 1.51
   },
   "2026020587": {
    "gid": "2026020587",
