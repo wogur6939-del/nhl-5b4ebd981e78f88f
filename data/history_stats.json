@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T12:47:07+09:00",
+ "generated_at": "2026-12-22T06:30:57+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 109,
-   "hit_model": 0.6942675159235668
+   "n_games": 110,
+   "hit_model": 0.69375
   },
   "games": [
    {
@@ -4107,6 +4107,58 @@
     "end": "OT",
     "start_kst": "2026-12-21T10:00:00+09:00",
     "dog": "SEA"
+   },
+   {
+    "id": "2026020585",
+    "date": "2026-12-21",
+    "match": "WSH @ TOR",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "WSH 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "WSH 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "t35",
+      "key": "away",
+      "label": "WSH 3.5 초과",
+      "p": null,
+      "odds": 2.0,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "TOR",
+    "away": "WSH",
+    "hs": 0,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2026-12-22T04:00:00+09:00",
+    "dog": "TOR"
    }
   ]
  }
