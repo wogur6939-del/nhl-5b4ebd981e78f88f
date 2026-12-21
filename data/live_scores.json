@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:09:42+09:00",
+ "generated_at": "2026-12-21T09:30:42+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020578,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-20T22:00:00Z",
    "awayTeam": {
@@ -70,6 +70,33 @@
    },
    "homeTeam": {
     "abbrev": "DET",
+    "score": 3
+   },
+   "period": 3,
+   "periodDescriptor": {
+    "number": 3,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "04:31",
+    "secondsRemaining": 271,
+    "running": true,
+    "inIntermission": false
+   },
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020580,
+   "gameState": "CRIT",
+   "gameType": 2,
+   "startTimeUTC": "2026-12-20T22:00:00Z",
+   "awayTeam": {
+    "abbrev": "DAL",
+    "score": 4
+   },
+   "homeTeam": {
+    "abbrev": "WPG",
     "score": 2
    },
    "period": 3,
@@ -79,36 +106,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:39",
-    "secondsRemaining": 819,
+    "timeRemaining": "04:26",
+    "secondsRemaining": 266,
     "running": true,
-    "inIntermission": false
-   },
-   "gameOutcome": null
-  },
-  {
-   "id": 2026020580,
-   "gameState": "LIVE",
-   "gameType": 2,
-   "startTimeUTC": "2026-12-20T22:00:00Z",
-   "awayTeam": {
-    "abbrev": "DAL",
-    "score": 3
-   },
-   "homeTeam": {
-    "abbrev": "WPG",
-    "score": 1
-   },
-   "period": 3,
-   "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
-    "maxRegulationPeriods": 3
-   },
-   "clock": {
-    "timeRemaining": "15:21",
-    "secondsRemaining": 921,
-    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -133,8 +133,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:16",
-    "secondsRemaining": 1096,
+    "timeRemaining": "07:39",
+    "secondsRemaining": 459,
     "running": true,
     "inIntermission": false
    },
@@ -151,7 +151,7 @@
    },
    "homeTeam": {
     "abbrev": "NJD",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -160,9 +160,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:20",
-    "secondsRemaining": 1160,
-    "running": true,
+    "timeRemaining": "07:51",
+    "secondsRemaining": 471,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -174,7 +174,7 @@
    "startTimeUTC": "2026-12-21T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYR",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -187,8 +187,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "08:30",
+    "secondsRemaining": 510,
     "running": false,
     "inIntermission": false
    },
@@ -214,16 +214,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:11",
-    "secondsRemaining": 1151,
-    "running": false,
+    "timeRemaining": "07:45",
+    "secondsRemaining": 465,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020584,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T01:00:00Z",
    "awayTeam": {
