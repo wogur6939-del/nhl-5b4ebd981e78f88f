@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-22T05:49:44+09:00",
+ "generated_at": "2026-12-22T06:25:59+09:00",
  "games": [
   {
    "id": 2026020585,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T19:00:00Z",
    "awayTeam": {
     "abbrev": "WSH",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "TOR",
     "score": 0
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:48",
-    "secondsRemaining": 108,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "03:12",
+    "secondsRemaining": 192,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
