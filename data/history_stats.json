@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T11:49:08+09:00",
+ "generated_at": "2026-12-21T12:47:07+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 108,
-   "hit_model": 0.6928104575163399
+   "n_games": 109,
+   "hit_model": 0.6942675159235668
   },
   "games": [
    {
@@ -4047,6 +4047,66 @@
     "end": "REG",
     "start_kst": "2026-12-21T09:00:00+09:00",
     "dog": "ANA"
+   },
+   {
+    "id": "2026020584",
+    "date": "2026-12-20",
+    "match": "SEA @ COL",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "COL 승",
+      "p": null,
+      "odds": 1.3,
+      "res": "win",
+      "top": true
+     },
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "COL 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "COL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "home",
+      "label": "COL 3.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "COL",
+    "away": "SEA",
+    "hs": 5,
+    "as": 4,
+    "end": "OT",
+    "start_kst": "2026-12-21T10:00:00+09:00",
+    "dog": "SEA"
    }
   ]
  }
