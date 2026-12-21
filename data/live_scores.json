@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:43:03+09:00",
+ "generated_at": "2026-12-21T11:49:08+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -177,7 +177,7 @@
   },
   {
    "id": 2026020582,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-21T00:00:00Z",
    "awayTeam": {
@@ -186,6 +186,36 @@
    },
    "homeTeam": {
     "abbrev": "NYI",
+    "score": 4
+   },
+   "period": 4,
+   "periodDescriptor": {
+    "number": 4,
+    "periodType": "OT",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "03:13",
+    "secondsRemaining": 193,
+    "running": false,
+    "inIntermission": false
+   },
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
+  },
+  {
+   "id": 2026020583,
+   "gameState": "FINAL",
+   "gameType": 2,
+   "startTimeUTC": "2026-12-21T00:00:00Z",
+   "awayTeam": {
+    "abbrev": "ANA",
+    "score": 2
+   },
+   "homeTeam": {
+    "abbrev": "EDM",
     "score": 3
    },
    "period": 3,
@@ -200,34 +230,9 @@
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
-  },
-  {
-   "id": 2026020583,
-   "gameState": "CRIT",
-   "gameType": 2,
-   "startTimeUTC": "2026-12-21T00:00:00Z",
-   "awayTeam": {
-    "abbrev": "ANA",
-    "score": 1
-   },
-   "homeTeam": {
-    "abbrev": "EDM",
-    "score": 3
-   },
-   "period": 3,
-   "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
-    "maxRegulationPeriods": 3
-   },
-   "clock": {
-    "timeRemaining": "01:25",
-    "secondsRemaining": 85,
-    "running": false,
-    "inIntermission": false
-   },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020584,
@@ -249,8 +254,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:02",
-    "secondsRemaining": 902,
+    "timeRemaining": "08:59",
+    "secondsRemaining": 539,
     "running": false,
     "inIntermission": true
    },
