@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T05:04:54+09:00",
+ "at": "2026-12-22T05:07:57+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 117,
   "mean_overlap": 17.829
  },
- "dfo": {},
+ "dfo": {
+  "VAN": {
+   "ok": true,
+   "src": "Brendan Batchelor",
+   "at": "2026-12-20T02:44:30.847Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "UTA": {
+   "ok": true,
+   "src": "DFO Projections",
+   "at": "2026-12-20T22:14:03.382Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
