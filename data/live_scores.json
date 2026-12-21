@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:51:16+09:00",
+ "generated_at": "2026-12-21T10:59:50+09:00",
  "games": [
   {
    "id": 2026020577,
@@ -159,17 +159,17 @@
     "abbrev": "NJD",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:26",
-    "secondsRemaining": 506,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -193,8 +193,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:24",
-    "secondsRemaining": 624,
+    "timeRemaining": "01:55",
+    "secondsRemaining": 115,
     "running": false,
     "inIntermission": true
    },
@@ -213,17 +213,17 @@
     "abbrev": "EDM",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:43",
-    "secondsRemaining": 403,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -234,7 +234,7 @@
    "startTimeUTC": "2026-12-21T01:00:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "COL",
@@ -247,8 +247,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:08",
-    "secondsRemaining": 728,
+    "timeRemaining": "03:37",
+    "secondsRemaining": 217,
     "running": false,
     "inIntermission": true
    },
