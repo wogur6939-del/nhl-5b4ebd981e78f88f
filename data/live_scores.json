@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:27:57+09:00",
+ "generated_at": "2026-12-22T14:43:09+09:00",
  "games": [
   {
    "id": 2026020585,
@@ -120,7 +120,7 @@
   },
   {
    "id": 2026020589,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-22T03:00:00Z",
    "awayTeam": {
@@ -129,7 +129,7 @@
    },
    "homeTeam": {
     "abbrev": "VGK",
-    "score": 3
+    "score": 4
    },
    "period": 3,
    "periodDescriptor": {
@@ -138,12 +138,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:35",
-    "secondsRemaining": 455,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }

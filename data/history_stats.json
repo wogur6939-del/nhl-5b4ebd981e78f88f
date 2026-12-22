@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T13:45:08+09:00",
+ "generated_at": "2026-12-22T14:43:09+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 113,
-   "hit_model": 0.6746987951807228
+   "n_games": 114,
+   "hit_model": 0.6666666666666666
   },
   "games": [
    {
@@ -4286,6 +4286,48 @@
     "end": "REG",
     "start_kst": "2026-12-22T11:00:00+09:00",
     "dog": "VAN"
+   },
+   {
+    "id": "2026020589",
+    "date": "2026-12-21",
+    "match": "CAR @ VGK",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "away",
+      "label": "CAR 승",
+      "p": null,
+      "odds": 1.61,
+      "res": "lose"
+     },
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "VGK",
+    "away": "CAR",
+    "hs": 4,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-22T12:00:00+09:00",
+    "dog": "VGK"
    }
   ]
  }
