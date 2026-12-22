@@ -9301,7 +9301,7 @@
    "home": "FLA",
    "away": "STL",
    "start": "2026-12-22T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-22T08:34:36+09:00",
    "r": {
     "home": {
@@ -9470,7 +9470,7 @@
    "home": "PHI",
    "away": "CBJ",
    "start": "2026-12-22T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-22T08:34:36+09:00",
    "r": {
     "home": {
