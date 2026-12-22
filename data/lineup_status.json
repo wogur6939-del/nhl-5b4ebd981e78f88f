@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:55:19+09:00",
+ "at": "2026-12-23T05:58:22+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,105 @@
   "n": 124,
   "mean_overlap": 17.831
  },
- "dfo": {},
+ "dfo": {
+  "TBL": {
+   "ok": true,
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:25:34.748Z",
+   "matched": false,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:11:53.941Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Stefen Rosner",
+   "at": "2026-12-22T17:38:40.791Z",
+   "matched": true,
+   "bad": []
+  },
+  "BOS": {
+   "ok": true,
+   "src": "Belle Fraser",
+   "at": "2026-12-22T19:30:24.034Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:39:03.786Z",
+   "matched": false,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-22T16:09:10.699Z",
+   "matched": true,
+   "bad": []
+  },
+  "PIT": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-22T18:58:12.811Z",
+   "matched": true,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Heather Engel",
+   "at": "2026-12-22T16:36:02.959Z",
+   "matched": true,
+   "bad": []
+  },
+  "CBJ": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:15:21.030Z",
+   "matched": false,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Eric Engels",
+   "at": "2026-12-22T17:47:23.584Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Ansar Khan",
+   "at": "2026-12-22T19:31:07.142Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:10:49.840Z",
+   "matched": false,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Zach Cavanagh",
+   "at": "2026-12-22T17:45:24.083Z",
+   "matched": true,
+   "bad": []
+  },
+  "VGK": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:19:48.746Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
