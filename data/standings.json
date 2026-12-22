@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T11:39:57+09:00",
- "n_games": 586,
+ "generated_at": "2026-12-22T11:49:26+09:00",
+ "n_games": 587,
  "teams": [
   {
    "team": "EDM",
@@ -105,23 +105,6 @@
    "drank": 2
   },
   {
-   "team": "FLA",
-   "div": "Atlantic",
-   "gp": 36,
-   "w": 21,
-   "l": 10,
-   "otl": 5,
-   "row": 20,
-   "gf": 119,
-   "ga": 102,
-   "pts": 47,
-   "pct": 0.6528,
-   "gd": 17,
-   "form": "WWWLLW",
-   "rank": 7,
-   "drank": 2
-  },
-  {
    "team": "VGK",
    "div": "Pacific",
    "gp": 36,
@@ -135,6 +118,23 @@
    "pct": 0.6528,
    "gd": 14,
    "form": "WWLLLL",
+   "rank": 7,
+   "drank": 2
+  },
+  {
+   "team": "FLA",
+   "div": "Atlantic",
+   "gp": 37,
+   "w": 21,
+   "l": 11,
+   "otl": 5,
+   "row": 20,
+   "gf": 124,
+   "ga": 109,
+   "pts": 47,
+   "pct": 0.6351,
+   "gd": 15,
+   "form": "WWLLWL",
    "rank": 8,
    "drank": 2
   },
@@ -207,6 +207,23 @@
    "drank": 3
   },
   {
+   "team": "STL",
+   "div": "Central",
+   "gp": 38,
+   "w": 20,
+   "l": 14,
+   "otl": 4,
+   "row": 18,
+   "gf": 130,
+   "ga": 126,
+   "pts": 44,
+   "pct": 0.5789,
+   "gd": 4,
+   "form": "LLLWWW",
+   "rank": 13,
+   "drank": 6
+  },
+  {
    "team": "MTL",
    "div": "Atlantic",
    "gp": 37,
@@ -220,25 +237,8 @@
    "pct": 0.5811,
    "gd": -3,
    "form": "LLWWLW",
-   "rank": 13,
-   "drank": 4
-  },
-  {
-   "team": "STL",
-   "div": "Central",
-   "gp": 37,
-   "w": 19,
-   "l": 14,
-   "otl": 4,
-   "row": 17,
-   "gf": 123,
-   "ga": 121,
-   "pts": 42,
-   "pct": 0.5676,
-   "gd": 2,
-   "form": "LLLLWW",
    "rank": 14,
-   "drank": 6
+   "drank": 4
   },
   {
    "team": "BUF",
