@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-23T06:41:34+09:00",
+ "generated_at": "2026-12-23T08:32:45+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2029,18 +2029,18 @@
   "2026020595": {
    "gid": "2026020595",
    "match": "TOR @ DET",
-   "mk": "three",
-   "key": "home",
-   "label": "DET 정규승",
-   "p": 0.5732,
-   "pct": 0.7886,
+   "mk": "dog",
+   "key": "dog",
+   "label": "TOR +1.5",
+   "p": 0.6832,
+   "pct": 0.7167,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.49
   },
   "2026020596": {
    "gid": "2026020596",
