@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:12:25+09:00",
+ "at": "2026-12-23T05:15:28+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,46 +12,102 @@
   "mean_overlap": 17.831
  },
  "dfo": {
-  "NSH": {
+  "TBL": {
    "ok": true,
    "src": "Last Game (2026-12-20)",
-   "at": "2026-12-21T15:31:50.987Z",
+   "at": "2026-12-21T15:25:34.748Z",
    "matched": false,
    "bad": []
   },
-  "WPG": {
+  "STL": {
    "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-22T18:00:13.858Z",
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:11:53.941Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Stefen Rosner",
+   "at": "2026-12-22T17:38:40.791Z",
    "matched": true,
    "bad": []
   },
-  "DAL": {
+  "BOS": {
    "ok": true,
-   "src": "Robert Tiffin",
-   "at": "2026-12-22T17:44:36.555Z",
+   "src": "Belle Fraser",
+   "at": "2026-12-22T19:30:24.034Z",
    "matched": true,
    "bad": []
   },
-  "CGY": {
+  "NYR": {
    "ok": true,
-   "src": "Derek Wills",
-   "at": "2026-12-21T20:23:16.198Z",
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:39:03.786Z",
+   "matched": false,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-22T16:09:10.699Z",
    "matched": true,
    "bad": []
   },
-  "MIN": {
+  "PIT": {
    "ok": true,
-   "src": "Michael Russo",
-   "at": "2026-12-21T18:10:28.978Z",
+   "src": "Projected",
+   "at": "2026-12-22T18:58:12.811Z",
    "matched": true,
    "bad": []
   },
-  "LAK": {
+  "BUF": {
    "ok": true,
-   "src": "Zach Dooley",
-   "at": "2026-12-22T18:20:55.209Z",
+   "src": "Heather Engel",
+   "at": "2026-12-22T16:36:02.959Z",
    "matched": true,
+   "bad": []
+  },
+  "CBJ": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:15:21.030Z",
+   "matched": false,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Eric Engels",
+   "at": "2026-12-22T17:47:23.584Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Ansar Khan",
+   "at": "2026-12-22T19:31:07.142Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:10:49.840Z",
+   "matched": false,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Zach Cavanagh",
+   "at": "2026-12-22T17:45:24.083Z",
+   "matched": true,
+   "bad": []
+  },
+  "VGK": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:19:48.746Z",
+   "matched": false,
    "bad": []
   }
  },
