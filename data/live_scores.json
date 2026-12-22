@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:08:46+09:00",
+ "generated_at": "2026-12-22T10:02:49+09:00",
  "games": [
   {
    "id": 2026020585,
@@ -37,11 +37,11 @@
    "startTimeUTC": "2026-12-22T00:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 0
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 0
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -50,10 +50,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "00:12",
+    "secondsRemaining": 12,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -68,17 +68,17 @@
    },
    "homeTeam": {
     "abbrev": "PHI",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:58",
-    "secondsRemaining": 1198,
+    "timeRemaining": "17:23",
+    "secondsRemaining": 1043,
     "running": true,
     "inIntermission": false
    },
