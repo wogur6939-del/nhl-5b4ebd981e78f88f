@@ -62086,5 +62086,57 @@
   "ga": 4,
   "winner": "COL",
   "end": "OT"
+ },
+ {
+  "id": 2026020585,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-21",
+  "ny_day": "2026-12-21",
+  "home": "TOR",
+  "away": "WSH",
+  "gf": 0,
+  "ga": 3,
+  "winner": "WSH",
+  "end": "REG"
+ },
+ {
+  "id": 2026020586,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-21",
+  "ny_day": "2026-12-21",
+  "home": "FLA",
+  "away": "STL",
+  "gf": 5,
+  "ga": 7,
+  "winner": "STL",
+  "end": "REG"
+ },
+ {
+  "id": 2026020587,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-21",
+  "ny_day": "2026-12-21",
+  "home": "PHI",
+  "away": "CBJ",
+  "gf": 3,
+  "ga": 3,
+  "winner": "CBJ",
+  "end": "OT"
+ },
+ {
+  "id": 2026020588,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-21",
+  "ny_day": "2026-12-21",
+  "home": "VAN",
+  "away": "UTA",
+  "gf": 5,
+  "ga": 1,
+  "winner": "VAN",
+  "end": "REG"
  }
 ]
