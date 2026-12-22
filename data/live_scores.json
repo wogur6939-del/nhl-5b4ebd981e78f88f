@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:05:13+09:00",
+ "generated_at": "2026-12-22T09:08:46+09:00",
  "games": [
   {
    "id": 2026020585,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020586,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-22T00:00:00Z",
    "awayTeam": {
@@ -43,14 +43,23 @@
     "abbrev": "FLA",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
    "id": 2026020587,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-22T00:00:00Z",
    "awayTeam": {
@@ -61,9 +70,18 @@
     "abbrev": "PHI",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "19:58",
+    "secondsRemaining": 1198,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
