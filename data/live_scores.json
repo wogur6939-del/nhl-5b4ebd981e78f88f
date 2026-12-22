@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:07:29+09:00",
+ "generated_at": "2026-12-22T12:45:14+09:00",
  "games": [
   {
    "id": 2026020585,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020586,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-22T00:00:00Z",
    "awayTeam": {
@@ -100,7 +100,7 @@
    },
    "homeTeam": {
     "abbrev": "VAN",
-    "score": 1
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -109,10 +109,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:24",
-    "secondsRemaining": 1164,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "16:44",
+    "secondsRemaining": 1004,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -127,7 +127,7 @@
    },
    "homeTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 3
    },
    "period": 1,
    "periodDescriptor": {
@@ -136,10 +136,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "15:43",
+    "secondsRemaining": 943,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   }
