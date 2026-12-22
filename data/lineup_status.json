@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T03:27:10+09:00",
+ "at": "2026-12-23T03:27:33+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,93 +11,6 @@
   "n": 124,
   "mean_overlap": 17.831
  },
- "dfo": {
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-20)",
-   "at": "2026-12-21T15:25:34.748Z",
-   "matched": false,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Last Game (2026-12-21)",
-   "at": "2026-12-22T15:11:53.941Z",
-   "matched": false,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Stefen Rosner",
-   "at": "2026-12-22T17:38:40.791Z",
-   "matched": true,
-   "bad": []
-  },
-  "BOS": {
-   "ok": true,
-   "src": "Last Game (2026-12-20)",
-   "at": "2026-12-21T15:20:41.106Z",
-   "matched": false,
-   "bad": []
-  },
-  "NYR": {
-   "ok": true,
-   "src": "Last Game (2026-12-20)",
-   "at": "2026-12-21T15:39:03.786Z",
-   "matched": false,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Amanda Stein",
-   "at": "2026-12-22T16:09:10.699Z",
-   "matched": true,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "@PensInsideScoop",
-   "at": "2026-12-21T18:12:12.604Z",
-   "matched": true,
-   "bad": []
-  },
-  "BUF": {
-   "ok": true,
-   "src": "Heather Engel",
-   "at": "2026-12-22T16:36:02.959Z",
-   "matched": true,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "Last Game (2026-12-21)",
-   "at": "2026-12-22T15:15:21.030Z",
-   "matched": false,
-   "bad": []
-  },
-  "MTL": {
-   "ok": true,
-   "src": "Eric Engels",
-   "at": "2026-12-22T17:47:23.584Z",
-   "matched": false,
-   "bad": [
-    "Adam Engstrom"
-   ]
-  },
-  "DET": {
-   "ok": true,
-   "src": "Ansar Khan",
-   "at": "2026-12-21T18:11:12.537Z",
-   "matched": true,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Last Game (2026-12-21)",
-   "at": "2026-12-22T15:10:49.840Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
