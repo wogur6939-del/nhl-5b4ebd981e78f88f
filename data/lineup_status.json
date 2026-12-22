@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:53:49+09:00",
+ "at": "2026-12-23T06:59:54+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,49 @@
   "n": 124,
   "mean_overlap": 17.831
  },
- "dfo": {},
+ "dfo": {
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:31:50.987Z",
+   "matched": false,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Mitchell Clinton",
+   "at": "2026-12-22T18:00:13.858Z",
+   "matched": true,
+   "bad": []
+  },
+  "DAL": {
+   "ok": true,
+   "src": "Robert Tiffin",
+   "at": "2026-12-22T17:44:36.555Z",
+   "matched": true,
+   "bad": []
+  },
+  "CGY": {
+   "ok": true,
+   "src": "Derek Wills",
+   "at": "2026-12-21T20:23:16.198Z",
+   "matched": true,
+   "bad": []
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Michael Russo",
+   "at": "2026-12-21T18:10:28.978Z",
+   "matched": true,
+   "bad": []
+  },
+  "LAK": {
+   "ok": true,
+   "src": "Zach Dooley",
+   "at": "2026-12-22T18:20:55.209Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
