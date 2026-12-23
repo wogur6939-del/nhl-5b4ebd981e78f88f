@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T14:12:51+09:00",
+ "generated_at": "2026-12-23T14:25:09+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 124,
-   "hit_model": 0.6612021857923497
+   "n_games": 125,
+   "hit_model": 0.6630434782608695
   },
   "games": [
    {
@@ -4709,6 +4709,40 @@
     "end": "REG",
     "start_kst": "2026-12-23T11:30:00+09:00",
     "dog": "ANA"
+   },
+   {
+    "id": "2026020599",
+    "date": "2026-12-22",
+    "match": "SJS @ SEA",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "SJS 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "SEA",
+    "away": "SJS",
+    "hs": 2,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2026-12-23T11:40:00+09:00",
+    "dog": "SEA"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:19:50+09:00",
+ "generated_at": "2026-12-23T14:25:09+09:00",
  "games": [
   {
    "id": 2026020590,
@@ -294,12 +294,12 @@
   },
   {
    "id": 2026020599,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T02:40:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "SEA",
@@ -312,12 +312,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:36",
-    "secondsRemaining": 36,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }
