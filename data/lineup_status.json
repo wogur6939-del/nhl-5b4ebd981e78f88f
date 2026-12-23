@@ -1,15 +1,15 @@
 {
- "at": "2026-12-23T11:39:09+09:00",
+ "at": "2026-12-23T19:21:58+09:00",
  "errors": [],
  "catch_up": {
-  "days": 0,
-  "games": 0,
+  "days": 1,
+  "games": 11,
   "stopped": null
  },
  "dfo_trust": {
   "ok": true,
-  "n": 124,
-  "mean_overlap": 17.831
+  "n": 138,
+  "mean_overlap": 17.841
  },
  "dfo": {},
  "todo": []
