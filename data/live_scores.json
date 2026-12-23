@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:14:27+09:00",
+ "generated_at": "2026-12-23T11:17:38+09:00",
  "games": [
   {
    "id": 2026020590,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:47",
-    "secondsRemaining": 947,
+    "timeRemaining": "13:54",
+    "secondsRemaining": 834,
     "running": false,
     "inIntermission": false
    },
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:44",
-    "secondsRemaining": 944,
-    "running": true,
+    "timeRemaining": "13:47",
+    "secondsRemaining": 827,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:58",
-    "secondsRemaining": 718,
+    "timeRemaining": "11:27",
+    "secondsRemaining": 687,
     "running": true,
     "inIntermission": false
    },
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:08",
-    "secondsRemaining": 608,
+    "timeRemaining": "09:40",
+    "secondsRemaining": 580,
     "running": true,
     "inIntermission": false
    },
@@ -129,8 +129,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:32",
-    "secondsRemaining": 452,
+    "timeRemaining": "06:24",
+    "secondsRemaining": 384,
     "running": false,
     "inIntermission": false
    },
@@ -156,9 +156,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:30",
-    "secondsRemaining": 510,
-    "running": false,
+    "timeRemaining": "06:32",
+    "secondsRemaining": 392,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:45",
-    "secondsRemaining": 825,
-    "running": true,
+    "timeRemaining": "13:16",
+    "secondsRemaining": 796,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -210,9 +210,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:27",
-    "secondsRemaining": 867,
-    "running": true,
+    "timeRemaining": "13:20",
+    "secondsRemaining": 800,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -224,7 +224,7 @@
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -237,9 +237,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "19:10",
+    "secondsRemaining": 1150,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
