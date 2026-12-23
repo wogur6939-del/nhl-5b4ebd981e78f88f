@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-23T11:14:27+09:00",
+ "generated_at": "2026-12-23T11:33:08+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2102,18 +2102,19 @@
   "2026020600": {
    "gid": "2026020600",
    "match": "VGK @ ANA",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "ANA 정규승",
-   "p": 0.5755,
-   "pct": 0.8422,
+   "label": "ANA 승",
+   "p": 0.7101,
+   "pct": 0.859,
    "top": true,
    "basis": "percentile",
    "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T11:30:00+09:00",
-   "status": "open",
-   "odds": null
+   "status": "frozen",
+   "odds": 1.99,
+   "frozen_at": "2026-12-23T11:33:08+09:00"
   },
   "2026020599": {
    "gid": "2026020599",
@@ -2121,11 +2122,11 @@
    "mk": "dog",
    "key": "dog",
    "label": "SEA +1.5",
-   "p": 0.6103,
-   "pct": 0.4571,
+   "p": 0.666,
+   "pct": 0.6405,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T11:40:00+09:00",
    "status": "open",

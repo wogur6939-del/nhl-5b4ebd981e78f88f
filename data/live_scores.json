@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:17:38+09:00",
+ "generated_at": "2026-12-23T11:33:08+09:00",
  "games": [
   {
    "id": 2026020590,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:54",
-    "secondsRemaining": 834,
-    "running": false,
+    "timeRemaining": "06:23",
+    "secondsRemaining": 383,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -35,7 +35,7 @@
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:47",
-    "secondsRemaining": 827,
+    "timeRemaining": "05:30",
+    "secondsRemaining": 330,
     "running": false,
     "inIntermission": false
    },
@@ -57,7 +57,7 @@
   },
   {
    "id": 2026020592,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:27",
-    "secondsRemaining": 687,
+    "timeRemaining": "04:00",
+    "secondsRemaining": 240,
     "running": true,
     "inIntermission": false
    },
@@ -84,12 +84,12 @@
   },
   {
    "id": 2026020593,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "BUF",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -102,16 +102,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:40",
-    "secondsRemaining": 580,
-    "running": true,
+    "timeRemaining": "02:17",
+    "secondsRemaining": 137,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020594,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
@@ -122,32 +122,32 @@
     "abbrev": "CBJ",
     "score": 3
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:24",
-    "secondsRemaining": 384,
-    "running": false,
+    "timeRemaining": "04:32",
+    "secondsRemaining": 272,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020595,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "TOR",
-    "score": 1
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 4
+    "score": 6
    },
    "period": 3,
    "periodDescriptor": {
@@ -156,9 +156,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:32",
-    "secondsRemaining": 392,
-    "running": true,
+    "timeRemaining": "00:11",
+    "secondsRemaining": 11,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:16",
-    "secondsRemaining": 796,
-    "running": false,
+    "timeRemaining": "03:34",
+    "secondsRemaining": 214,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -201,7 +201,7 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 2
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -210,8 +210,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:20",
-    "secondsRemaining": 800,
+    "timeRemaining": "06:33",
+    "secondsRemaining": 393,
     "running": false,
     "inIntermission": false
    },
@@ -224,7 +224,7 @@
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 5
+    "score": 6
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -237,8 +237,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:10",
-    "secondsRemaining": 1150,
+    "timeRemaining": "11:48",
+    "secondsRemaining": 708,
     "running": true,
     "inIntermission": false
    },
