@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T11:34:50+09:00",
+ "generated_at": "2026-12-23T11:36:19+09:00",
  "games": [
   {
    "id": 2026020590,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:26",
-    "secondsRemaining": 326,
+    "timeRemaining": "04:19",
+    "secondsRemaining": 259,
     "running": true,
     "inIntermission": false
    },
@@ -30,7 +30,7 @@
   },
   {
    "id": 2026020591,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:30",
-    "secondsRemaining": 330,
-    "running": false,
+    "timeRemaining": "04:20",
+    "secondsRemaining": 260,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:44",
-    "secondsRemaining": 164,
-    "running": false,
+    "timeRemaining": "02:02",
+    "secondsRemaining": 122,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:34",
-    "secondsRemaining": 94,
-    "running": true,
+    "timeRemaining": "00:40",
+    "secondsRemaining": 40,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:39",
-    "secondsRemaining": 219,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -172,7 +172,7 @@
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {
     "abbrev": "WPG",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "NSH",
@@ -185,9 +185,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:07",
-    "secondsRemaining": 127,
-    "running": true,
+    "timeRemaining": "01:28",
+    "secondsRemaining": 88,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -212,8 +212,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:01",
-    "secondsRemaining": 361,
+    "timeRemaining": "05:21",
+    "secondsRemaining": 321,
     "running": false,
     "inIntermission": false
    },
@@ -239,8 +239,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:19",
-    "secondsRemaining": 619,
+    "timeRemaining": "09:13",
+    "secondsRemaining": 553,
     "running": true,
     "inIntermission": false
    },
