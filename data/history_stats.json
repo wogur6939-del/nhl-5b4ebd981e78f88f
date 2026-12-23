@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T11:34:50+09:00",
+ "generated_at": "2026-12-23T11:42:43+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 115,
-   "hit_model": 0.6686390532544378
+   "n_games": 118,
+   "hit_model": 0.6705202312138728
   },
   "games": [
    {
@@ -4362,6 +4362,116 @@
     "end": "REG",
     "start_kst": "2026-12-23T09:00:00+09:00",
     "dog": "TOR"
+   },
+   {
+    "id": "2026020591",
+    "date": "2026-12-22",
+    "match": "BOS @ NYI",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "NYI +1.5",
+      "p": null,
+      "odds": 1.37,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "NYI",
+    "away": "BOS",
+    "hs": 5,
+    "as": 2,
+    "end": "REG",
+    "start_kst": "2026-12-23T09:00:00+09:00",
+    "dog": "NYI"
+   },
+   {
+    "id": "2026020593",
+    "date": "2026-12-22",
+    "match": "BUF @ PIT",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "BUF 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "PIT",
+    "away": "BUF",
+    "hs": 3,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-23T09:00:00+09:00",
+    "dog": "PIT"
+   },
+   {
+    "id": "2026020594",
+    "date": "2026-12-22",
+    "match": "MTL @ CBJ",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "MTL 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     },
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "MTL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "CBJ",
+    "away": "MTL",
+    "hs": 4,
+    "as": 3,
+    "end": "OT",
+    "start_kst": "2026-12-23T09:00:00+09:00",
+    "dog": "CBJ"
    }
   ]
  }
