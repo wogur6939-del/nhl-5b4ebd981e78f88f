@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T10:05:57+09:00",
+ "at": "2026-12-23T10:09:04+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 124,
   "mean_overlap": 17.831
  },
- "dfo": {
-  "SEA": {
-   "ok": true,
-   "src": "Last Game (2026-12-20)",
-   "at": "2026-12-21T15:43:55.841Z",
-   "matched": false,
-   "bad": []
-  },
-  "SJS": {
-   "ok": true,
-   "src": "Sheng Peng",
-   "at": "2026-12-20T02:43:30.355Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
