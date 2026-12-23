@@ -10653,7 +10653,7 @@
    "home": "ANA",
    "away": "VGK",
    "start": "2026-12-23T02:30:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-23T11:35:56+09:00",
    "r": {
     "home": {
@@ -10822,7 +10822,7 @@
    "home": "SEA",
    "away": "SJS",
    "start": "2026-12-23T02:40:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-23T11:32:44+09:00",
    "r": {
     "home": {
