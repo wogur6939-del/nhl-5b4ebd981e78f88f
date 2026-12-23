@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T11:48:59+09:00",
+ "generated_at": "2026-12-23T12:04:14+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 119,
-   "hit_model": 0.6628571428571428
+   "n_games": 120,
+   "hit_model": 0.6573033707865169
   },
   "games": [
    {
@@ -4514,6 +4514,58 @@
     "end": "REG",
     "start_kst": "2026-12-23T09:00:00+09:00",
     "dog": "NYR"
+   },
+   {
+    "id": "2026020590",
+    "date": "2026-12-22",
+    "match": "STL @ TBL",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "home",
+      "label": "TBL 정규승",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "TBL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose",
+      "top": true
+     },
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "TBL +1.5",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "TBL",
+    "away": "STL",
+    "hs": 1,
+    "as": 2,
+    "end": "SO",
+    "start_kst": "2026-12-23T09:00:00+09:00",
+    "dog": "TBL"
    }
   ]
  }
