@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T11:42:43+09:00",
- "n_games": 593,
+ "generated_at": "2026-12-23T11:48:59+09:00",
+ "n_games": 594,
  "teams": [
   {
    "team": "EDM",
@@ -56,17 +56,17 @@
   {
    "team": "NJD",
    "div": "Metropolitan",
-   "gp": 37,
+   "gp": 38,
    "w": 27,
-   "l": 10,
+   "l": 11,
    "otl": 0,
    "row": 25,
-   "gf": 150,
-   "ga": 103,
+   "gf": 152,
+   "ga": 106,
    "pts": 54,
-   "pct": 0.7297,
-   "gd": 47,
-   "form": "WWLWWL",
+   "pct": 0.7105,
+   "gd": 46,
+   "form": "WLWWLL",
    "rank": 4,
    "drank": 2
   },
@@ -275,6 +275,23 @@
    "drank": 3
   },
   {
+   "team": "NYR",
+   "div": "Metropolitan",
+   "gp": 38,
+   "w": 19,
+   "l": 16,
+   "otl": 3,
+   "row": 19,
+   "gf": 106,
+   "ga": 119,
+   "pts": 41,
+   "pct": 0.5395,
+   "gd": -13,
+   "form": "WWLLLW",
+   "rank": 17,
+   "drank": 4
+  },
+  {
    "team": "WPG",
    "div": "Central",
    "gp": 38,
@@ -288,7 +305,7 @@
    "pct": 0.5395,
    "gd": -3,
    "form": "WWLWWL",
-   "rank": 17,
+   "rank": 18,
    "drank": 7
   },
   {
@@ -305,25 +322,8 @@
    "pct": 0.527,
    "gd": 4,
    "form": "LWLLLL",
-   "rank": 18,
-   "drank": 6
-  },
-  {
-   "team": "NYR",
-   "div": "Metropolitan",
-   "gp": 37,
-   "w": 18,
-   "l": 16,
-   "otl": 3,
-   "row": 18,
-   "gf": 103,
-   "ga": 117,
-   "pts": 39,
-   "pct": 0.527,
-   "gd": -14,
-   "form": "WWWLLL",
    "rank": 19,
-   "drank": 4
+   "drank": 6
   },
   {
    "team": "SJS",
