@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:41:13+09:00",
+ "generated_at": "2026-12-23T09:45:48+09:00",
  "games": [
   {
    "id": 2026020590,
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:30",
-    "secondsRemaining": 330,
-    "running": false,
+    "timeRemaining": "03:26",
+    "secondsRemaining": 206,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:56",
-    "secondsRemaining": 236,
+    "timeRemaining": "01:37",
+    "secondsRemaining": 97,
     "running": true,
     "inIntermission": false
    },
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:34",
-    "secondsRemaining": 94,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:30",
+    "secondsRemaining": 870,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:31",
-    "secondsRemaining": 151,
+    "timeRemaining": "00:30",
+    "secondsRemaining": 30,
     "running": true,
     "inIntermission": false
    },
@@ -116,7 +116,7 @@
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CBJ",
@@ -129,10 +129,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:19",
-    "secondsRemaining": 79,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:48",
+    "secondsRemaining": 888,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -156,10 +156,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:16",
-    "secondsRemaining": 76,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:12",
+    "secondsRemaining": 852,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
