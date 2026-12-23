@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-23T09:35:02+09:00",
+ "generated_at": "2026-12-23T09:41:13+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2051,18 +2051,18 @@
   "2026020596": {
    "gid": "2026020596",
    "match": "WPG @ NSH",
-   "mk": "dog",
-   "key": "dog",
-   "label": "WPG +1.5",
-   "p": 0.6112,
-   "pct": 0.4596,
+   "mk": "two",
+   "key": "home",
+   "label": "NSH 승",
+   "p": 0.6212,
+   "pct": 0.5896,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T10:00:00+09:00",
    "status": "open",
-   "odds": 1.53
+   "odds": 1.63
   },
   "2026020597": {
    "gid": "2026020597",
