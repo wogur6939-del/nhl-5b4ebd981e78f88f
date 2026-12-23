@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-23T09:41:13+09:00",
+ "generated_at": "2026-12-23T09:56:47+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2054,8 +2054,8 @@
    "mk": "two",
    "key": "home",
    "label": "NSH 승",
-   "p": 0.6212,
-   "pct": 0.5896,
+   "p": 0.6306,
+   "pct": 0.6177,
    "top": false,
    "basis": "percentile",
    "variant": "full",
@@ -2070,8 +2070,8 @@
    "mk": "two",
    "key": "home",
    "label": "DAL 승",
-   "p": 0.7305,
-   "pct": 0.8897,
+   "p": 0.7115,
+   "pct": 0.8607,
    "top": true,
    "basis": "percentile",
    "variant": "full",
