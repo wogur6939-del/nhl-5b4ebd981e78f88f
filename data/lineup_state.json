@@ -9639,7 +9639,7 @@
    "home": "PIT",
    "away": "BUF",
    "start": "2026-12-23T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-23T08:35:35+09:00",
    "r": {
     "home": {
