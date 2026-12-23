@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:10:11+09:00",
+ "generated_at": "2026-12-23T09:35:02+09:00",
  "games": [
   {
    "id": 2026020590,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "STL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "TBL",
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:25",
-    "secondsRemaining": 1165,
+    "timeRemaining": "08:42",
+    "secondsRemaining": 522,
     "running": false,
     "inIntermission": false
    },
@@ -39,7 +39,7 @@
    },
    "homeTeam": {
     "abbrev": "NYI",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:06",
-    "secondsRemaining": 1146,
+    "timeRemaining": "05:36",
+    "secondsRemaining": 336,
     "running": false,
     "inIntermission": false
    },
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:22",
-    "secondsRemaining": 1162,
+    "timeRemaining": "05:15",
+    "secondsRemaining": 315,
     "running": false,
     "inIntermission": false
    },
@@ -89,11 +89,11 @@
    "startTimeUTC": "2026-12-23T00:00:00Z",
    "awayTeam": {
     "abbrev": "BUF",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:31",
-    "secondsRemaining": 1111,
+    "timeRemaining": "06:23",
+    "secondsRemaining": 383,
     "running": false,
     "inIntermission": false
    },
@@ -129,8 +129,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:33",
-    "secondsRemaining": 1173,
+    "timeRemaining": "04:51",
+    "secondsRemaining": 291,
     "running": false,
     "inIntermission": false
    },
@@ -147,7 +147,7 @@
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 0
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:11",
-    "secondsRemaining": 1151,
+    "timeRemaining": "03:59",
+    "secondsRemaining": 239,
     "running": true,
     "inIntermission": false
    },
@@ -165,7 +165,7 @@
   },
   {
    "id": 2026020596,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {
@@ -183,7 +183,7 @@
   },
   {
    "id": 2026020597,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {
@@ -201,7 +201,7 @@
   },
   {
    "id": 2026020598,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-23T01:00:00Z",
    "awayTeam": {

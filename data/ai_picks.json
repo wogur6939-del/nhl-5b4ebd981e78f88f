@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-23T09:10:11+09:00",
+ "generated_at": "2026-12-23T09:35:02+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2070,11 +2070,11 @@
    "mk": "two",
    "key": "home",
    "label": "DAL 승",
-   "p": 0.7213,
-   "pct": 0.9249,
+   "p": 0.7305,
+   "pct": 0.8897,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T10:00:00+09:00",
    "status": "open",
@@ -2083,18 +2083,18 @@
   "2026020598": {
    "gid": "2026020598",
    "match": "LAK @ MIN",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "MIN 정규승",
-   "p": 0.5533,
-   "pct": 0.7352,
+   "label": "MIN 승",
+   "p": 0.635,
+   "pct": 0.6273,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-23",
    "start": "2026-12-23T10:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.5
   },
   "2026020600": {
    "gid": "2026020600",
