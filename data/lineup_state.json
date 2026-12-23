@@ -9470,7 +9470,7 @@
    "home": "NYR",
    "away": "NJD",
    "start": "2026-12-23T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-23T08:57:17+09:00",
    "r": {
     "home": {
@@ -9977,7 +9977,7 @@
    "home": "DET",
    "away": "TOR",
    "start": "2026-12-23T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-23T08:32:13+09:00",
    "r": {
     "home": {
