@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-24T22:36:31+09:00",
+ "generated_at": "2026-12-25T06:35:47+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2198,8 +2198,8 @@
    "mk": "three",
    "key": "home",
    "label": "MTL 정규승",
-   "p": 0.5574,
-   "pct": 0.7513,
+   "p": 0.5573,
+   "pct": 0.7512,
    "top": false,
    "basis": "percentile",
    "variant": "early",
