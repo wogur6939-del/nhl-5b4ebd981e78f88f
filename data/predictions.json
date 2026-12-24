@@ -1,9 +1,241 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T19:10:15+09:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T19:20:25+09:00",
  "model": {
   "name": "최종 모델 v1"
  },
- "games": [],
+ "games": [
+  {
+   "id": "2026020601",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T08:00:00+09:00",
+   "home": "FLA",
+   "away": "TBL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 4,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020602",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "BOS",
+   "away": "NYI",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020603",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "BUF",
+   "away": "NJD",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020604",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "MTL",
+   "away": "TOR",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020606",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "CAR",
+   "away": "PIT",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 4,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020607",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "NSH",
+   "away": "DET",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020608",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T09:00:00+09:00",
+   "home": "MIN",
+   "away": "WPG",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020605",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T10:00:00+09:00",
+   "home": "WSH",
+   "away": "CBJ",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 4,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020609",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T12:00:00+09:00",
+   "home": "CGY",
+   "away": "VAN",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 4,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020610",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T12:00:00+09:00",
+   "home": "LAK",
+   "away": "UTA",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 4,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020611",
+   "date": "2026-12-26",
+   "start_kst": "2026-12-27T12:00:00+09:00",
+   "home": "SJS",
+   "away": "VGK",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 3,
+     "streak": 1
+    },
+    "away": {
+     "days": 3,
+     "streak": 1
+    }
+   }
+  }
+ ],
  "odds_quota_left": 277
 }
