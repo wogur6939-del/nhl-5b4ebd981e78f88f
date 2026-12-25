@@ -523,7 +523,28 @@
    "start_kst": "2026-12-28T05:00:00+09:00",
    "home": "CHI",
    "away": "PHI",
-   "m": null,
+   "m": {
+    "two": {
+     "p_home": 0.4401
+    },
+    "three": [
+     0.3438,
+     0.1898,
+     0.4665
+    ],
+    "t25": {
+     "home": 0.5602,
+     "away": 0.6334
+    },
+    "t35": {
+     "home": 0.3129,
+     "away": 0.4435
+    },
+    "dog": {
+     "team": "CHI",
+     "p": 0.5583
+    }
+   },
    "picks": [],
    "full": null,
    "odds": null,
@@ -544,7 +565,28 @@
    "start_kst": "2026-12-28T07:00:00+09:00",
    "home": "STL",
    "away": "NYR",
-   "m": null,
+   "m": {
+    "two": {
+     "p_home": 0.5068
+    },
+    "three": [
+     0.4324,
+     0.2052,
+     0.3624
+    ],
+    "t25": {
+     "home": 0.6377,
+     "away": 0.5988
+    },
+    "t35": {
+     "home": 0.4267,
+     "away": 0.3708
+    },
+    "dog": {
+     "team": "NYR",
+     "p": 0.6666
+    }
+   },
    "picks": [],
    "full": null,
    "odds": null,
@@ -565,8 +607,35 @@
    "start_kst": "2026-12-28T08:00:00+09:00",
    "home": "CBJ",
    "away": "EDM",
-   "m": null,
-   "picks": [],
+   "m": {
+    "two": {
+     "p_home": 0.3924
+    },
+    "three": [
+     0.2733,
+     0.2383,
+     0.4884
+    ],
+    "t25": {
+     "home": 0.4415,
+     "away": 0.7265
+    },
+    "t35": {
+     "home": 0.321,
+     "away": 0.422
+    },
+    "dog": {
+     "team": "CBJ",
+     "p": 0.5858
+    }
+   },
+   "picks": [
+    {
+     "mk": "t25",
+     "key": "away",
+     "label": "EDM 2.5 초과"
+    }
+   ],
    "full": null,
    "odds": null,
    "rest": {
@@ -586,8 +655,35 @@
    "start_kst": "2026-12-28T09:00:00+09:00",
    "home": "MTL",
    "away": "DAL",
-   "m": null,
-   "picks": [],
+   "m": {
+    "two": {
+     "p_home": 0.4216
+    },
+    "three": [
+     0.289,
+     0.2238,
+     0.4872
+    ],
+    "t25": {
+     "home": 0.4527,
+     "away": 0.7408
+    },
+    "t35": {
+     "home": 0.3479,
+     "away": 0.4234
+    },
+    "dog": {
+     "team": "MTL",
+     "p": 0.605
+    }
+   },
+   "picks": [
+    {
+     "mk": "t25",
+     "key": "away",
+     "label": "DAL 2.5 초과"
+    }
+   ],
    "full": null,
    "odds": null,
    "rest": {
@@ -607,8 +703,35 @@
    "start_kst": "2026-12-28T09:00:00+09:00",
    "home": "NJD",
    "away": "BOS",
-   "m": null,
-   "picks": [],
+   "m": {
+    "two": {
+     "p_home": 0.627
+    },
+    "three": [
+     0.5394,
+     0.1857,
+     0.2748
+    ],
+    "t25": {
+     "home": 0.7147,
+     "away": 0.5122
+    },
+    "t35": {
+     "home": 0.4916,
+     "away": 0.3123
+    },
+    "dog": {
+     "team": "BOS",
+     "p": 0.6039
+    }
+   },
+   "picks": [
+    {
+     "mk": "t25",
+     "key": "home",
+     "label": "NJD 2.5 초과"
+    }
+   ],
    "full": null,
    "odds": null,
    "rest": {
@@ -628,7 +751,28 @@
    "start_kst": "2026-12-28T09:00:00+09:00",
    "home": "NYI",
    "away": "OTT",
-   "m": null,
+   "m": {
+    "two": {
+     "p_home": 0.3697
+    },
+    "three": [
+     0.249,
+     0.2003,
+     0.5507
+    ],
+    "t25": {
+     "home": 0.5269,
+     "away": 0.6707
+    },
+    "t35": {
+     "home": 0.3183,
+     "away": 0.4452
+    },
+    "dog": {
+     "team": "NYI",
+     "p": 0.6055
+    }
+   },
    "picks": [],
    "full": null,
    "odds": null,
@@ -649,7 +793,28 @@
    "start_kst": "2026-12-28T10:00:00+09:00",
    "home": "ANA",
    "away": "COL",
-   "m": null,
+   "m": {
+    "two": {
+     "p_home": 0.4445
+    },
+    "three": [
+     0.3298,
+     0.1732,
+     0.4971
+    ],
+    "t25": {
+     "home": 0.5566,
+     "away": 0.6629
+    },
+    "t35": {
+     "home": 0.302,
+     "away": 0.4869
+    },
+    "dog": {
+     "team": "ANA",
+     "p": 0.5996
+    }
+   },
    "picks": [],
    "full": null,
    "odds": null,
