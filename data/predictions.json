@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T19:20:25+09:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T19:14:11+09:00",
  "model": {
   "name": "최종 모델 v1"
  },
@@ -513,6 +513,153 @@
     },
     "away": {
      "days": 3,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020612",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T05:00:00+09:00",
+   "home": "CHI",
+   "away": "PHI",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 6,
+     "streak": 1
+    },
+    "away": {
+     "days": 5,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020614",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T07:00:00+09:00",
+   "home": "STL",
+   "away": "NYR",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 4,
+     "streak": 1
+    },
+    "away": {
+     "days": 4,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020613",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T08:00:00+09:00",
+   "home": "CBJ",
+   "away": "EDM",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 0,
+     "streak": 2
+    },
+    "away": {
+     "days": 6,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020615",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T09:00:00+09:00",
+   "home": "MTL",
+   "away": "DAL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 0,
+     "streak": 2
+    },
+    "away": {
+     "days": 4,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020616",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T09:00:00+09:00",
+   "home": "NJD",
+   "away": "BOS",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 0,
+     "streak": 2
+    },
+    "away": {
+     "days": 0,
+     "streak": 2
+    }
+   }
+  },
+  {
+   "id": "2026020617",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T09:00:00+09:00",
+   "home": "NYI",
+   "away": "OTT",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 0,
+     "streak": 2
+    },
+    "away": {
+     "days": 6,
+     "streak": 1
+    }
+   }
+  },
+  {
+   "id": "2026020618",
+   "date": "2026-12-27",
+   "start_kst": "2026-12-28T10:00:00+09:00",
+   "home": "ANA",
+   "away": "COL",
+   "m": null,
+   "picks": [],
+   "full": null,
+   "odds": null,
+   "rest": {
+    "home": {
+     "days": 4,
+     "streak": 1
+    },
+    "away": {
+     "days": 6,
      "streak": 1
     }
    }
