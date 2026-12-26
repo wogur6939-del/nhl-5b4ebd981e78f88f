@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T03:04:17+09:00",
+ "at": "2026-12-27T03:07:43+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,94 @@
   "n": 138,
   "mean_overlap": 17.841
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "BOS": {
+   "ok": true,
+   "src": "Russ Macias",
+   "at": "2026-12-26T15:41:48.451Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYI": {
+   "ok": true,
+   "src": "Russ Macias",
+   "at": "2026-12-26T16:49:14.035Z",
+   "matched": true,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Paul Hamilton",
+   "at": "2026-12-26T15:57:11.017Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Last Game (2026-12-22)",
+   "at": "2026-12-26T17:39:50.051Z",
+   "matched": false,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Eric Engels",
+   "at": "2026-12-26T16:48:27.093Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-26T17:52:58.089Z",
+   "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Walt Ruff",
+   "at": "2026-12-26T15:39:54.184Z",
+   "matched": true,
+   "bad": []
+  },
+  "PIT": {
+   "ok": true,
+   "src": "@PensInsideScoop",
+   "at": "2026-12-26T16:50:37.150Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Max Herz",
+   "at": "2026-12-26T15:55:29.282Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Last Game (2026-12-22)",
+   "at": "2026-12-23T18:39:15.019Z",
+   "matched": false,
+   "bad": []
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Michael Russo",
+   "at": "2026-12-26T16:47:00.139Z",
+   "matched": true,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Mitchell Clinton",
+   "at": "2026-12-26T18:04:44.356Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020604",
+  "2026020608"
+ ]
 }
