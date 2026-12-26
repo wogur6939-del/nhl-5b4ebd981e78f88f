@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T07:04:31+09:00",
+ "at": "2026-12-27T07:07:34+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,87 +12,17 @@
   "mean_overlap": 17.841
  },
  "dfo": {
-  "BOS": {
+  "FLA": {
    "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T15:41:48.451Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T16:49:14.035Z",
-   "matched": true,
-   "bad": []
-  },
-  "BUF": {
-   "ok": true,
-   "src": "Paul Hamilton",
-   "at": "2026-12-26T15:57:11.017Z",
-   "matched": true,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Amanda Stein",
-   "at": "2026-12-26T18:32:03.164Z",
-   "matched": true,
-   "bad": []
-  },
-  "MTL": {
-   "ok": true,
-   "src": "Eric Engels",
-   "at": "2026-12-26T16:48:27.093Z",
-   "matched": true,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "David Alter",
-   "at": "2026-12-26T18:23:39.913Z",
-   "matched": true,
-   "bad": []
-  },
-  "CAR": {
-   "ok": true,
-   "src": "Walt Ruff",
-   "at": "2026-12-26T15:39:54.184Z",
-   "matched": true,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "@PensInsideScoop",
-   "at": "2026-12-26T16:50:37.150Z",
-   "matched": true,
-   "bad": []
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Max Herz",
-   "at": "2026-12-26T15:55:29.282Z",
-   "matched": true,
-   "bad": []
-  },
-  "DET": {
-   "ok": true,
-   "src": "Last Game (2026-12-22)",
-   "at": "2026-12-23T18:39:15.019Z",
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:13:51.692Z",
    "matched": false,
    "bad": []
   },
-  "MIN": {
+  "TBL": {
    "ok": true,
-   "src": "Michael Russo",
-   "at": "2026-12-26T16:47:00.139Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-26T18:04:44.356Z",
+   "src": "Gabby Shirley",
+   "at": "2026-12-26T15:38:32.047Z",
    "matched": true,
    "bad": []
   }
