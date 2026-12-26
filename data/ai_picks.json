@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-26T22:23:45+09:00",
+ "generated_at": "2026-12-27T02:03:37+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2166,11 +2166,11 @@
    "mk": "dog",
    "key": "dog",
    "label": "BOS +1.5",
-   "p": 0.6863,
-   "pct": 0.8941,
-   "top": true,
+   "p": 0.6979,
+   "pct": 0.7956,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-27",
    "start": "2026-12-27T09:00:00+09:00",
    "status": "open",
@@ -2211,18 +2211,18 @@
   "2026020606": {
    "gid": "2026020606",
    "match": "PIT @ CAR",
-   "mk": "t35",
+   "mk": "two",
    "key": "home",
-   "label": "CAR 3.5 초과",
-   "p": 0.587,
-   "pct": 0.9813,
+   "label": "CAR 승",
+   "p": 0.8156,
+   "pct": 0.9867,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-27",
    "start": "2026-12-27T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.29
   },
   "2026020607": {
    "gid": "2026020607",
