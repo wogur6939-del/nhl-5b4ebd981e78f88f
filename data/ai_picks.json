@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-27T03:29:38+09:00",
+ "generated_at": "2026-12-27T03:50:56+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2179,14 +2179,14 @@
   "2026020603": {
    "gid": "2026020603",
    "match": "NJD @ BUF",
-   "mk": "t25",
+   "mk": "three",
    "key": "away",
-   "label": "NJD 2.5 초과",
-   "p": 0.6755,
-   "pct": 0.7821,
+   "label": "NJD 정규승",
+   "p": 0.5049,
+   "pct": 0.6215,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-27",
    "start": "2026-12-27T09:00:00+09:00",
    "status": "open",
