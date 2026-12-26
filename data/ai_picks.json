@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-27T08:41:15+09:00",
+ "generated_at": "2026-12-27T08:47:40+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2199,8 +2199,8 @@
    "mk": "two",
    "key": "home",
    "label": "MTL 승",
-   "p": 0.6519,
-   "pct": 0.6726,
+   "p": 0.6544,
+   "pct": 0.6799,
    "top": false,
    "basis": "percentile",
    "variant": "full",

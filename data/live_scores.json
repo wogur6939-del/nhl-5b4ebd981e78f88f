@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:41:15+09:00",
+ "generated_at": "2026-12-27T08:47:40+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:03",
-    "secondsRemaining": 183,
+    "timeRemaining": "16:09",
+    "secondsRemaining": 969,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
