@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:14:28+09:00",
+ "at": "2026-12-27T06:17:30+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 138,
   "mean_overlap": 17.841
  },
- "dfo": {
-  "WSH": {
-   "ok": true,
-   "src": "Tarik El-Bashir",
-   "at": "2026-12-26T16:45:49.641Z",
-   "matched": true,
-   "bad": []
-  },
-  "CBJ": {
-   "ok": true,
-   "src": "Last Game (2026-12-22)",
-   "at": "2026-12-23T18:37:30.368Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
