@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:05:22+09:00",
+ "at": "2026-12-27T06:08:25+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,51 +11,6 @@
   "n": 138,
   "mean_overlap": 17.841
  },
- "dfo": {
-  "CGY": {
-   "ok": true,
-   "src": "Pat Steinberg",
-   "at": "2026-12-26T18:28:35.668Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Thomas Drance",
-   "at": "2026-12-26T18:37:24.727Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Last Game (2026-12-22)",
-   "at": "2026-12-23T18:49:10.999Z",
-   "matched": false,
-   "bad": []
-  },
-  "UTA": {
-   "ok": true,
-   "src": "Last Game (2026-12-21)",
-   "at": "2026-12-22T15:17:23.480Z",
-   "matched": false,
-   "bad": []
-  },
-  "SJS": {
-   "ok": true,
-   "src": "Max Miller",
-   "at": "2026-12-26T19:20:41.123Z",
-   "matched": true,
-   "bad": []
-  },
-  "VGK": {
-   "ok": true,
-   "src": "Last Game (2026-12-22)",
-   "at": "2026-12-23T18:52:58.290Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
