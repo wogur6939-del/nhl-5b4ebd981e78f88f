@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-27T02:03:37+09:00",
+ "generated_at": "2026-12-27T03:08:31+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2195,18 +2195,18 @@
   "2026020604": {
    "gid": "2026020604",
    "match": "TOR @ MTL",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "MTL 정규승",
-   "p": 0.5574,
-   "pct": 0.7513,
+   "label": "MTL 승",
+   "p": 0.6544,
+   "pct": 0.6799,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-27",
    "start": "2026-12-27T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.54
   },
   "2026020606": {
    "gid": "2026020606",
@@ -2246,11 +2246,11 @@
    "mk": "two",
    "key": "home",
    "label": "MIN 승",
-   "p": 0.6709,
-   "pct": 0.8203,
+   "p": 0.776,
+   "pct": 0.9463,
    "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-27",
    "start": "2026-12-27T09:00:00+09:00",
    "status": "open",
