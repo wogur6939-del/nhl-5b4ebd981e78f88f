@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T03:32:28+09:00",
+ "at": "2026-12-27T03:35:30+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 138,
   "mean_overlap": 17.841
  },
- "dfo": {
-  "FLA": {
-   "ok": true,
-   "src": "Last Game (2026-12-21)",
-   "at": "2026-12-22T15:13:51.692Z",
-   "matched": false,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Gabby Shirley",
-   "at": "2026-12-26T15:38:32.047Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
