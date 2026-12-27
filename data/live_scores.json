@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:09:22+09:00",
+ "generated_at": "2026-12-28T08:18:28+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:44",
-    "secondsRemaining": 884,
+    "timeRemaining": "12:54",
+    "secondsRemaining": 774,
     "running": false,
     "inIntermission": false
    },
@@ -64,7 +64,7 @@
    "startTimeUTC": "2026-12-27T23:00:00Z",
    "awayTeam": {
     "abbrev": "EDM",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CBJ",
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:44",
-    "secondsRemaining": 1184,
+    "timeRemaining": "13:29",
+    "secondsRemaining": 809,
     "running": true,
     "inIntermission": false
    },
