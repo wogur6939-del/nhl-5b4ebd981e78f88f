@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T20:39:17+09:00",
+ "at": "2026-12-27T22:00:49+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {},
+ "dfo": {
+  "CHI": {
+   "ok": true,
+   "src": "Scott Powers",
+   "at": "2026-12-26T18:31:00.925Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Last Game (2026-12-21)",
+   "at": "2026-12-22T15:16:36.579Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
