@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:31:49+09:00",
+ "generated_at": "2026-12-27T09:48:18+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-26T23:00:00Z",
    "awayTeam": {
     "abbrev": "TBL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "FLA",
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:59",
-    "secondsRemaining": 359,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:51",
+    "secondsRemaining": 771,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -35,11 +35,11 @@
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYI",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "BOS",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:49",
-    "secondsRemaining": 589,
-    "running": false,
+    "timeRemaining": "01:55",
+    "secondsRemaining": 115,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -66,7 +66,7 @@
    },
    "homeTeam": {
     "abbrev": "BUF",
-    "score": 0
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:57",
-    "secondsRemaining": 297,
+    "timeRemaining": "11:14",
+    "secondsRemaining": 674,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -89,7 +89,7 @@
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
     "abbrev": "TOR",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MTL",
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:41",
-    "secondsRemaining": 701,
+    "timeRemaining": "05:09",
+    "secondsRemaining": 309,
     "running": false,
     "inIntermission": false
    },
@@ -116,11 +116,11 @@
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -129,10 +129,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:25",
-    "secondsRemaining": 385,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:58",
+    "secondsRemaining": 778,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -156,10 +156,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:45",
-    "secondsRemaining": 345,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "11:39",
+    "secondsRemaining": 699,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:03",
-    "secondsRemaining": 723,
-    "running": false,
+    "timeRemaining": "05:20",
+    "secondsRemaining": 320,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
