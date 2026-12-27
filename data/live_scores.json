@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:09:22+09:00",
+ "generated_at": "2026-12-27T12:15:39+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -149,7 +149,7 @@
   },
   {
    "id": 2026020607,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -225,16 +225,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:48",
-    "secondsRemaining": 828,
-    "running": true,
+    "timeRemaining": "11:21",
+    "secondsRemaining": 681,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020609,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T03:00:00Z",
    "awayTeam": {
@@ -245,9 +245,18 @@
     "abbrev": "CGY",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:44",
+    "secondsRemaining": 1124,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -270,9 +279,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "15:23",
+    "secondsRemaining": 923,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -284,7 +293,7 @@
    "startTimeUTC": "2026-12-27T03:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "SJS",
@@ -297,9 +306,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "16:29",
+    "secondsRemaining": 989,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
