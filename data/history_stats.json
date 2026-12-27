@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T14:25:09+09:00",
+ "generated_at": "2026-12-27T10:44:38+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 125,
-   "hit_model": 0.6630434782608695
+   "n_games": 126,
+   "hit_model": 0.6594594594594595
   },
   "games": [
    {
@@ -4743,6 +4743,40 @@
     "end": "REG",
     "start_kst": "2026-12-23T11:40:00+09:00",
     "dog": "SEA"
+   },
+   {
+    "id": "2026020601",
+    "date": "2026-12-26",
+    "match": "TBL @ FLA",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "TBL +1.5",
+      "p": null,
+      "odds": 1.37,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "FLA",
+    "away": "TBL",
+    "hs": 4,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-27T08:00:00+09:00",
+    "dog": "TBL"
    }
   ]
  }
