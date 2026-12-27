@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T23:26:22+09:00",
+ "at": "2026-12-27T23:26:40+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {
-  "CHI": {
-   "ok": true,
-   "src": "Scott Powers",
-   "at": "2026-12-27T13:27:13.350Z",
-   "matched": true,
-   "bad": []
-  },
-  "PHI": {
-   "ok": true,
-   "src": "Jackie Spiegel",
-   "at": "2026-12-27T13:23:45.239Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
