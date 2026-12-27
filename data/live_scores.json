@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:52+09:00",
+ "generated_at": "2026-12-28T05:27:06+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:31",
-    "secondsRemaining": 1111,
+    "timeRemaining": "10:33",
+    "secondsRemaining": 633,
     "running": true,
     "inIntermission": false
    },
