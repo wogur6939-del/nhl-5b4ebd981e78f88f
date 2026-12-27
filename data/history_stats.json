@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T14:45:08+09:00",
+ "generated_at": "2026-12-28T07:41:54+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 136,
+   "n_games": 137,
    "hit_model": 0.6582914572864321
   },
   "games": [
@@ -5150,6 +5150,31 @@
     "end": "SO",
     "start_kst": "2026-12-27T12:00:00+09:00",
     "dog": "SJS"
+   },
+   {
+    "id": "2026020612",
+    "date": "2026-12-27",
+    "match": "PHI @ CHI",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "CHI",
+    "away": "PHI",
+    "hs": 3,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-28T05:00:00+09:00",
+    "dog": "CHI"
    }
   ]
  }
