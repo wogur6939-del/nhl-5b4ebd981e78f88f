@@ -7104,7 +7104,7 @@
    "home": "CGY",
    "away": "VAN",
    "start": "2026-12-27T03:00:00Z",
-   "state": "CRIT",
+   "state": "OVER",
    "at": "2026-12-27T11:56:37+09:00",
    "r": {
     "home": {
@@ -7273,7 +7273,7 @@
    "home": "LAK",
    "away": "UTA",
    "start": "2026-12-27T03:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-27T11:34:56+09:00",
    "r": {
     "home": {
