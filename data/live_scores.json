@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:58:12+09:00",
+ "generated_at": "2026-12-28T07:10:25+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -14,23 +14,23 @@
     "abbrev": "CHI",
     "score": 0
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:49",
-    "secondsRemaining": 169,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "14:07",
+    "secondsRemaining": 847,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020614,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T22:00:00Z",
    "awayTeam": {
@@ -41,9 +41,18 @@
     "abbrev": "STL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:42",
+    "secondsRemaining": 1122,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
