@@ -5752,7 +5752,7 @@
    "home": "FLA",
    "away": "TBL",
    "start": "2026-12-26T23:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-27T07:54:04+09:00",
    "r": {
     "home": {
