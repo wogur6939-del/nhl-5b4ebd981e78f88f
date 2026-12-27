@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:19:24+09:00",
+ "generated_at": "2026-12-27T09:31:49+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 2
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:10",
-    "secondsRemaining": 730,
-    "running": false,
+    "timeRemaining": "05:59",
+    "secondsRemaining": 359,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:32",
-    "secondsRemaining": 872,
-    "running": true,
+    "timeRemaining": "09:49",
+    "secondsRemaining": 589,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:26",
-    "secondsRemaining": 686,
-    "running": true,
+    "timeRemaining": "04:57",
+    "secondsRemaining": 297,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:03",
-    "secondsRemaining": 1083,
+    "timeRemaining": "11:41",
+    "secondsRemaining": 701,
     "running": false,
     "inIntermission": false
    },
@@ -129,8 +129,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:37",
-    "secondsRemaining": 757,
+    "timeRemaining": "06:25",
+    "secondsRemaining": 385,
     "running": true,
     "inIntermission": false
    },
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:31",
-    "secondsRemaining": 811,
+    "timeRemaining": "05:45",
+    "secondsRemaining": 345,
     "running": true,
     "inIntermission": false
    },
@@ -170,7 +170,7 @@
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
     "abbrev": "WPG",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "MIN",
@@ -183,8 +183,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:08",
-    "secondsRemaining": 1088,
+    "timeRemaining": "12:03",
+    "secondsRemaining": 723,
     "running": false,
     "inIntermission": false
    },
@@ -192,7 +192,7 @@
   },
   {
    "id": 2026020605,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T01:00:00Z",
    "awayTeam": {
