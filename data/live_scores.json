@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:10:25+09:00",
+ "generated_at": "2026-12-28T07:13:42+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "CHI",
-    "score": 0
+    "score": 1
    },
    "period": 3,
    "periodDescriptor": {
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:07",
-    "secondsRemaining": 847,
+    "timeRemaining": "11:34",
+    "secondsRemaining": 694,
     "running": true,
     "inIntermission": false
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:42",
-    "secondsRemaining": 1122,
+    "timeRemaining": "16:51",
+    "secondsRemaining": 1011,
     "running": true,
     "inIntermission": false
    },
