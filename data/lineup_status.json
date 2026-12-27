@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T06:47:46+09:00",
+ "at": "2026-12-28T06:51:06+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,24 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Jeremy Rutherford",
+   "at": "2026-12-27T21:38:00.959Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Mollie Walker",
+   "at": "2026-12-27T21:39:37.245Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020614",
+  "2026020615"
+ ]
 }
