@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T05:58:26+09:00",
+ "at": "2026-12-28T05:58:44+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,51 +11,6 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {
-  "MTL": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-27T16:30:36.933Z",
-   "matched": false,
-   "bad": [
-    "Florian Xhekaj"
-   ]
-  },
-  "DAL": {
-   "ok": true,
-   "src": "DFO Projections",
-   "at": "2026-12-27T17:29:20.816Z",
-   "matched": true,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Kristy Flannery",
-   "at": "2026-12-26T23:51:10.498Z",
-   "matched": true,
-   "bad": []
-  },
-  "BOS": {
-   "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T23:39:28.487Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T23:40:48.005Z",
-   "matched": true,
-   "bad": []
-  },
-  "OTT": {
-   "ok": true,
-   "src": "Andrew Wilimek",
-   "at": "2026-12-27T16:49:44.132Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
