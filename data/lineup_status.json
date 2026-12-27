@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T00:33:28+09:00",
+ "at": "2026-12-28T00:45:32+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {},
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Lou Korac",
+   "at": "2026-12-27T01:51:57.714Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Colin Stephenson",
+   "at": "2026-12-26T16:48:03.892Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
