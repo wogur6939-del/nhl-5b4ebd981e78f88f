@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T07:04:03+09:00",
+ "at": "2026-12-28T07:07:07+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,38 +12,17 @@
   "mean_overlap": 17.851
  },
  "dfo": {
-  "DAL": {
+  "CBJ": {
    "ok": true,
-   "src": "DFO Projections",
-   "at": "2026-12-27T17:29:20.816Z",
-   "matched": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:36:37.867Z",
+   "matched": false,
    "bad": []
   },
-  "NJD": {
+  "EDM": {
    "ok": true,
-   "src": "Kristy Flannery",
-   "at": "2026-12-26T23:51:10.498Z",
-   "matched": true,
-   "bad": []
-  },
-  "BOS": {
-   "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T23:39:28.487Z",
-   "matched": true,
-   "bad": []
-  },
-  "NYI": {
-   "ok": true,
-   "src": "Russ Macias",
-   "at": "2026-12-26T23:40:48.005Z",
-   "matched": true,
-   "bad": []
-  },
-  "OTT": {
-   "ok": true,
-   "src": "Andrew Wilimek",
-   "at": "2026-12-27T16:49:44.132Z",
+   "src": "Bob Stauffer",
+   "at": "2026-12-27T01:51:16.974Z",
    "matched": true,
    "bad": []
   }
