@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:31:04+09:00",
+ "generated_at": "2026-12-27T11:32:22+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -37,7 +37,7 @@
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
     "abbrev": "NYI",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "BOS",
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:12",
-    "secondsRemaining": 252,
-    "running": true,
+    "timeRemaining": "03:33",
+    "secondsRemaining": 213,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -106,8 +106,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:27",
-    "secondsRemaining": 687,
+    "timeRemaining": "10:12",
+    "secondsRemaining": 612,
     "running": true,
     "inIntermission": false
    },
@@ -124,7 +124,7 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 7
+    "score": 8
    },
    "period": 3,
    "periodDescriptor": {
@@ -133,8 +133,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:34",
-    "secondsRemaining": 94,
+    "timeRemaining": "01:17",
+    "secondsRemaining": 77,
     "running": true,
     "inIntermission": false
    },
@@ -160,9 +160,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:24",
-    "secondsRemaining": 264,
-    "running": true,
+    "timeRemaining": "03:25",
+    "secondsRemaining": 205,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -187,8 +187,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:49",
-    "secondsRemaining": 469,
+    "timeRemaining": "06:35",
+    "secondsRemaining": 395,
     "running": true,
     "inIntermission": false
    },
@@ -205,7 +205,7 @@
    },
    "homeTeam": {
     "abbrev": "WSH",
-    "score": 4
+    "score": 5
    },
    "period": 2,
    "periodDescriptor": {
@@ -214,8 +214,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:26",
-    "secondsRemaining": 326,
+    "timeRemaining": "05:07",
+    "secondsRemaining": 307,
     "running": false,
     "inIntermission": false
    },
