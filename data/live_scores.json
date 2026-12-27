@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:35:19+09:00",
+ "generated_at": "2026-12-27T11:38:20+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:47",
-    "secondsRemaining": 167,
-    "running": false,
+    "timeRemaining": "01:52",
+    "secondsRemaining": 112,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -106,16 +106,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:30",
-    "secondsRemaining": 450,
-    "running": true,
+    "timeRemaining": "05:59",
+    "secondsRemaining": 359,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020606,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -138,7 +138,9 @@
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020607,
@@ -151,7 +153,7 @@
    },
    "homeTeam": {
     "abbrev": "NSH",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -160,16 +162,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:59",
-    "secondsRemaining": 119,
-    "running": false,
+    "timeRemaining": "00:21",
+    "secondsRemaining": 21,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020608,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -187,8 +189,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:56",
-    "secondsRemaining": 356,
+    "timeRemaining": "04:36",
+    "secondsRemaining": 276,
     "running": false,
     "inIntermission": false
    },
@@ -214,8 +216,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:38",
-    "secondsRemaining": 218,
+    "timeRemaining": "01:36",
+    "secondsRemaining": 96,
     "running": true,
     "inIntermission": false
    },
