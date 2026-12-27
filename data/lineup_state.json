@@ -6090,7 +6090,7 @@
    "home": "BUF",
    "away": "NJD",
    "start": "2026-12-27T00:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-27T08:54:16+09:00",
    "r": {
     "home": {
