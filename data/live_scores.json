@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:13:31+09:00",
+ "generated_at": "2026-12-27T09:19:24+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:17",
-    "secondsRemaining": 917,
+    "timeRemaining": "12:10",
+    "secondsRemaining": 730,
     "running": false,
     "inIntermission": false
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:12",
-    "secondsRemaining": 1032,
+    "timeRemaining": "14:32",
+    "secondsRemaining": 872,
     "running": true,
     "inIntermission": false
    },
@@ -75,16 +75,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:17",
-    "secondsRemaining": 977,
-    "running": false,
+    "timeRemaining": "11:26",
+    "secondsRemaining": 686,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020604,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -95,9 +95,18 @@
     "abbrev": "MTL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:03",
+    "secondsRemaining": 1083,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -120,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:05",
-    "secondsRemaining": 1025,
-    "running": false,
+    "timeRemaining": "12:37",
+    "secondsRemaining": 757,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -147,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:14",
-    "secondsRemaining": 974,
+    "timeRemaining": "13:31",
+    "secondsRemaining": 811,
     "running": true,
     "inIntermission": false
    },
@@ -156,7 +165,7 @@
   },
   {
    "id": 2026020608,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -167,9 +176,18 @@
     "abbrev": "MIN",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "18:08",
+    "secondsRemaining": 1088,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
