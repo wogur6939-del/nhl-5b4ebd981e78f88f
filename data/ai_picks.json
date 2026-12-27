@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-28T07:10:25+09:00",
+ "generated_at": "2026-12-28T07:31:54+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2379,18 +2379,18 @@
   "2026020613": {
    "gid": "2026020613",
    "match": "EDM @ CBJ",
-   "mk": "two",
+   "mk": "three",
    "key": "away",
-   "label": "EDM 승",
-   "p": 0.6054,
-   "pct": 0.5815,
+   "label": "EDM 정규승",
+   "p": 0.5514,
+   "pct": 0.777,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-28",
    "start": "2026-12-28T08:00:00+09:00",
    "status": "open",
-   "odds": 1.57
+   "odds": null
   },
   "2026020615": {
    "gid": "2026020615",
