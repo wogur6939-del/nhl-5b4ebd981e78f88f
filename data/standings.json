@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T10:44:38+09:00",
- "n_games": 601,
+ "generated_at": "2026-12-27T11:31:04+09:00",
+ "n_games": 602,
  "teams": [
   {
    "team": "EDM",
@@ -56,17 +56,17 @@
   {
    "team": "NJD",
    "div": "Metropolitan",
-   "gp": 38,
+   "gp": 39,
    "w": 27,
-   "l": 11,
+   "l": 12,
    "otl": 0,
    "row": 25,
-   "gf": 152,
-   "ga": 106,
+   "gf": 153,
+   "ga": 111,
    "pts": 54,
-   "pct": 0.7105,
-   "gd": 46,
-   "form": "WLWWLL",
+   "pct": 0.6923,
+   "gd": 42,
+   "form": "LWWLLL",
    "rank": 4,
    "drank": 2
   },
@@ -190,6 +190,23 @@
    "drank": 5
   },
   {
+   "team": "BUF",
+   "div": "Atlantic",
+   "gp": 38,
+   "w": 20,
+   "l": 13,
+   "otl": 5,
+   "row": 20,
+   "gf": 126,
+   "ga": 122,
+   "pts": 45,
+   "pct": 0.5921,
+   "gd": 4,
+   "form": "WWWWWW",
+   "rank": 12,
+   "drank": 3
+  },
+  {
    "team": "TBL",
    "div": "Atlantic",
    "gp": 38,
@@ -203,8 +220,8 @@
    "pct": 0.5921,
    "gd": 1,
    "form": "LWWLLL",
-   "rank": 12,
-   "drank": 3
+   "rank": 13,
+   "drank": 4
   },
   {
    "team": "UTA",
@@ -220,7 +237,7 @@
    "pct": 0.5769,
    "gd": -6,
    "form": "WWLWLL",
-   "rank": 13,
+   "rank": 14,
    "drank": 6
   },
   {
@@ -237,23 +254,6 @@
    "pct": 0.5789,
    "gd": -4,
    "form": "LWWLWL",
-   "rank": 14,
-   "drank": 4
-  },
-  {
-   "team": "BUF",
-   "div": "Atlantic",
-   "gp": 37,
-   "w": 19,
-   "l": 13,
-   "otl": 5,
-   "row": 19,
-   "gf": 121,
-   "ga": 121,
-   "pts": 43,
-   "pct": 0.5811,
-   "gd": 0,
-   "form": "WWWWWW",
    "rank": 15,
    "drank": 5
   },
