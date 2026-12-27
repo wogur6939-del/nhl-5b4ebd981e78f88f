@@ -62398,5 +62398,44 @@
   "ga": 3,
   "winner": "WPG",
   "end": "REG"
+ },
+ {
+  "id": 2026020609,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-26",
+  "ny_day": "2026-12-26",
+  "home": "CGY",
+  "away": "VAN",
+  "gf": 2,
+  "ga": 1,
+  "winner": "CGY",
+  "end": "REG"
+ },
+ {
+  "id": 2026020610,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-26",
+  "ny_day": "2026-12-26",
+  "home": "LAK",
+  "away": "UTA",
+  "gf": 4,
+  "ga": 0,
+  "winner": "LAK",
+  "end": "REG"
+ },
+ {
+  "id": 2026020611,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-26",
+  "ny_day": "2026-12-26",
+  "home": "SJS",
+  "away": "VGK",
+  "gf": 3,
+  "ga": 3,
+  "winner": "SJS",
+  "end": "SO"
  }
 ]
