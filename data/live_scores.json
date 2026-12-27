@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:50:47+09:00",
+ "generated_at": "2026-12-27T11:56:56+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020603,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T00:00:00Z",
    "awayTeam": {
@@ -101,15 +101,15 @@
     "abbrev": "MTL",
     "score": 2
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:50",
-    "secondsRemaining": 50,
+    "timeRemaining": "03:46",
+    "secondsRemaining": 226,
     "running": true,
     "inIntermission": false
    },
@@ -222,8 +222,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:56",
-    "secondsRemaining": 476,
+    "timeRemaining": "01:58",
+    "secondsRemaining": 118,
     "running": false,
     "inIntermission": true
    },
