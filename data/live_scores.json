@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:37:36+09:00",
+ "generated_at": "2026-12-28T08:40:47+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:39",
-    "secondsRemaining": 279,
+    "timeRemaining": "03:04",
+    "secondsRemaining": 184,
     "running": true,
     "inIntermission": false
    },
@@ -68,7 +68,7 @@
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:43",
-    "secondsRemaining": 163,
+    "timeRemaining": "01:59",
+    "secondsRemaining": 119,
     "running": false,
     "inIntermission": false
    },

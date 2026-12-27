@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-28T08:37:36+09:00",
+ "generated_at": "2026-12-28T08:40:47+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2413,18 +2413,18 @@
   "2026020616": {
    "gid": "2026020616",
    "match": "BOS @ NJD",
-   "mk": "three",
+   "mk": "two",
    "key": "home",
-   "label": "NJD 정규승",
-   "p": 0.5252,
-   "pct": 0.6353,
-   "top": false,
+   "label": "NJD 승",
+   "p": 0.7064,
+   "pct": 0.8535,
+   "top": true,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-28",
    "start": "2026-12-28T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.52
   },
   "2026020617": {
    "gid": "2026020617",
