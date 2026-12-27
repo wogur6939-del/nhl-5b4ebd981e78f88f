@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:26:38+09:00",
+ "generated_at": "2026-12-28T08:34:40+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -37,7 +37,7 @@
    "startTimeUTC": "2026-12-27T22:00:00Z",
    "awayTeam": {
     "abbrev": "NYR",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "STL",
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:42",
-    "secondsRemaining": 582,
+    "timeRemaining": "05:55",
+    "secondsRemaining": 355,
     "running": false,
     "inIntermission": false
    },
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:57",
-    "secondsRemaining": 597,
+    "timeRemaining": "04:05",
+    "secondsRemaining": 245,
     "running": true,
     "inIntermission": false
    },
@@ -86,7 +86,7 @@
   },
   {
    "id": 2026020615,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
@@ -104,7 +104,7 @@
   },
   {
    "id": 2026020616,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
@@ -122,7 +122,7 @@
   },
   {
    "id": 2026020617,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {

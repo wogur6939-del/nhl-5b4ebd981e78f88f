@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-28T08:18:28+09:00",
+ "generated_at": "2026-12-28T08:34:40+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2397,18 +2397,18 @@
   "2026020615": {
    "gid": "2026020615",
    "match": "DAL @ MTL",
-   "mk": "three",
+   "mk": "t25",
    "key": "away",
-   "label": "DAL 정규승",
-   "p": 0.4872,
-   "pct": 0.4627,
+   "label": "DAL 2.5 초과",
+   "p": 0.5755,
+   "pct": 0.4122,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-28",
    "start": "2026-12-28T09:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.69
   },
   "2026020616": {
    "gid": "2026020616",
@@ -2432,11 +2432,11 @@
    "mk": "three",
    "key": "away",
    "label": "OTT 정규승",
-   "p": 0.5532,
-   "pct": 0.7319,
+   "p": 0.5009,
+   "pct": 0.6135,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-28",
    "start": "2026-12-28T09:00:00+09:00",
    "status": "open",
