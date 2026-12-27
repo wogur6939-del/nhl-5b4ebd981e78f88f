@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:48:18+09:00",
+ "generated_at": "2026-12-27T10:08:52+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -14,17 +14,17 @@
     "abbrev": "FLA",
     "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:51",
-    "secondsRemaining": 771,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "17:20",
+    "secondsRemaining": 1040,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -41,16 +41,16 @@
     "abbrev": "BOS",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:55",
-    "secondsRemaining": 115,
-    "running": true,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -68,17 +68,17 @@
     "abbrev": "BUF",
     "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:14",
-    "secondsRemaining": 674,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "15:18",
+    "secondsRemaining": 918,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -102,10 +102,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:09",
-    "secondsRemaining": 309,
+    "timeRemaining": "10:44",
+    "secondsRemaining": 644,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -122,17 +122,17 @@
     "abbrev": "CAR",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:58",
-    "secondsRemaining": 778,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "16:26",
+    "secondsRemaining": 986,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -149,17 +149,17 @@
     "abbrev": "NSH",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:39",
-    "secondsRemaining": 699,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "15:45",
+    "secondsRemaining": 945,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -183,16 +183,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:20",
-    "secondsRemaining": 320,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "05:27",
+    "secondsRemaining": 327,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
   {
    "id": 2026020605,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T01:00:00Z",
    "awayTeam": {
@@ -203,9 +203,18 @@
     "abbrev": "WSH",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
