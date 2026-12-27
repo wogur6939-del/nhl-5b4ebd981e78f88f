@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:22:09+09:00",
+ "generated_at": "2026-12-27T14:16:24+09:00",
  "games": [
   {
    "id": 2026020601,
@@ -207,7 +207,7 @@
   },
   {
    "id": 2026020605,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T01:00:00Z",
    "awayTeam": {
@@ -241,21 +241,21 @@
    "startTimeUTC": "2026-12-27T03:00:00Z",
    "awayTeam": {
     "abbrev": "VAN",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CGY",
-    "score": 0
+    "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:17",
-    "secondsRemaining": 617,
+    "timeRemaining": "12:02",
+    "secondsRemaining": 722,
     "running": true,
     "inIntermission": false
    },
@@ -272,17 +272,17 @@
    },
    "homeTeam": {
     "abbrev": "LAK",
-    "score": 1
+    "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:29",
-    "secondsRemaining": 569,
+    "timeRemaining": "12:25",
+    "secondsRemaining": 745,
     "running": false,
     "inIntermission": false
    },
@@ -299,17 +299,17 @@
    },
    "homeTeam": {
     "abbrev": "SJS",
-    "score": 2
+    "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:47",
-    "secondsRemaining": 527,
+    "timeRemaining": "06:53",
+    "secondsRemaining": 413,
     "running": false,
     "inIntermission": false
    },
