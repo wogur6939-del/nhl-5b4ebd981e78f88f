@@ -7273,7 +7273,7 @@
    "home": "LAK",
    "away": "UTA",
    "start": "2026-12-27T03:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-27T11:34:56+09:00",
    "r": {
     "home": {
@@ -7442,7 +7442,7 @@
    "home": "SJS",
    "away": "VGK",
    "start": "2026-12-27T03:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-27T11:44:15+09:00",
    "r": {
     "home": {
