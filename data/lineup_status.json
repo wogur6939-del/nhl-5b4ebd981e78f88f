@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T08:43:38+09:00",
+ "at": "2026-12-28T08:46:41+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {},
+ "dfo": {
+  "ANA": {
+   "ok": true,
+   "src": "Zach Cavanagh",
+   "at": "2026-12-27T02:49:47.052Z",
+   "matched": true,
+   "bad": []
+  },
+  "COL": {
+   "ok": true,
+   "src": "Last Game (2026-12-20)",
+   "at": "2026-12-21T15:44:57.178Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
