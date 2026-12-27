@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T08:18:13+09:00",
+ "at": "2026-12-28T08:21:18+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,18 +11,6 @@
   "n": 154,
   "mean_overlap": 17.851
  },
- "dfo": {
-  "MTL": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-27T16:30:36.933Z",
-   "matched": false,
-   "bad": [
-    "Florian Xhekaj"
-   ]
-  }
- },
- "todo": [
-  "2026020615"
- ]
+ "dfo": {},
+ "todo": []
 }
