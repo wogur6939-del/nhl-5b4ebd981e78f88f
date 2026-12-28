@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T11:44:56+09:00",
+ "generated_at": "2026-12-28T11:51:17+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 140,
-   "hit_model": 0.6584158415841584
+   "n_games": 142,
+   "hit_model": 0.6519607843137255
   },
   "games": [
    {
@@ -5277,6 +5277,74 @@
     "end": "OT",
     "start_kst": "2026-12-28T09:00:00+09:00",
     "dog": "MTL"
+   },
+   {
+    "id": "2026020616",
+    "date": "2026-12-27",
+    "match": "BOS @ NJD",
+    "ai": [
+     {
+      "mk": "two",
+      "key": "home",
+      "label": "NJD 승",
+      "p": null,
+      "odds": 1.52,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "NJD",
+    "away": "BOS",
+    "hs": 1,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-28T09:00:00+09:00",
+    "dog": "BOS"
+   },
+   {
+    "id": "2026020617",
+    "date": "2026-12-27",
+    "match": "OTT @ NYI",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "OTT 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "NYI",
+    "away": "OTT",
+    "hs": 2,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2026-12-28T09:00:00+09:00",
+    "dog": "NYI"
    }
   ]
  }
