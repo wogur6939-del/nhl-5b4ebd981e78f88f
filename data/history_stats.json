@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T07:41:54+09:00",
+ "generated_at": "2026-12-28T09:45:34+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 137,
-   "hit_model": 0.6582914572864321
+   "n_games": 138,
+   "hit_model": 0.66
   },
   "games": [
    {
@@ -5175,6 +5175,40 @@
     "end": "REG",
     "start_kst": "2026-12-28T05:00:00+09:00",
     "dog": "CHI"
+   },
+   {
+    "id": "2026020614",
+    "date": "2026-12-27",
+    "match": "NYR @ STL",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "NYR +1.5",
+      "p": null,
+      "odds": 1.44,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "STL",
+    "away": "NYR",
+    "hs": 2,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-28T07:00:00+09:00",
+    "dog": "NYR"
    }
   ]
  }
