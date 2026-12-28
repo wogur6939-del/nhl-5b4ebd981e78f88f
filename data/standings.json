@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-28T09:45:34+09:00",
- "n_games": 613,
+ "generated_at": "2026-12-28T10:37:41+09:00",
+ "n_games": 614,
  "teams": [
+  {
+   "team": "EDM",
+   "div": "Pacific",
+   "gp": 40,
+   "w": 28,
+   "l": 8,
+   "otl": 4,
+   "row": 26,
+   "gf": 145,
+   "ga": 108,
+   "pts": 60,
+   "pct": 0.75,
+   "gd": 37,
+   "form": "WLWWWW",
+   "rank": 1,
+   "drank": 1
+  },
   {
    "team": "CAR",
    "div": "Metropolitan",
@@ -16,23 +33,6 @@
    "pct": 0.7973,
    "gd": 72,
    "form": "WWLWLW",
-   "rank": 1,
-   "drank": 1
-  },
-  {
-   "team": "EDM",
-   "div": "Pacific",
-   "gp": 39,
-   "w": 27,
-   "l": 8,
-   "otl": 4,
-   "row": 25,
-   "gf": 141,
-   "ga": 105,
-   "pts": 58,
-   "pct": 0.7436,
-   "gd": 36,
-   "form": "WWLWWW",
    "rank": 2,
    "drank": 1
   },
@@ -377,6 +377,23 @@
    "drank": 4
   },
   {
+   "team": "CBJ",
+   "div": "Metropolitan",
+   "gp": 38,
+   "w": 18,
+   "l": 18,
+   "otl": 2,
+   "row": 14,
+   "gf": 108,
+   "ga": 127,
+   "pts": 38,
+   "pct": 0.5,
+   "gd": -19,
+   "form": "WWWWLL",
+   "rank": 23,
+   "drank": 6
+  },
+  {
    "team": "SEA",
    "div": "Pacific",
    "gp": 36,
@@ -390,25 +407,8 @@
    "pct": 0.5139,
    "gd": -11,
    "form": "LWLLLL",
-   "rank": 23,
-   "drank": 5
-  },
-  {
-   "team": "CBJ",
-   "div": "Metropolitan",
-   "gp": 37,
-   "w": 18,
-   "l": 18,
-   "otl": 1,
-   "row": 14,
-   "gf": 105,
-   "ga": 123,
-   "pts": 37,
-   "pct": 0.5,
-   "gd": -18,
-   "form": "LWWWWL",
    "rank": 24,
-   "drank": 6
+   "drank": 5
   },
   {
    "team": "PHI",
