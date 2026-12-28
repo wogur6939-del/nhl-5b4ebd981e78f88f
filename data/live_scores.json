@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:14:28+09:00",
+ "generated_at": "2026-12-28T09:33:15+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -41,7 +41,7 @@
    },
    "homeTeam": {
     "abbrev": "STL",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:43",
-    "secondsRemaining": 883,
-    "running": true,
+    "timeRemaining": "05:28",
+    "secondsRemaining": 328,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -77,9 +77,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:37",
-    "secondsRemaining": 577,
-    "running": false,
+    "timeRemaining": "01:13",
+    "secondsRemaining": 73,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -91,11 +91,11 @@
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -104,8 +104,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:45",
-    "secondsRemaining": 945,
+    "timeRemaining": "08:16",
+    "secondsRemaining": 496,
     "running": false,
     "inIntermission": false
    },
@@ -118,7 +118,7 @@
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NJD",
@@ -131,8 +131,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:10",
-    "secondsRemaining": 970,
+    "timeRemaining": "05:23",
+    "secondsRemaining": 323,
     "running": false,
     "inIntermission": false
    },
@@ -145,7 +145,7 @@
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
     "abbrev": "OTT",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -158,8 +158,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:44",
-    "secondsRemaining": 1064,
+    "timeRemaining": "07:51",
+    "secondsRemaining": 471,
     "running": false,
     "inIntermission": false
    },
@@ -167,7 +167,7 @@
   },
   {
    "id": 2026020618,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T01:00:00Z",
    "awayTeam": {
