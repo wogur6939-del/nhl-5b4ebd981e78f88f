@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:35:31+09:00",
+ "generated_at": "2026-12-29T05:59:39+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "MIN",
-    "score": 2
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:53",
-    "secondsRemaining": 293,
+    "timeRemaining": "01:44",
+    "secondsRemaining": 104,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
