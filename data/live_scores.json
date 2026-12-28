@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:37:41+09:00",
+ "generated_at": "2026-12-28T11:09:44+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020613,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-27T23:00:00Z",
    "awayTeam": {
@@ -100,18 +100,18 @@
    },
    "homeTeam": {
     "abbrev": "MTL",
-    "score": 1
+    "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:42",
-    "secondsRemaining": 162,
-    "running": true,
+    "timeRemaining": "12:41",
+    "secondsRemaining": 761,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -123,22 +123,22 @@
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "NJD",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:44",
-    "secondsRemaining": 44,
-    "running": true,
+    "timeRemaining": "13:37",
+    "secondsRemaining": 817,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -156,16 +156,16 @@
     "abbrev": "NYI",
     "score": 2
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:32",
-    "secondsRemaining": 332,
-    "running": false,
+    "timeRemaining": "17:52",
+    "secondsRemaining": 1072,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -177,21 +177,21 @@
    "startTimeUTC": "2026-12-28T01:00:00Z",
    "awayTeam": {
     "abbrev": "COL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "ANA",
-    "score": 1
+    "score": 2
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:27",
-    "secondsRemaining": 267,
+    "timeRemaining": "18:08",
+    "secondsRemaining": 1088,
     "running": true,
     "inIntermission": false
    },
