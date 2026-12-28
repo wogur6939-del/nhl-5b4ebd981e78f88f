@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:45:34+09:00",
+ "generated_at": "2026-12-28T09:54:48+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -72,17 +72,17 @@
     "abbrev": "CBJ",
     "score": 1
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:38",
-    "secondsRemaining": 398,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "19:13",
+    "secondsRemaining": 1153,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -106,10 +106,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:26",
-    "secondsRemaining": 86,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "09:09",
+    "secondsRemaining": 549,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -133,10 +133,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:25",
-    "secondsRemaining": 25,
+    "timeRemaining": "08:54",
+    "secondsRemaining": 534,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -160,10 +160,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:19",
-    "secondsRemaining": 19,
+    "timeRemaining": "08:16",
+    "secondsRemaining": 496,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
