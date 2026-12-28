@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:58:30+09:00",
+ "generated_at": "2026-12-28T12:46:15+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -91,7 +91,7 @@
   },
   {
    "id": 2026020615,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
@@ -121,7 +121,7 @@
   },
   {
    "id": 2026020616,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
@@ -150,7 +150,7 @@
   },
   {
    "id": 2026020617,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T00:00:00Z",
    "awayTeam": {
@@ -179,30 +179,32 @@
   },
   {
    "id": 2026020618,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T01:00:00Z",
    "awayTeam": {
     "abbrev": "COL",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "ANA",
-    "score": 2
+    "score": 4
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:22",
-    "secondsRemaining": 322,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }
