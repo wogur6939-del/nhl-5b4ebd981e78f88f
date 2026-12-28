@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T05:35:05+09:00",
+ "at": "2026-12-29T05:38:20+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,97 +11,6 @@
   "n": 160,
   "mean_overlap": 17.85
  },
- "dfo": {
-  "BUF": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-28T20:17:10.829Z",
-   "matched": true,
-   "bad": []
-  },
-  "DET": {
-   "ok": true,
-   "src": "Last Game (2026-12-26)",
-   "at": "2026-12-27T15:33:59.894Z",
-   "matched": false,
-   "bad": []
-  },
-  "FLA": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-28T16:50:04.389Z",
-   "matched": true,
-   "bad": []
-  },
-  "NSH": {
-   "ok": true,
-   "src": "Nick Kieser",
-   "at": "2026-12-28T20:13:31.403Z",
-   "matched": true,
-   "bad": []
-  },
-  "WSH": {
-   "ok": true,
-   "src": "Sammi Silber",
-   "at": "2026-12-28T20:02:46.302Z",
-   "matched": true,
-   "bad": []
-  },
-  "EDM": {
-   "ok": true,
-   "src": "Last Game (2026-12-27)",
-   "at": "2026-12-28T15:00:21.699Z",
-   "matched": false,
-   "bad": []
-  },
-  "CAR": {
-   "ok": true,
-   "src": "Last Game (2026-12-26)",
-   "at": "2026-12-27T15:35:37.622Z",
-   "matched": false,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Last Game (2026-12-26)",
-   "at": "2026-12-27T15:27:46.120Z",
-   "matched": false,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-28T16:49:22.351Z",
-   "matched": true,
-   "bad": []
-  },
-  "SJS": {
-   "ok": true,
-   "src": "Sheng Peng",
-   "at": "2026-12-28T19:52:58.412Z",
-   "matched": true,
-   "bad": []
-  },
-  "VAN": {
-   "ok": true,
-   "src": "Jeff Paterson",
-   "at": "2026-12-27T20:32:05.462Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Zach Dooley",
-   "at": "2026-12-28T20:20:02.341Z",
-   "matched": true,
-   "bad": []
-  }
- },
- "todo": [
-  "2026020620",
-  "2026020621",
-  "2026020625"
- ]
+ "dfo": {},
+ "todo": []
 }
