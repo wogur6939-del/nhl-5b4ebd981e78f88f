@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T02:45:58+09:00",
+ "at": "2026-12-29T03:04:04+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,93 @@
   "n": 160,
   "mean_overlap": 17.85
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "MIN": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-28T17:59:26.134Z",
+   "matched": true,
+   "bad": []
+  },
+  "VGK": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:24:59.651Z",
+   "matched": false,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Rachel Lenzi",
+   "at": "2026-12-27T17:07:59.728Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:33:59.894Z",
+   "matched": false,
+   "bad": []
+  },
+  "FLA": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-28T16:50:04.389Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Nick Kieser",
+   "at": "2026-12-27T17:27:10.459Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Sammi Silber",
+   "at": "2026-12-27T16:48:47.140Z",
+   "matched": true,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "Last Game (2026-12-27)",
+   "at": "2026-12-28T15:00:21.699Z",
+   "matched": false,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:35:37.622Z",
+   "matched": false,
+   "bad": []
+  },
+  "TBL": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:27:46.120Z",
+   "matched": false,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Mitchell Clinton",
+   "at": "2026-12-28T16:49:22.351Z",
+   "matched": true,
+   "bad": []
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:26:20.035Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020619"
+ ]
 }
