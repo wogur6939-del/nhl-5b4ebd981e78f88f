@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:16:53+09:00",
+ "generated_at": "2026-12-29T05:35:31+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -8,11 +8,11 @@
    "startTimeUTC": "2026-12-28T19:00:00Z",
    "awayTeam": {
     "abbrev": "VGK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MIN",
-    "score": 1
+    "score": 2
    },
    "period": 2,
    "periodDescriptor": {
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:55",
-    "secondsRemaining": 775,
+    "timeRemaining": "04:53",
+    "secondsRemaining": 293,
     "running": false,
     "inIntermission": false
    },
