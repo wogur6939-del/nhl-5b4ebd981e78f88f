@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:01:42+09:00",
+ "generated_at": "2026-12-28T10:06:57+09:00",
  "games": [
   {
    "id": 2026020612,
@@ -79,9 +79,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:31",
-    "secondsRemaining": 931,
-    "running": false,
+    "timeRemaining": "10:37",
+    "secondsRemaining": 637,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -99,17 +99,17 @@
     "abbrev": "MTL",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:08",
-    "secondsRemaining": 128,
+    "timeRemaining": "18:59",
+    "secondsRemaining": 1139,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -126,17 +126,17 @@
     "abbrev": "NJD",
     "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:51",
-    "secondsRemaining": 111,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "18:58",
+    "secondsRemaining": 1138,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -153,23 +153,23 @@
     "abbrev": "NYI",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:17",
-    "secondsRemaining": 77,
+    "timeRemaining": "19:07",
+    "secondsRemaining": 1147,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020618,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-28T01:00:00Z",
    "awayTeam": {
@@ -180,9 +180,18 @@
     "abbrev": "ANA",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
