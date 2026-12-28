@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T08:42:28+09:00",
+ "at": "2026-12-29T08:48:34+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,33 @@
   "n": 160,
   "mean_overlap": 17.85
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "WPG": {
+   "ok": true,
+   "src": "Connor Hrabchak",
+   "at": "2026-12-28T23:46:30.427Z",
+   "matched": true,
+   "bad": []
+  },
+  "VAN": {
+   "ok": true,
+   "src": "Jeff Paterson",
+   "at": "2026-12-27T20:32:05.462Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "LAK": {
+   "ok": true,
+   "src": "Zach Dooley",
+   "at": "2026-12-28T20:20:02.341Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020620",
+  "2026020624"
+ ]
 }
