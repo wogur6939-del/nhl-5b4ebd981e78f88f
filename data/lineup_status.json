@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T08:12:48+09:00",
+ "at": "2026-12-30T08:31:09+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,145 @@
   "n": 168,
   "mean_overlap": 17.851
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "MTL": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T16:40:06.743Z",
+   "matched": true,
+   "bad": []
+  },
+  "DAL": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T17:24:43.851Z",
+   "matched": true,
+   "bad": []
+  },
+  "TBL": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T15:13:18.212Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T21:21:11.692Z",
+   "matched": true,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Vince Mercogliano",
+   "at": "2026-12-28T18:39:38.932Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:48:58.714Z",
+   "matched": false,
+   "bad": []
+  },
+  "PIT": {
+   "ok": true,
+   "src": "Pens Inside Scoop",
+   "at": "2026-12-28T16:43:38.970Z",
+   "matched": true,
+   "bad": []
+  },
+  "CHI": {
+   "ok": true,
+   "src": "Ben Pope",
+   "at": "2026-12-29T21:33:13.737Z",
+   "matched": true,
+   "bad": []
+  },
+  "VGK": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:46:11.075Z",
+   "matched": false,
+   "bad": []
+  },
+  "CGY": {
+   "ok": true,
+   "src": "Pat Steinberg",
+   "at": "2026-12-28T19:06:29.903Z",
+   "matched": true,
+   "bad": []
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T23:24:22.540Z",
+   "matched": true,
+   "bad": []
+  },
+  "COL": {
+   "ok": true,
+   "src": "@HockeyMtnHighCO",
+   "at": "2026-12-28T19:55:06.550Z",
+   "matched": true,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "Chris Pinkert",
+   "at": "2026-12-29T18:08:51.137Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Brogan Houston",
+   "at": "2026-12-28T19:09:36.974Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-29T19:24:26.374Z",
+   "matched": true,
+   "bad": []
+  },
+  "SEA": {
+   "ok": true,
+   "src": "Sound of Hockey",
+   "at": "2026-12-28T19:08:05.913Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Last Game (2026-12-27)",
+   "at": "2026-12-28T14:58:47.253Z",
+   "matched": false,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Derek Lee",
+   "at": "2026-12-28T20:21:23.324Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:26:01.466Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020626",
+  "2026020627",
+  "2026020630",
+  "2026020632"
+ ]
 }
