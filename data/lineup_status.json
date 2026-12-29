@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T23:50:10+09:00",
+ "at": "2026-12-30T02:00:33+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,15 @@
   "n": 168,
   "mean_overlap": 17.851
  },
- "dfo": {},
+ "dfo": {
+  "MTL": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations (HTTP Error 403: Forbidden)"
+  },
+  "CBJ": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations (HTTP Error 403: Forbidden)"
+  }
+ },
  "todo": []
 }
