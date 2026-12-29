@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:47:57+09:00",
+ "at": "2026-12-30T05:51:00+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,32 +12,74 @@
   "mean_overlap": 17.851
  },
  "dfo": {
-  "COL": {
+  "MTL": {
    "ok": true,
-   "src": "@HockeyMtnHighCO",
-   "at": "2026-12-28T19:55:06.550Z",
+   "src": "Projected",
+   "at": "2026-12-29T16:40:06.743Z",
    "matched": true,
    "bad": []
   },
-  "STL": {
+  "CBJ": {
    "ok": true,
-   "src": "Chris Pinkert",
-   "at": "2026-12-29T18:08:51.137Z",
+   "src": "Projected",
+   "at": "2026-12-29T17:57:18.998Z",
    "matched": true,
    "bad": []
   },
-  "UTA": {
+  "OTT": {
    "ok": true,
-   "src": "Brogan Houston",
-   "at": "2026-12-28T19:09:36.974Z",
+   "src": "Andrew Wilimek",
+   "at": "2026-12-29T15:56:44.949Z",
    "matched": true,
    "bad": []
   },
-  "NJD": {
+  "DAL": {
    "ok": true,
-   "src": "Amanda Stein",
-   "at": "2026-12-29T19:24:26.374Z",
+   "src": "Projected",
+   "at": "2026-12-29T17:24:43.851Z",
    "matched": true,
+   "bad": []
+  },
+  "TBL": {
+   "ok": true,
+   "src": "Projected",
+   "at": "2026-12-29T15:13:18.212Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:50:54.780Z",
+   "matched": false,
+   "bad": []
+  },
+  "NYR": {
+   "ok": true,
+   "src": "Vince Mercogliano",
+   "at": "2026-12-28T18:39:38.932Z",
+   "matched": true,
+   "bad": []
+  },
+  "DET": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:48:58.714Z",
+   "matched": false,
+   "bad": []
+  },
+  "PIT": {
+   "ok": true,
+   "src": "Pens Inside Scoop",
+   "at": "2026-12-28T16:43:38.970Z",
+   "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:54:27.553Z",
+   "matched": false,
    "bad": []
   }
  },
