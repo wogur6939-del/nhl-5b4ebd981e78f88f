@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:05:00+09:00",
+ "at": "2026-12-30T05:05:22+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,35 +11,6 @@
   "n": 168,
   "mean_overlap": 17.851
  },
- "dfo": {
-  "COL": {
-   "ok": true,
-   "src": "@HockeyMtnHighCO",
-   "at": "2026-12-28T19:55:06.550Z",
-   "matched": true,
-   "bad": []
-  },
-  "STL": {
-   "ok": true,
-   "src": "Chris Pinkert",
-   "at": "2026-12-29T18:08:51.137Z",
-   "matched": true,
-   "bad": []
-  },
-  "UTA": {
-   "ok": true,
-   "src": "Brogan Houston",
-   "at": "2026-12-28T19:09:36.974Z",
-   "matched": true,
-   "bad": []
-  },
-  "NJD": {
-   "ok": true,
-   "src": "Amanda Stein",
-   "at": "2026-12-29T19:24:26.374Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
