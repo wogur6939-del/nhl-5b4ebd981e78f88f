@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:20:21+09:00",
+ "generated_at": "2026-12-29T09:43:21+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -51,9 +51,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:03",
-    "secondsRemaining": 723,
-    "running": true,
+    "timeRemaining": "02:13",
+    "secondsRemaining": 133,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -78,8 +78,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:30",
-    "secondsRemaining": 690,
+    "timeRemaining": "03:48",
+    "secondsRemaining": 228,
     "running": false,
     "inIntermission": false
    },
@@ -92,11 +92,11 @@
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
     "abbrev": "EDM",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "WSH",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -105,8 +105,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:38",
-    "secondsRemaining": 818,
+    "timeRemaining": "03:19",
+    "secondsRemaining": 199,
     "running": false,
     "inIntermission": false
    },
@@ -123,7 +123,7 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -132,8 +132,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:38",
-    "secondsRemaining": 758,
+    "timeRemaining": "01:45",
+    "secondsRemaining": 105,
     "running": true,
     "inIntermission": false
    },
@@ -146,7 +146,7 @@
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
     "abbrev": "SJS",
-    "score": 1
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "WPG",
@@ -159,9 +159,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:14",
-    "secondsRemaining": 914,
-    "running": true,
+    "timeRemaining": "02:54",
+    "secondsRemaining": 174,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
