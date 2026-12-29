@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:59:39+09:00",
+ "generated_at": "2026-12-29T13:59:20+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -33,7 +33,7 @@
   },
   {
    "id": 2026020620,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -62,7 +62,7 @@
   },
   {
    "id": 2026020621,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -92,7 +92,7 @@
   },
   {
    "id": 2026020622,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -121,7 +121,7 @@
   },
   {
    "id": 2026020623,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -150,7 +150,7 @@
   },
   {
    "id": 2026020624,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -184,21 +184,21 @@
    "startTimeUTC": "2026-12-29T02:30:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 1
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "VAN",
-    "score": 1
+    "score": 2
    },
-   "period": 1,
+   "period": 3,
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:12",
-    "secondsRemaining": 672,
+    "timeRemaining": "08:09",
+    "secondsRemaining": 489,
     "running": false,
     "inIntermission": false
    },
