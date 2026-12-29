@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T04:40:23+09:00",
+ "at": "2026-12-30T04:43:27+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,20 +12,36 @@
   "mean_overlap": 17.851
  },
  "dfo": {
-  "SEA": {
+  "COL": {
    "ok": true,
-   "src": "Sound of Hockey",
-   "at": "2026-12-28T19:08:05.913Z",
+   "src": "@HockeyMtnHighCO",
+   "at": "2026-12-28T19:55:06.550Z",
    "matched": true,
    "bad": []
   },
-  "PHI": {
+  "STL": {
    "ok": true,
-   "src": "Last Game (2026-12-27)",
-   "at": "2026-12-28T14:58:47.253Z",
-   "matched": false,
+   "src": "Chris Pinkert",
+   "at": "2026-12-29T18:08:51.137Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Brogan Houston",
+   "at": "2026-12-28T19:09:36.974Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-29T19:24:26.374Z",
+   "matched": true,
    "bad": []
   }
  },
- "todo": []
+ "todo": [
+  "2026020634"
+ ]
 }
