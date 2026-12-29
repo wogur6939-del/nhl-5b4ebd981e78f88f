@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:07:45+09:00",
+ "generated_at": "2026-12-29T09:20:21+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -51,9 +51,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "12:03",
+    "secondsRemaining": 723,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -78,8 +78,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "11:30",
+    "secondsRemaining": 690,
     "running": false,
     "inIntermission": false
    },
@@ -92,11 +92,11 @@
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
     "abbrev": "EDM",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "WSH",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -105,8 +105,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "13:38",
+    "secondsRemaining": 818,
     "running": false,
     "inIntermission": false
    },
@@ -123,6 +123,33 @@
    },
    "homeTeam": {
     "abbrev": "CAR",
+    "score": 1
+   },
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "12:38",
+    "secondsRemaining": 758,
+    "running": true,
+    "inIntermission": false
+   },
+   "gameOutcome": null
+  },
+  {
+   "id": 2026020624,
+   "gameState": "LIVE",
+   "gameType": 2,
+   "startTimeUTC": "2026-12-29T00:00:00Z",
+   "awayTeam": {
+    "abbrev": "SJS",
+    "score": 1
+   },
+   "homeTeam": {
+    "abbrev": "WPG",
     "score": 0
    },
    "period": 1,
@@ -132,29 +159,11 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "15:14",
+    "secondsRemaining": 914,
+    "running": true,
     "inIntermission": false
    },
-   "gameOutcome": null
-  },
-  {
-   "id": 2026020624,
-   "gameState": "PRE",
-   "gameType": 2,
-   "startTimeUTC": "2026-12-29T00:00:00Z",
-   "awayTeam": {
-    "abbrev": "SJS",
-    "score": 0
-   },
-   "homeTeam": {
-    "abbrev": "WPG",
-    "score": 0
-   },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
    "gameOutcome": null
   },
   {
