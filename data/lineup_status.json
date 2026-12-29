@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T04:09:49+09:00",
+ "at": "2026-12-30T04:22:12+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,35 @@
   "n": 168,
   "mean_overlap": 17.851
  },
- "dfo": {},
+ "dfo": {
+  "COL": {
+   "ok": true,
+   "src": "@HockeyMtnHighCO",
+   "at": "2026-12-28T19:55:06.550Z",
+   "matched": true,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "Chris Pinkert",
+   "at": "2026-12-29T18:08:51.137Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Brogan Houston",
+   "at": "2026-12-28T19:09:36.974Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Last Game (2026-12-27)",
+   "at": "2026-12-28T15:15:23.335Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
