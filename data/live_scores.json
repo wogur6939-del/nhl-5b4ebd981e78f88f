@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:47:06+09:00",
+ "generated_at": "2026-12-29T11:56:14+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -62,7 +62,7 @@
   },
   {
    "id": 2026020621,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -71,7 +71,7 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 2
+    "score": 3
    },
    "period": 4,
    "periodDescriptor": {
@@ -80,12 +80,15 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:00",
-    "secondsRemaining": 300,
+    "timeRemaining": "02:16",
+    "secondsRemaining": 136,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT",
+    "otPeriods": 1
+   }
   },
   {
    "id": 2026020622,
@@ -181,7 +184,7 @@
    "startTimeUTC": "2026-12-29T02:30:00Z",
    "awayTeam": {
     "abbrev": "LAK",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "VAN",
@@ -194,9 +197,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:08",
-    "secondsRemaining": 1088,
-    "running": true,
+    "timeRemaining": "12:52",
+    "secondsRemaining": 772,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null

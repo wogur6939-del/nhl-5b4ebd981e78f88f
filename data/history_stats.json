@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T11:47:06+09:00",
+ "generated_at": "2026-12-29T11:56:14+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 148,
-   "hit_model": 0.6619718309859155
+   "n_games": 149,
+   "hit_model": 0.6635514018691588
   },
   "games": [
    {
@@ -5574,6 +5574,40 @@
     "end": "REG",
     "start_kst": "2026-12-29T09:00:00+09:00",
     "dog": "SJS"
+   },
+   {
+    "id": "2026020621",
+    "date": "2026-12-28",
+    "match": "NSH @ FLA",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "home",
+      "label": "FLA 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": false,
+     "three:away": false,
+     "three:draw": true,
+     "t25:home": true,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "FLA",
+    "away": "NSH",
+    "hs": 3,
+    "as": 2,
+    "end": "OT",
+    "start_kst": "2026-12-29T09:00:00+09:00",
+    "dog": "NSH"
    }
   ]
  }
