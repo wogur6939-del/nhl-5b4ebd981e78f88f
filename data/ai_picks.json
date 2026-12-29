@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-30T05:16:07+09:00",
+ "generated_at": "2026-12-30T06:44:44+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2629,18 +2629,18 @@
   "2026020628": {
    "gid": "2026020628",
    "match": "NSH @ TBL",
-   "mk": "two",
-   "key": "home",
-   "label": "TBL 승",
-   "p": 0.672,
-   "pct": 0.8275,
-   "top": true,
+   "mk": "dog",
+   "key": "dog",
+   "label": "NSH +1.5",
+   "p": 0.6951,
+   "pct": 0.7831,
+   "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2026-12-30",
    "start": "2026-12-30T09:00:00+09:00",
    "status": "open",
-   "odds": 1.83
+   "odds": 1.41
   },
   "2026020629": {
    "gid": "2026020629",
