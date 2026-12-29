@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:40:59+09:00",
+ "generated_at": "2026-12-29T11:47:06+09:00",
  "games": [
   {
    "id": 2026020619,
@@ -33,12 +33,12 @@
   },
   {
    "id": 2026020620,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
     "abbrev": "DET",
-    "score": 5
+    "score": 6
    },
    "homeTeam": {
     "abbrev": "BUF",
@@ -51,12 +51,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:39",
-    "secondsRemaining": 99,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020621,
@@ -71,15 +73,15 @@
     "abbrev": "FLA",
     "score": 2
    },
-   "period": 3,
+   "period": 4,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 4,
+    "periodType": "OT",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:15",
-    "secondsRemaining": 195,
+    "timeRemaining": "05:00",
+    "secondsRemaining": 300,
     "running": false,
     "inIntermission": false
    },
@@ -87,7 +89,7 @@
   },
   {
    "id": 2026020622,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -105,12 +107,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:16",
-    "secondsRemaining": 16,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020623,
@@ -143,7 +147,7 @@
   },
   {
    "id": 2026020624,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-29T00:00:00Z",
    "awayTeam": {
@@ -161,12 +165,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:04",
-    "secondsRemaining": 4,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020625,
@@ -188,9 +194,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "18:08",
+    "secondsRemaining": 1088,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
