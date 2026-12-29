@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T09:01:09+09:00",
+ "at": "2026-12-29T09:10:34+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 160,
   "mean_overlap": 17.85
  },
- "dfo": {},
+ "dfo": {
+  "VAN": {
+   "ok": true,
+   "src": "Jeff Paterson",
+   "at": "2026-12-27T20:32:05.462Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "LAK": {
+   "ok": true,
+   "src": "Zach Dooley",
+   "at": "2026-12-28T20:20:02.341Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
