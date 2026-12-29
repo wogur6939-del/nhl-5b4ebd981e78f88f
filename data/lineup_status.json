@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T03:20:34+09:00",
+ "at": "2026-12-30T03:23:37+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,75 +12,31 @@
   "mean_overlap": 17.851
  },
  "dfo": {
-  "MTL": {
+  "CHI": {
    "ok": true,
-   "src": "Projected",
-   "at": "2026-12-29T16:40:06.743Z",
+   "src": "Ben Pope",
+   "at": "2026-12-28T17:54:42.627Z",
    "matched": true,
    "bad": []
   },
-  "CBJ": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-29T17:57:18.998Z",
-   "matched": true,
-   "bad": []
-  },
-  "OTT": {
-   "ok": true,
-   "src": "Andrew Wilimek",
-   "at": "2026-12-29T15:56:44.949Z",
-   "matched": true,
-   "bad": []
-  },
-  "DAL": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-29T17:24:43.851Z",
-   "matched": true,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Projected",
-   "at": "2026-12-29T15:13:18.212Z",
-   "matched": false,
-   "bad": [
-    "Dominic James"
-   ]
-  },
-  "NSH": {
+  "VGK": {
    "ok": true,
    "src": "Last Game (2026-12-28)",
-   "at": "2026-12-29T14:50:54.780Z",
+   "at": "2026-12-29T14:46:11.075Z",
    "matched": false,
    "bad": []
   },
-  "NYR": {
+  "CGY": {
    "ok": true,
-   "src": "Vince Mercogliano",
-   "at": "2026-12-28T18:39:38.932Z",
+   "src": "Pat Steinberg",
+   "at": "2026-12-28T19:06:29.903Z",
    "matched": true,
    "bad": []
   },
-  "DET": {
+  "SJS": {
    "ok": true,
    "src": "Last Game (2026-12-28)",
-   "at": "2026-12-29T14:48:58.714Z",
-   "matched": false,
-   "bad": []
-  },
-  "PIT": {
-   "ok": true,
-   "src": "Pens Inside Scoop",
-   "at": "2026-12-28T16:43:38.970Z",
-   "matched": true,
-   "bad": []
-  },
-  "CAR": {
-   "ok": true,
-   "src": "Last Game (2026-12-28)",
-   "at": "2026-12-29T14:54:27.553Z",
+   "at": "2026-12-29T14:55:22.613Z",
    "matched": false,
    "bad": []
   }
