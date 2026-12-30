@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T02:53:37+09:00",
+ "at": "2026-12-31T02:56:58+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,22 +12,20 @@
   "mean_overlap": 17.843
  },
  "dfo": {
-  "BOS": {
+  "NYI": {
    "ok": true,
-   "src": "Belle Fraser",
-   "at": "2026-12-29T15:57:27.542Z",
+   "src": "Stefen Rosner",
+   "at": "2026-12-29T16:14:07.548Z",
    "matched": true,
    "bad": []
   },
-  "EDM": {
+  "WSH": {
    "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-30T17:52:12.709Z",
-   "matched": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:53:15.347Z",
+   "matched": false,
    "bad": []
   }
  },
- "todo": [
-  "2026020639"
- ]
+ "todo": []
 }
