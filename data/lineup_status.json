@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T05:44:57+09:00",
+ "at": "2026-12-31T05:48:00+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,34 +12,22 @@
   "mean_overlap": 17.843
  },
  "dfo": {
-  "BOS": {
+  "NYI": {
    "ok": true,
-   "src": "Belle Fraser",
-   "at": "2026-12-29T15:57:27.542Z",
+   "src": "Stefen Rosner",
+   "at": "2026-12-30T20:37:45.108Z",
    "matched": true,
    "bad": []
   },
-  "EDM": {
+  "WSH": {
    "ok": true,
-   "src": "Bob Stauffer",
-   "at": "2026-12-30T17:52:12.709Z",
+   "src": "Sammi Silber",
+   "at": "2026-12-30T20:36:53.813Z",
    "matched": true,
-   "bad": []
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Last Game (2026-12-28)",
-   "at": "2026-12-29T14:57:18.896Z",
-   "matched": false,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T15:12:52.065Z",
-   "matched": false,
    "bad": []
   }
  },
- "todo": []
+ "todo": [
+  "2026020637"
+ ]
 }
