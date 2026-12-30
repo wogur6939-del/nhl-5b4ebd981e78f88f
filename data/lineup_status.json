@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T09:55:11+09:00",
+ "at": "2026-12-30T09:58:15+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,58 @@
   "n": 168,
   "mean_overlap": 17.851
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "STL": {
+   "ok": true,
+   "src": "Chris Pinkert",
+   "at": "2026-12-29T18:08:51.137Z",
+   "matched": true,
+   "bad": []
+  },
+  "UTA": {
+   "ok": true,
+   "src": "Brogan Houston",
+   "at": "2026-12-28T19:09:36.974Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2026-12-29T19:24:26.374Z",
+   "matched": true,
+   "bad": []
+  },
+  "SEA": {
+   "ok": true,
+   "src": "Sound of Hockey",
+   "at": "2026-12-28T19:08:05.913Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Last Game (2026-12-27)",
+   "at": "2026-12-28T14:58:47.253Z",
+   "matched": false,
+   "bad": []
+  },
+  "ANA": {
+   "ok": true,
+   "src": "Derek Lee",
+   "at": "2026-12-28T20:21:23.324Z",
+   "matched": true,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Last Game (2026-12-26)",
+   "at": "2026-12-27T15:26:01.466Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020633"
+ ]
 }
