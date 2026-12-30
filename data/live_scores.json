@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:36:12+09:00",
+ "generated_at": "2026-12-30T10:39:25+09:00",
  "games": [
   {
    "id": 2026020626,
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:46",
-    "secondsRemaining": 106,
+    "timeRemaining": "16:01",
+    "secondsRemaining": 961,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:01",
-    "secondsRemaining": 181,
-    "running": false,
+    "timeRemaining": "01:32",
+    "secondsRemaining": 92,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:05",
-    "secondsRemaining": 365,
-    "running": false,
+    "timeRemaining": "04:53",
+    "secondsRemaining": 293,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:38",
-    "secondsRemaining": 458,
+    "timeRemaining": "05:07",
+    "secondsRemaining": 307,
     "running": true,
     "inIntermission": false
    },
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:41",
-    "secondsRemaining": 341,
-    "running": true,
+    "timeRemaining": "04:09",
+    "secondsRemaining": 249,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:00",
-    "secondsRemaining": 240,
+    "timeRemaining": "00:47",
+    "secondsRemaining": 47,
     "running": true,
     "inIntermission": false
    },
@@ -174,7 +174,7 @@
    },
    "homeTeam": {
     "abbrev": "CGY",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:54",
-    "secondsRemaining": 474,
-    "running": true,
+    "timeRemaining": "06:06",
+    "secondsRemaining": 366,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
