@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:34:12+09:00",
+ "at": "2026-12-31T01:52:39+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 178,
   "mean_overlap": 17.843
  },
- "dfo": {},
+ "dfo": {
+  "NYI": {
+   "ok": true,
+   "src": "Stefen Rosner",
+   "at": "2026-12-29T16:14:07.548Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:53:15.347Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
