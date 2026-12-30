@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-30T10:21:07+09:00",
+ "generated_at": "2026-12-30T10:36:12+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2719,8 +2719,8 @@
    "mk": "three",
    "key": "home",
    "label": "COL 정규승",
-   "p": 0.6917,
-   "pct": 0.9752,
+   "p": 0.6916,
+   "pct": 0.9751,
    "top": true,
    "basis": "percentile",
    "variant": "full",
