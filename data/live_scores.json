@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:42:38+09:00",
+ "generated_at": "2026-12-30T10:51:53+09:00",
  "games": [
   {
    "id": 2026020626,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:57",
-    "secondsRemaining": 777,
+    "timeRemaining": "03:43",
+    "secondsRemaining": 223,
     "running": false,
     "inIntermission": true
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:35",
-    "secondsRemaining": 995,
+    "timeRemaining": "07:25",
+    "secondsRemaining": 445,
     "running": false,
     "inIntermission": true
    },
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:19",
-    "secondsRemaining": 259,
+    "timeRemaining": "13:58",
+    "secondsRemaining": 838,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:50",
-    "secondsRemaining": 290,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
@@ -129,10 +129,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "02:53",
-    "secondsRemaining": 173,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "11:49",
+    "secondsRemaining": 709,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -156,8 +156,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:40",
-    "secondsRemaining": 880,
+    "timeRemaining": "05:27",
+    "secondsRemaining": 327,
     "running": false,
     "inIntermission": true
    },
@@ -183,9 +183,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:58",
-    "secondsRemaining": 358,
-    "running": false,
+    "timeRemaining": "00:13",
+    "secondsRemaining": 13,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
