@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T02:26:01+09:00",
+ "at": "2026-12-31T02:32:05+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 178,
   "mean_overlap": 17.843
  },
- "dfo": {},
+ "dfo": {
+  "BOS": {
+   "ok": true,
+   "src": "Belle Fraser",
+   "at": "2026-12-29T15:57:27.542Z",
+   "matched": true,
+   "bad": []
+  },
+  "EDM": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:52:29.025Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
