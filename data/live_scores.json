@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:33:05+09:00",
+ "generated_at": "2026-12-31T08:36:33+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-30T21:00:00Z",
    "awayTeam": {
     "abbrev": "WSH",
-    "score": 3
+    "score": 4
    },
    "homeTeam": {
     "abbrev": "NYI",
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:58",
-    "secondsRemaining": 118,
+    "timeRemaining": "00:08",
+    "secondsRemaining": 8,
     "running": true,
     "inIntermission": false
    },
