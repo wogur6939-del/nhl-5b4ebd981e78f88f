@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T08:19:11+09:00",
+ "at": "2026-12-31T08:28:46+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,15 @@
   "n": 178,
   "mean_overlap": 17.843
  },
- "dfo": {},
+ "dfo": {
+  "FLA": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations (HTTP Error 403: Forbidden)"
+  },
+  "BUF": {
+   "ok": false,
+   "err": "요청 실패: https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations (HTTP Error 403: Forbidden)"
+  }
+ },
  "todo": []
 }
