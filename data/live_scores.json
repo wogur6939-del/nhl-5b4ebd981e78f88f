@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:54:39+09:00",
+ "generated_at": "2026-12-30T11:55:18+09:00",
  "games": [
   {
    "id": 2026020626,
@@ -191,8 +191,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:50",
-    "secondsRemaining": 770,
+    "timeRemaining": "12:16",
+    "secondsRemaining": 736,
     "running": false,
     "inIntermission": true
    },
@@ -218,8 +218,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:01",
-    "secondsRemaining": 841,
+    "timeRemaining": "13:27",
+    "secondsRemaining": 807,
     "running": false,
     "inIntermission": true
    },
@@ -245,8 +245,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:49",
-    "secondsRemaining": 649,
+    "timeRemaining": "10:15",
+    "secondsRemaining": 615,
     "running": false,
     "inIntermission": true
    },
@@ -272,8 +272,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:16",
-    "secondsRemaining": 916,
+    "timeRemaining": "14:43",
+    "secondsRemaining": 883,
     "running": true,
     "inIntermission": false
    },
