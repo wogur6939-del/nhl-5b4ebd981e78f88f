@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-30T09:36:46+09:00",
+ "generated_at": "2026-12-30T09:39:56+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2685,8 +2685,8 @@
    "mk": "three",
    "key": "away",
    "label": "VGK 정규승",
-   "p": 0.5097,
-   "pct": 0.6398,
+   "p": 0.5237,
+   "pct": 0.6844,
    "top": false,
    "basis": "percentile",
    "variant": "full",
