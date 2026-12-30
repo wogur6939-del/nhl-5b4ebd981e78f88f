@@ -6090,7 +6090,7 @@
    "home": "MTL",
    "away": "CBJ",
    "start": "2026-12-30T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-30T08:34:34+09:00",
    "r": {
     "home": {
@@ -6259,7 +6259,7 @@
    "home": "OTT",
    "away": "DAL",
    "start": "2026-12-30T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-30T08:50:05+09:00",
    "r": {
     "home": {
@@ -6428,7 +6428,7 @@
    "home": "TBL",
    "away": "NSH",
    "start": "2026-12-30T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-30T08:50:05+09:00",
    "r": {
     "home": {
@@ -6597,7 +6597,7 @@
    "home": "NYR",
    "away": "DET",
    "start": "2026-12-30T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-30T08:50:05+09:00",
    "r": {
     "home": {
@@ -6766,7 +6766,7 @@
    "home": "PIT",
    "away": "CAR",
    "start": "2026-12-30T00:00:00Z",
-   "state": "PRE",
+   "state": "LIVE",
    "at": "2026-12-30T08:34:34+09:00",
    "r": {
     "home": {
