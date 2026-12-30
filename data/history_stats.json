@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T11:38:40+09:00",
+ "generated_at": "2026-12-30T11:41:46+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 151,
-   "hit_model": 0.6651376146788991
+   "n_games": 152,
+   "hit_model": 0.6681818181818182
   },
   "games": [
    {
@@ -5694,6 +5694,48 @@
     "end": "REG",
     "start_kst": "2026-12-30T09:00:00+09:00",
     "dog": "OTT"
+   },
+   {
+    "id": "2026020630",
+    "date": "2026-12-29",
+    "match": "CAR @ PIT",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "CAR 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "away",
+      "label": "CAR 3.5 초과",
+      "p": null,
+      "odds": 1.71,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "PIT",
+    "away": "CAR",
+    "hs": 4,
+    "as": 7,
+    "end": "REG",
+    "start_kst": "2026-12-30T09:00:00+09:00",
+    "dog": "PIT"
    }
   ]
  }
