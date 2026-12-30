@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:33:39+09:00",
+ "generated_at": "2026-12-30T09:36:46+09:00",
  "games": [
   {
    "id": 2026020626,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2026-12-30T00:00:00Z",
    "awayTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "MTL",
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:11",
-    "secondsRemaining": 251,
-    "running": true,
+    "timeRemaining": "01:52",
+    "secondsRemaining": 112,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -39,7 +39,7 @@
    },
    "homeTeam": {
     "abbrev": "OTT",
-    "score": 3
+    "score": 4
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:22",
-    "secondsRemaining": 442,
-    "running": true,
+    "timeRemaining": "05:14",
+    "secondsRemaining": 314,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:55",
-    "secondsRemaining": 535,
-    "running": false,
+    "timeRemaining": "06:18",
+    "secondsRemaining": 378,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:01",
-    "secondsRemaining": 541,
-    "running": false,
+    "timeRemaining": "07:40",
+    "secondsRemaining": 460,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -116,7 +116,7 @@
    "startTimeUTC": "2026-12-30T00:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -129,9 +129,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:23",
-    "secondsRemaining": 383,
-    "running": true,
+    "timeRemaining": "05:40",
+    "secondsRemaining": 340,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
