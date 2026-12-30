@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T11:41:46+09:00",
+ "generated_at": "2026-12-30T11:45:21+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 152,
-   "hit_model": 0.6681818181818182
+   "n_games": 153,
+   "hit_model": 0.669683257918552
   },
   "games": [
    {
@@ -5736,6 +5736,40 @@
     "end": "REG",
     "start_kst": "2026-12-30T09:00:00+09:00",
     "dog": "PIT"
+   },
+   {
+    "id": "2026020626",
+    "date": "2026-12-29",
+    "match": "CBJ @ MTL",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "CBJ +1.5",
+      "p": null,
+      "odds": 1.44,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": true
+    },
+    "home": "MTL",
+    "away": "CBJ",
+    "hs": 3,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2026-12-30T09:00:00+09:00",
+    "dog": "CBJ"
    }
   ]
  }
