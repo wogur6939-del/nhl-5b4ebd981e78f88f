@@ -62749,5 +62749,18 @@
   "ga": 1,
   "winner": "SEA",
   "end": "REG"
+ },
+ {
+  "id": 2026020636,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-29",
+  "ny_day": "2026-12-29",
+  "home": "ANA",
+  "away": "TOR",
+  "gf": 2,
+  "ga": 5,
+  "winner": "TOR",
+  "end": "REG"
  }
 ]
