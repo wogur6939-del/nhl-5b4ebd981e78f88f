@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:14:48+09:00",
+ "at": "2026-12-31T07:23:55+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,37 @@
   "n": 178,
   "mean_overlap": 17.843
  },
- "dfo": {},
+ "dfo": {
+  "FLA": {
+   "ok": true,
+   "src": "Last Game (2026-12-28)",
+   "at": "2026-12-29T14:51:47.505Z",
+   "matched": false,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Mike Harrington",
+   "at": "2026-12-30T18:02:26.111Z",
+   "matched": true,
+   "bad": []
+  },
+  "VAN": {
+   "ok": true,
+   "src": "Ben Kuzma",
+   "at": "2026-12-30T18:04:31.082Z",
+   "matched": false,
+   "bad": [
+    "Elias Nils Pettersson"
+   ]
+  },
+  "SEA": {
+   "ok": true,
+   "src": "Last Game (2026-12-29)",
+   "at": "2026-12-30T15:09:49.700Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
