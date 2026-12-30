@@ -7273,7 +7273,7 @@
    "home": "COL",
    "away": "STL",
    "start": "2026-12-30T02:00:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-30T10:39:01+09:00",
    "r": {
     "home": {
@@ -7442,7 +7442,7 @@
    "home": "UTA",
    "away": "NJD",
    "start": "2026-12-30T02:00:00Z",
-   "state": "OVER",
+   "state": "FINAL",
    "at": "2026-12-30T10:51:30+09:00",
    "r": {
     "home": {
