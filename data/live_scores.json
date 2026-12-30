@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:57:45+09:00",
+ "generated_at": "2026-12-30T12:03:49+09:00",
  "games": [
   {
    "id": 2026020626,
@@ -61,12 +61,12 @@
   },
   {
    "id": 2026020628,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2026-12-30T00:00:00Z",
    "awayTeam": {
     "abbrev": "NSH",
-    "score": 4
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "TBL",
@@ -84,7 +84,9 @@
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   }
   },
   {
    "id": 2026020629,
@@ -155,7 +157,7 @@
    },
    "homeTeam": {
     "abbrev": "CHI",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -164,9 +166,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:21",
-    "secondsRemaining": 1161,
-    "running": false,
+    "timeRemaining": "14:59",
+    "secondsRemaining": 899,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -191,8 +193,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:52",
-    "secondsRemaining": 592,
+    "timeRemaining": "03:46",
+    "secondsRemaining": 226,
     "running": false,
     "inIntermission": true
    },
@@ -218,8 +220,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:03",
-    "secondsRemaining": 663,
+    "timeRemaining": "04:57",
+    "secondsRemaining": 297,
     "running": false,
     "inIntermission": true
    },
@@ -245,8 +247,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:51",
-    "secondsRemaining": 471,
+    "timeRemaining": "01:45",
+    "secondsRemaining": 105,
     "running": false,
     "inIntermission": true
    },
@@ -272,8 +274,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:18",
-    "secondsRemaining": 738,
+    "timeRemaining": "09:32",
+    "secondsRemaining": 572,
     "running": true,
     "inIntermission": false
    },
