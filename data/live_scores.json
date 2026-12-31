@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:13:24+09:00",
+ "generated_at": "2026-12-31T11:31:47+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "13:56",
-    "secondsRemaining": 836,
-    "running": false,
+    "timeRemaining": "05:30",
+    "secondsRemaining": 330,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -77,10 +77,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:13",
-    "secondsRemaining": 253,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "13:01",
+    "secondsRemaining": 781,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -104,7 +104,7 @@
   },
   {
    "id": 2026020641,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T03:00:00Z",
    "awayTeam": {
