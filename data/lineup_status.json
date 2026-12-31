@@ -1,9 +1,9 @@
 {
- "at": "2026-12-31T19:21:48+09:00",
+ "at": "2026-12-31T20:18:13+09:00",
  "errors": [],
  "catch_up": {
-  "days": 1,
-  "games": 5,
+  "days": 0,
+  "games": 0,
   "stopped": null
  },
  "dfo_trust": {
@@ -12,7 +12,5 @@
   "mean_overlap": 17.831
  },
  "dfo": {},
- "todo": [
-  "2026020645"
- ]
+ "todo": []
 }
