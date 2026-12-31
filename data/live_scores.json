@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:02:46+09:00",
+ "generated_at": "2026-12-31T12:08:55+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -79,8 +79,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:25",
-    "secondsRemaining": 685,
+    "timeRemaining": "08:59",
+    "secondsRemaining": 539,
     "running": true,
     "inIntermission": false
    },
@@ -106,8 +106,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:29",
-    "secondsRemaining": 449,
+    "timeRemaining": "02:47",
+    "secondsRemaining": 167,
     "running": false,
     "inIntermission": false
    },
@@ -115,7 +115,7 @@
   },
   {
    "id": 2026020641,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T03:00:00Z",
    "awayTeam": {
@@ -126,9 +126,18 @@
     "abbrev": "LAK",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   }
  ]
