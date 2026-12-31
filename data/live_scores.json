@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:13:40+09:00",
+ "generated_at": "2027-01-01T04:29:00+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "OTT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -21,9 +21,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:03",
-    "secondsRemaining": 963,
-    "running": true,
+    "timeRemaining": "07:43",
+    "secondsRemaining": 463,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -35,7 +35,7 @@
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "DET",
@@ -48,9 +48,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:39",
-    "secondsRemaining": 1059,
-    "running": true,
+    "timeRemaining": "09:33",
+    "secondsRemaining": 573,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -75,9 +75,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:07",
-    "secondsRemaining": 967,
-    "running": true,
+    "timeRemaining": "08:50",
+    "secondsRemaining": 530,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -89,11 +89,11 @@
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "WSH",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:29",
-    "secondsRemaining": 1049,
-    "running": false,
+    "timeRemaining": "07:32",
+    "secondsRemaining": 452,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
