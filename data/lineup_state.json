@@ -7611,7 +7611,7 @@
    "home": "VGK",
    "away": "STL",
    "start": "2026-12-31T20:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2027-01-01T04:50:40+09:00",
    "r": {
     "home": {
@@ -7780,7 +7780,7 @@
    "home": "UTA",
    "away": "COL",
    "start": "2026-12-31T23:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "at": "2026-12-30T19:19:05+09:00",
    "r": {
     "home": {
