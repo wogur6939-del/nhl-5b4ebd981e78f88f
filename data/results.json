@@ -62814,5 +62814,18 @@
   "ga": 1,
   "winner": "VAN",
   "end": "REG"
+ },
+ {
+  "id": 2026020641,
+  "season": 2026,
+  "type": 2,
+  "day": "2026-12-30",
+  "ny_day": "2026-12-30",
+  "home": "LAK",
+  "away": "TOR",
+  "gf": 3,
+  "ga": 2,
+  "winner": "LAK",
+  "end": "REG"
  }
 ]
