@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T09:56:06+09:00",
+ "at": "2026-12-31T09:59:10+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,37 +11,6 @@
   "n": 178,
   "mean_overlap": 17.843
  },
- "dfo": {
-  "VAN": {
-   "ok": true,
-   "src": "Ben Kuzma",
-   "at": "2026-12-30T18:04:31.082Z",
-   "matched": false,
-   "bad": [
-    "Elias Nils Pettersson"
-   ]
-  },
-  "SEA": {
-   "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T15:09:49.700Z",
-   "matched": false,
-   "bad": []
-  },
-  "LAK": {
-   "ok": true,
-   "src": "Zach Dooley",
-   "at": "2026-12-30T20:59:24.001Z",
-   "matched": true,
-   "bad": []
-  },
-  "TOR": {
-   "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T15:12:52.065Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
