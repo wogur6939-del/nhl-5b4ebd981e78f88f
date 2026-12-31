@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T03:23:02+09:00",
+ "at": "2027-01-01T03:26:14+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,30 +11,6 @@
   "n": 183,
   "mean_overlap": 17.831
  },
- "dfo": {
-  "STL": {
-   "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T15:05:12.259Z",
-   "matched": false,
-   "bad": []
-  },
-  "CGY": {
-   "ok": true,
-   "src": "Pat Steinberg",
-   "at": "2026-12-31T17:56:46.549Z",
-   "matched": true,
-   "bad": []
-  },
-  "WPG": {
-   "ok": true,
-   "src": "Mitchell Clinton",
-   "at": "2026-12-31T18:10:41.936Z",
-   "matched": true,
-   "bad": []
-  }
- },
- "todo": [
-  "2026020648"
- ]
+ "dfo": {},
+ "todo": []
 }
