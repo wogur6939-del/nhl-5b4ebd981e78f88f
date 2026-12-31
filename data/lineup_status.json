@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T03:38:30+09:00",
+ "at": "2027-01-01T03:41:40+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,38 +11,9 @@
   "n": 183,
   "mean_overlap": 17.831
  },
- "dfo": {
-  "CAR": {
-   "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T14:59:18.240Z",
-   "matched": false,
-   "bad": []
-  },
-  "TBL": {
-   "ok": true,
-   "src": "Benjamin Pierce",
-   "at": "2026-12-31T18:37:09.077Z",
-   "matched": true,
-   "bad": []
-  },
-  "MTL": {
-   "ok": true,
-   "src": "Eric Engels",
-   "at": "2026-12-31T18:35:59.229Z",
-   "matched": true,
-   "bad": []
-  },
-  "WSH": {
-   "ok": true,
-   "src": "Last Game (2026-12-30)",
-   "at": "2026-12-31T13:00:45.442Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": [
-  "2026020643",
-  "2026020644"
+  "2026020642",
+  "2026020643"
  ]
 }
