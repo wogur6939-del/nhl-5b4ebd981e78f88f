@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2027-01-01T03:23:23+09:00",
+ "generated_at": "2027-01-01T03:35:37+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -2885,18 +2885,18 @@
   "2026020642": {
    "gid": "2026020642",
    "match": "PIT @ OTT",
-   "mk": "three",
-   "key": "home",
-   "label": "OTT 정규승",
-   "p": 0.5274,
-   "pct": 0.6462,
+   "mk": "dog",
+   "key": "dog",
+   "label": "PIT +1.5",
+   "p": 0.6407,
+   "pct": 0.5108,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2027-01-01",
    "start": "2027-01-01T04:00:00+09:00",
    "status": "open",
-   "odds": null
+   "odds": 1.67
   },
   "2026020643": {
    "gid": "2026020643",
