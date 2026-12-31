@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:29:20+09:00",
+ "generated_at": "2027-01-01T04:35:16+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:43",
-    "secondsRemaining": 463,
+    "timeRemaining": "04:27",
+    "secondsRemaining": 267,
     "running": false,
     "inIntermission": false
    },
@@ -35,7 +35,7 @@
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "DET",
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:33",
-    "secondsRemaining": 573,
+    "timeRemaining": "07:55",
+    "secondsRemaining": 475,
     "running": false,
     "inIntermission": false
    },
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "08:50",
-    "secondsRemaining": 530,
+    "timeRemaining": "04:59",
+    "secondsRemaining": 299,
     "running": false,
     "inIntermission": false
    },
@@ -93,7 +93,7 @@
    },
    "homeTeam": {
     "abbrev": "CBJ",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -102,9 +102,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:17",
-    "secondsRemaining": 437,
-    "running": true,
+    "timeRemaining": "05:11",
+    "secondsRemaining": 311,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
