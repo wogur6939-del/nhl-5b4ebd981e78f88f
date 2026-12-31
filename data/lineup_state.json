@@ -6259,7 +6259,7 @@
    "home": "FLA",
    "away": "BUF",
    "start": "2026-12-31T00:00:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-31T08:35:54+09:00",
    "r": {
     "home": {
@@ -6428,7 +6428,7 @@
    "home": "BOS",
    "away": "EDM",
    "start": "2026-12-31T00:30:00Z",
-   "state": "CRIT",
+   "state": "FINAL",
    "at": "2026-12-31T09:12:48+09:00",
    "r": {
     "home": {
