@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:04:55+09:00",
+ "generated_at": "2026-12-31T14:28:52+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -119,7 +119,7 @@
   },
   {
    "id": 2026020641,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T03:00:00Z",
    "awayTeam": {
@@ -128,7 +128,7 @@
    },
    "homeTeam": {
     "abbrev": "LAK",
-    "score": 1
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -137,9 +137,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:54",
-    "secondsRemaining": 1134,
-    "running": false,
+    "timeRemaining": "04:07",
+    "secondsRemaining": 247,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
