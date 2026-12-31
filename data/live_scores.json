@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:29:43+09:00",
+ "generated_at": "2026-12-31T13:29:44+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020639,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T00:30:00Z",
    "awayTeam": {
@@ -95,23 +95,23 @@
    "startTimeUTC": "2026-12-31T02:30:00Z",
    "awayTeam": {
     "abbrev": "SEA",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "VAN",
     "score": 2
    },
-   "period": 1,
+   "period": 3,
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:42",
-    "secondsRemaining": 42,
-    "running": false,
-    "inIntermission": true
+    "timeRemaining": "17:29",
+    "secondsRemaining": 1049,
+    "running": true,
+    "inIntermission": false
    },
    "gameOutcome": null
   },
@@ -122,21 +122,21 @@
    "startTimeUTC": "2026-12-31T03:00:00Z",
    "awayTeam": {
     "abbrev": "TOR",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "LAK",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:16",
-    "secondsRemaining": 436,
+    "timeRemaining": "06:21",
+    "secondsRemaining": 381,
     "running": false,
     "inIntermission": false
    },
