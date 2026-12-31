@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T09:13:27+09:00",
+ "generated_at": "2026-12-31T09:41:43+09:00",
  "games": [
   {
    "id": 2026020637,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2026-12-30T21:00:00Z",
    "awayTeam": {
@@ -37,7 +37,7 @@
    "startTimeUTC": "2026-12-31T00:00:00Z",
    "awayTeam": {
     "abbrev": "BUF",
-    "score": 0
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "FLA",
@@ -50,9 +50,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:55",
-    "secondsRemaining": 1015,
-    "running": true,
+    "timeRemaining": "03:07",
+    "secondsRemaining": 187,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
