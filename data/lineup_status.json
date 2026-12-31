@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T07:46:08+09:00",
+ "at": "2027-01-01T07:49:10+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 183,
   "mean_overlap": 17.831
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "UTA": {
+   "ok": true,
+   "src": "Utah Mammoth",
+   "at": "2026-12-31T22:44:41.868Z",
+   "matched": true,
+   "bad": []
+  },
+  "COL": {
+   "ok": true,
+   "src": "Bailey Curtis",
+   "at": "2026-12-31T22:42:23.912Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020647"
+ ]
 }
