@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:35:16+09:00",
+ "generated_at": "2027-01-01T04:51:20+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "OTT",
-    "score": 1
+    "score": 3
    },
    "period": 1,
    "periodDescriptor": {
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:27",
-    "secondsRemaining": 267,
+    "timeRemaining": "12:13",
+    "secondsRemaining": 733,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -35,11 +35,11 @@
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "CAR",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "DET",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -48,10 +48,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:55",
-    "secondsRemaining": 475,
+    "timeRemaining": "16:19",
+    "secondsRemaining": 979,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -62,11 +62,11 @@
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "MTL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "TBL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -75,10 +75,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:59",
-    "secondsRemaining": 299,
+    "timeRemaining": "10:08",
+    "secondsRemaining": 608,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -102,10 +102,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:11",
-    "secondsRemaining": 311,
+    "timeRemaining": "12:12",
+    "secondsRemaining": 732,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
