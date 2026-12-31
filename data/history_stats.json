@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T07:06:30+09:00",
+ "generated_at": "2027-01-01T07:43:15+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 170,
-   "hit_model": 0.6857142857142857
+   "n_games": 171,
+   "hit_model": 0.6829268292682927
   },
   "games": [
    {
@@ -6405,6 +6405,40 @@
     "end": "REG",
     "start_kst": "2027-01-01T04:00:00+09:00",
     "dog": "DET"
+   },
+   {
+    "id": "2026020646",
+    "date": "2026-12-31",
+    "match": "STL @ VGK",
+    "ai": [
+     {
+      "mk": "dog",
+      "key": "dog",
+      "label": "VGK +1.5",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "VGK",
+    "away": "STL",
+    "hs": 2,
+    "as": 4,
+    "end": "REG",
+    "start_kst": "2027-01-01T05:00:00+09:00",
+    "dog": "VGK"
    }
   ]
  }
