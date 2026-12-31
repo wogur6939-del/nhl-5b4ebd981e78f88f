@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T14:52:53+09:00",
+ "generated_at": "2027-01-01T06:38:50+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 166,
-   "hit_model": 0.6833333333333333
+   "n_games": 168,
+   "hit_model": 0.6859504132231405
   },
   "games": [
    {
@@ -6262,6 +6262,73 @@
     "end": "REG",
     "start_kst": "2026-12-31T12:00:00+09:00",
     "dog": "TOR"
+   },
+   {
+    "id": "2026020642",
+    "date": "2026-12-31",
+    "match": "PIT @ OTT",
+    "ai": [],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": true,
+     "t35:away": false,
+     "dog:dog": false
+    },
+    "home": "OTT",
+    "away": "PIT",
+    "hs": 6,
+    "as": 3,
+    "end": "REG",
+    "start_kst": "2027-01-01T04:00:00+09:00",
+    "dog": "PIT"
+   },
+   {
+    "id": "2026020645",
+    "date": "2026-12-31",
+    "match": "WSH @ CBJ",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "WSH 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     },
+     {
+      "mk": "t35",
+      "key": "away",
+      "label": "WSH 3.5 초과",
+      "p": null,
+      "odds": 2.06,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": true,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "CBJ",
+    "away": "WSH",
+    "hs": 3,
+    "as": 8,
+    "end": "REG",
+    "start_kst": "2027-01-01T04:00:00+09:00",
+    "dog": "CBJ"
    }
   ]
  }
