@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:45:27+09:00",
+ "generated_at": "2026-12-31T11:13:24+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -43,15 +43,15 @@
     "abbrev": "FLA",
     "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:08",
-    "secondsRemaining": 68,
+    "timeRemaining": "13:56",
+    "secondsRemaining": 836,
     "running": false,
     "inIntermission": false
    },
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:14",
-    "secondsRemaining": 1154,
+    "timeRemaining": "04:13",
+    "secondsRemaining": 253,
     "running": true,
     "inIntermission": false
    },
@@ -86,7 +86,7 @@
   },
   {
    "id": 2026020640,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T02:30:00Z",
    "awayTeam": {
