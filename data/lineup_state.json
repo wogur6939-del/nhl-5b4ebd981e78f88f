@@ -6597,7 +6597,7 @@
    "home": "VAN",
    "away": "SEA",
    "start": "2026-12-31T02:30:00Z",
-   "state": "FINAL",
+   "state": "OFF",
    "at": "2026-12-31T11:13:04+09:00",
    "r": {
     "home": {
@@ -6766,7 +6766,7 @@
    "home": "LAK",
    "away": "TOR",
    "start": "2026-12-31T03:00:00Z",
-   "state": "OVER",
+   "state": "FINAL",
    "at": "2026-12-31T11:40:55+09:00",
    "r": {
     "home": {
