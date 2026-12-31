@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:35:01+09:00",
+ "generated_at": "2026-12-31T11:38:05+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -50,8 +50,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:54",
-    "secondsRemaining": 294,
+    "timeRemaining": "03:40",
+    "secondsRemaining": 220,
     "running": true,
     "inIntermission": false
    },
@@ -77,8 +77,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:31",
-    "secondsRemaining": 571,
+    "timeRemaining": "06:34",
+    "secondsRemaining": 394,
     "running": false,
     "inIntermission": true
    },
@@ -86,7 +86,7 @@
   },
   {
    "id": 2026020640,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T02:30:00Z",
    "awayTeam": {
@@ -97,9 +97,18 @@
     "abbrev": "VAN",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
