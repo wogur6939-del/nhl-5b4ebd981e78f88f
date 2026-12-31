@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T08:39:57+09:00",
- "n_games": 637,
+ "generated_at": "2026-12-31T12:02:46+09:00",
+ "n_games": 638,
  "teams": [
   {
    "team": "CAR",
@@ -71,6 +71,23 @@
    "drank": 2
   },
   {
+   "team": "FLA",
+   "div": "Atlantic",
+   "gp": 40,
+   "w": 24,
+   "l": 11,
+   "otl": 5,
+   "row": 22,
+   "gf": 135,
+   "ga": 115,
+   "pts": 53,
+   "pct": 0.6625,
+   "gd": 20,
+   "form": "LWLWWW",
+   "rank": 5,
+   "drank": 1
+  },
+  {
    "team": "OTT",
    "div": "Atlantic",
    "gp": 40,
@@ -84,8 +101,8 @@
    "pct": 0.6625,
    "gd": 20,
    "form": "LLLWLW",
-   "rank": 5,
-   "drank": 1
+   "rank": 6,
+   "drank": 2
   },
   {
    "team": "VGK",
@@ -101,7 +118,7 @@
    "pct": 0.6463,
    "gd": 16,
    "form": "LWLLLW",
-   "rank": 6,
+   "rank": 7,
    "drank": 2
   },
   {
@@ -118,23 +135,6 @@
    "pct": 0.6711,
    "gd": 38,
    "form": "LWLWLW",
-   "rank": 7,
-   "drank": 2
-  },
-  {
-   "team": "FLA",
-   "div": "Atlantic",
-   "gp": 39,
-   "w": 23,
-   "l": 11,
-   "otl": 5,
-   "row": 22,
-   "gf": 131,
-   "ga": 112,
-   "pts": 51,
-   "pct": 0.6538,
-   "gd": 19,
-   "form": "LLWLWW",
    "rank": 8,
    "drank": 2
   },
@@ -207,6 +207,23 @@
    "drank": 5
   },
   {
+   "team": "BUF",
+   "div": "Atlantic",
+   "gp": 40,
+   "w": 20,
+   "l": 14,
+   "otl": 6,
+   "row": 20,
+   "gf": 131,
+   "ga": 132,
+   "pts": 46,
+   "pct": 0.575,
+   "gd": -1,
+   "form": "WWWWLL",
+   "rank": 13,
+   "drank": 4
+  },
+  {
    "team": "TBL",
    "div": "Atlantic",
    "gp": 40,
@@ -220,8 +237,8 @@
    "pct": 0.575,
    "gd": -4,
    "form": "WLLLLL",
-   "rank": 13,
-   "drank": 4
+   "rank": 14,
+   "drank": 5
   },
   {
    "team": "STL",
@@ -237,25 +254,8 @@
    "pct": 0.561,
    "gd": 1,
    "form": "WWWWLL",
-   "rank": 14,
-   "drank": 6
-  },
-  {
-   "team": "BUF",
-   "div": "Atlantic",
-   "gp": 39,
-   "w": 20,
-   "l": 14,
-   "otl": 5,
-   "row": 20,
-   "gf": 128,
-   "ga": 128,
-   "pts": 45,
-   "pct": 0.5769,
-   "gd": 0,
-   "form": "WWWWWL",
    "rank": 15,
-   "drank": 5
+   "drank": 6
   },
   {
    "team": "NYR",
