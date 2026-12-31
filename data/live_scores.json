@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:44:12+09:00",
+ "generated_at": "2026-12-31T10:45:27+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -41,18 +41,18 @@
    },
    "homeTeam": {
     "abbrev": "FLA",
-    "score": 1
+    "score": 3
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "01:57",
-    "secondsRemaining": 117,
-    "running": true,
+    "timeRemaining": "01:08",
+    "secondsRemaining": 68,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -64,22 +64,22 @@
    "startTimeUTC": "2026-12-31T00:30:00Z",
    "awayTeam": {
     "abbrev": "EDM",
-    "score": 0
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "BOS",
-    "score": 0
+    "score": 1
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "19:14",
+    "secondsRemaining": 1154,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
