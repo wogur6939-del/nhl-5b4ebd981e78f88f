@@ -6597,7 +6597,7 @@
    "home": "VAN",
    "away": "SEA",
    "start": "2026-12-31T02:30:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2026-12-31T11:13:04+09:00",
    "r": {
     "home": {
