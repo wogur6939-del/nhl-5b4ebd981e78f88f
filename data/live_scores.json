@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:41:43+09:00",
+ "generated_at": "2026-12-31T09:44:12+09:00",
  "games": [
   {
    "id": 2026020637,
@@ -50,16 +50,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "03:07",
-    "secondsRemaining": 187,
-    "running": false,
+    "timeRemaining": "01:57",
+    "secondsRemaining": 117,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020639,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T00:30:00Z",
    "awayTeam": {
@@ -70,9 +70,18 @@
     "abbrev": "BOS",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
