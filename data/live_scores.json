@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:07:35+09:00",
+ "generated_at": "2027-01-01T04:13:40+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -21,16 +21,16 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "16:03",
+    "secondsRemaining": 963,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020643,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
@@ -41,9 +41,18 @@
     "abbrev": "DET",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:39",
+    "secondsRemaining": 1059,
+    "running": true,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -66,29 +75,38 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
-    "running": false,
+    "timeRemaining": "16:07",
+    "secondsRemaining": 967,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020645,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
     "abbrev": "WSH",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CBJ",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "17:29",
+    "secondsRemaining": 1049,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
