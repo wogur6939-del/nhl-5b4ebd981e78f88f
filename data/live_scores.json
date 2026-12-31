@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T04:01:14+09:00",
+ "generated_at": "2027-01-01T04:07:35+09:00",
  "games": [
   {
    "id": 2026020642,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
@@ -14,9 +14,18 @@
     "abbrev": "OTT",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
@@ -39,7 +48,7 @@
   },
   {
    "id": 2026020644,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2026-12-31T19:00:00Z",
    "awayTeam": {
@@ -50,9 +59,18 @@
     "abbrev": "TBL",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
