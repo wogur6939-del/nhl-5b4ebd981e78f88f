@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T04:31:53+09:00",
+ "at": "2027-01-01T04:34:57+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 183,
   "mean_overlap": 17.831
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "UTA": {
+   "ok": true,
+   "src": "Brogan Houston",
+   "at": "2026-12-31T03:00:48.694Z",
+   "matched": true,
+   "bad": []
+  },
+  "COL": {
+   "ok": true,
+   "src": "Last Game (2026-12-29)",
+   "at": "2026-12-30T15:05:52.340Z",
+   "matched": false,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020646"
+ ]
 }
