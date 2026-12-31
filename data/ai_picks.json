@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2027-01-01T05:06:42+09:00",
+ "generated_at": "2027-01-01T06:35:00+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -3085,8 +3085,8 @@
    "mk": "three",
    "key": "away",
    "label": "MIN 정규승",
-   "p": 0.5433,
-   "pct": 0.7055,
+   "p": 0.4879,
+   "pct": 0.4616,
    "top": false,
    "basis": "percentile",
    "variant": "early",
@@ -3309,8 +3309,8 @@
    "mk": "three",
    "key": "away",
    "label": "NYI 정규승",
-   "p": 0.4634,
-   "pct": 0.3638,
+   "p": 0.4631,
+   "pct": 0.3618,
    "top": false,
    "basis": "percentile",
    "variant": "early",
