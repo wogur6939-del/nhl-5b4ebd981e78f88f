@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:13:33+09:00",
+ "generated_at": "2027-01-01T11:14:06+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -195,8 +195,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "18:30",
-    "secondsRemaining": 1110,
+    "timeRemaining": "17:44",
+    "secondsRemaining": 1064,
     "running": true,
     "inIntermission": false
    },
@@ -213,7 +213,7 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -222,8 +222,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:59",
-    "secondsRemaining": 1019,
+    "timeRemaining": "16:45",
+    "secondsRemaining": 1005,
     "running": false,
     "inIntermission": false
    },
