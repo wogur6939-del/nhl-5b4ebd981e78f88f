@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2027-01-02T04:08:41+09:00",
+ "generated_at": "2027-01-02T04:33:21+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -3046,18 +3046,18 @@
   "2026020651": {
    "gid": "2026020651",
    "match": "BOS @ CHI",
-   "mk": "two",
-   "key": "away",
-   "label": "BOS 승",
-   "p": 0.5783,
-   "pct": 0.4387,
+   "mk": "dog",
+   "key": "dog",
+   "label": "CHI +1.5",
+   "p": 0.6666,
+   "pct": 0.6427,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2027-01-02",
    "start": "2027-01-02T05:00:00+09:00",
    "status": "open",
-   "odds": 1.68
+   "odds": 1.49
   },
   "2026020652": {
    "gid": "2026020652",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:30:11+09:00",
+ "generated_at": "2027-01-02T04:33:21+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2027-01-01T19:00:00Z",
    "awayTeam": {
     "abbrev": "FLA",
-    "score": 1
+    "score": 2
    },
    "homeTeam": {
     "abbrev": "NSH",
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "09:09",
-    "secondsRemaining": 549,
+    "timeRemaining": "07:45",
+    "secondsRemaining": 465,
     "running": true,
     "inIntermission": false
    },
