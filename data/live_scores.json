@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:00:04+09:00",
+ "generated_at": "2027-01-01T13:46:21+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -177,7 +177,7 @@
   },
   {
    "id": 2026020648,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T01:00:00Z",
    "awayTeam": {
@@ -206,30 +206,32 @@
   },
   {
    "id": 2026020649,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T02:00:00Z",
    "awayTeam": {
     "abbrev": "NYR",
-    "score": 3
+    "score": 5
    },
    "homeTeam": {
     "abbrev": "DAL",
     "score": 4
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:15",
-    "secondsRemaining": 375,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   }
  ]
 }
