@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2027-01-02T00:05:58+09:00",
+ "generated_at": "2027-01-02T03:49:54+09:00",
  "games": {
   "2026020482": {
    "gid": "2026020482",
@@ -3029,18 +3029,18 @@
   "2026020650": {
    "gid": "2026020650",
    "match": "FLA @ NSH",
-   "mk": "dog",
-   "key": "dog",
-   "label": "NSH +1.5",
-   "p": 0.6428,
-   "pct": 0.6114,
+   "mk": "three",
+   "key": "away",
+   "label": "FLA 정규승",
+   "p": 0.5378,
+   "pct": 0.74,
    "top": false,
    "basis": "percentile",
-   "variant": "early",
+   "variant": "full",
    "kd": "2027-01-02",
    "start": "2027-01-02T04:00:00+09:00",
    "status": "open",
-   "odds": 1.42
+   "odds": null
   },
   "2026020651": {
    "gid": "2026020651",
