@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:51:37+09:00",
+ "at": "2027-01-02T00:54:39+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,21 +11,6 @@
   "n": 192,
   "mean_overlap": 17.833
  },
- "dfo": {
-  "CHI": {
-   "ok": true,
-   "src": "Ben Pope",
-   "at": "2026-12-31T18:00:13.234Z",
-   "matched": true,
-   "bad": []
-  },
-  "BOS": {
-   "ok": true,
-   "src": "Jack Studley",
-   "at": "2026-12-31T17:56:08.641Z",
-   "matched": true,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
