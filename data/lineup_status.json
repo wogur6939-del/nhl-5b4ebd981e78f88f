@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T03:46:34+09:00",
+ "at": "2027-01-02T03:49:37+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,23 @@
   "n": 192,
   "mean_overlap": 17.833
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "NSH": {
+   "ok": true,
+   "src": "Brooks Bratten",
+   "at": "2027-01-01T18:43:09.892Z",
+   "matched": true,
+   "bad": []
+  },
+  "FLA": {
+   "ok": true,
+   "src": "Rob Darragh",
+   "at": "2027-01-01T18:43:39.072Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020650"
+ ]
 }
