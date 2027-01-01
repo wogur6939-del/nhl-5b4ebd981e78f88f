@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T02:44:44+09:00",
+ "at": "2027-01-02T02:47:47+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -12,18 +12,18 @@
   "mean_overlap": 17.833
  },
  "dfo": {
-  "NSH": {
+  "PIT": {
    "ok": true,
-   "src": "Last Game (2026-12-29)",
-   "at": "2026-12-30T14:25:29.240Z",
-   "matched": false,
+   "src": "Projected",
+   "at": "2027-01-01T15:52:28.597Z",
+   "matched": true,
    "bad": []
   },
-  "FLA": {
+  "MIN": {
    "ok": true,
-   "src": "Last Game (2026-12-30)",
-   "at": "2026-12-31T13:04:42.566Z",
-   "matched": false,
+   "src": "Joe Smith",
+   "at": "2026-12-31T18:01:19.318Z",
+   "matched": true,
    "bad": []
   }
  },
