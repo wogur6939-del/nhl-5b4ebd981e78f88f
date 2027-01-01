@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:33:21+09:00",
+ "generated_at": "2027-01-02T04:51:47+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -12,7 +12,7 @@
    },
    "homeTeam": {
     "abbrev": "NSH",
-    "score": 2
+    "score": 3
    },
    "period": 1,
    "periodDescriptor": {
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:45",
-    "secondsRemaining": 465,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "14:12",
+    "secondsRemaining": 852,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
