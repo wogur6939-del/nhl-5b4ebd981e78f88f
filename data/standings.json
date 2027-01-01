@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:46:21+09:00",
- "n_games": 649,
+ "generated_at": "2027-01-02T07:07:24+09:00",
+ "n_games": 650,
  "teams": [
   {
    "team": "CAR",
@@ -90,18 +90,35 @@
   {
    "team": "FLA",
    "div": "Atlantic",
-   "gp": 40,
+   "gp": 41,
    "w": 24,
    "l": 11,
-   "otl": 5,
+   "otl": 6,
    "row": 22,
-   "gf": 135,
-   "ga": 115,
-   "pts": 53,
-   "pct": 0.6625,
-   "gd": 20,
-   "form": "LWLWWW",
+   "gf": 138,
+   "ga": 119,
+   "pts": 54,
+   "pct": 0.6585,
+   "gd": 19,
+   "form": "WLWWWL",
    "rank": 6,
+   "drank": 2
+  },
+  {
+   "team": "NSH",
+   "div": "Central",
+   "gp": 41,
+   "w": 22,
+   "l": 10,
+   "otl": 9,
+   "row": 18,
+   "gf": 134,
+   "ga": 122,
+   "pts": 53,
+   "pct": 0.6463,
+   "gd": 12,
+   "form": "WLWLWW",
+   "rank": 7,
    "drank": 2
   },
   {
@@ -118,7 +135,7 @@
    "pct": 0.631,
    "gd": 14,
    "form": "WLLLWL",
-   "rank": 7,
+   "rank": 8,
    "drank": 2
   },
   {
@@ -135,23 +152,6 @@
    "pct": 0.6538,
    "gd": 37,
    "form": "WLWLWL",
-   "rank": 8,
-   "drank": 2
-  },
-  {
-   "team": "NSH",
-   "div": "Central",
-   "gp": 40,
-   "w": 21,
-   "l": 10,
-   "otl": 9,
-   "row": 18,
-   "gf": 130,
-   "ga": 119,
-   "pts": 51,
-   "pct": 0.6375,
-   "gd": 11,
-   "form": "WWLWLW",
    "rank": 9,
    "drank": 3
   },

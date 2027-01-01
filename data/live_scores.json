@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T06:34:08+09:00",
+ "generated_at": "2027-01-02T07:07:24+09:00",
  "games": [
   {
    "id": 2026020650,
-   "gameState": "LIVE",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T19:00:00Z",
    "awayTeam": {
@@ -12,21 +12,23 @@
    },
    "homeTeam": {
     "abbrev": "NSH",
-    "score": 3
+    "score": 4
    },
-   "period": 3,
+   "period": 5,
    "periodDescriptor": {
-    "number": 3,
-    "periodType": "REG",
+    "number": 5,
+    "periodType": "SO",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "07:08",
-    "secondsRemaining": 428,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
     "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   }
   },
   {
    "id": 2026020651,
@@ -41,15 +43,15 @@
     "abbrev": "CHI",
     "score": 3
    },
-   "period": 2,
+   "period": 3,
    "periodDescriptor": {
-    "number": 2,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:25",
-    "secondsRemaining": 385,
+    "timeRemaining": "18:40",
+    "secondsRemaining": 1120,
     "running": true,
     "inIntermission": false
    },
@@ -68,15 +70,15 @@
     "abbrev": "ANA",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "06:28",
-    "secondsRemaining": 388,
+    "timeRemaining": "19:04",
+    "secondsRemaining": 1144,
     "running": false,
     "inIntermission": false
    },
@@ -95,16 +97,16 @@
     "abbrev": "SJS",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:40",
-    "secondsRemaining": 280,
-    "running": true,
+    "timeRemaining": "16:19",
+    "secondsRemaining": 979,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
