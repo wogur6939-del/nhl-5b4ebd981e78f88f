@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:36:29+09:00",
+ "generated_at": "2027-01-01T13:00:04+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -215,7 +215,7 @@
    },
    "homeTeam": {
     "abbrev": "DAL",
-    "score": 2
+    "score": 4
    },
    "period": 2,
    "periodDescriptor": {
@@ -224,10 +224,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:25",
-    "secondsRemaining": 325,
+    "timeRemaining": "06:15",
+    "secondsRemaining": 375,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   }
