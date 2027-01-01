@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:14:06+09:00",
+ "generated_at": "2027-01-01T11:15:33+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -186,7 +186,7 @@
    },
    "homeTeam": {
     "abbrev": "CGY",
-    "score": 2
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -195,8 +195,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:44",
-    "secondsRemaining": 1064,
+    "timeRemaining": "17:17",
+    "secondsRemaining": 1037,
     "running": true,
     "inIntermission": false
    },
@@ -222,9 +222,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:45",
-    "secondsRemaining": 1005,
-    "running": false,
+    "timeRemaining": "16:14",
+    "secondsRemaining": 974,
+    "running": true,
     "inIntermission": false
    },
    "gameOutcome": null
