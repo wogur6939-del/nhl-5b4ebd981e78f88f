@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:54:01+09:00",
+ "generated_at": "2027-01-02T05:57:14+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "12:21",
-    "secondsRemaining": 741,
+    "timeRemaining": "09:22",
+    "secondsRemaining": 562,
     "running": false,
     "inIntermission": true
    },
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "10:50",
-    "secondsRemaining": 650,
+    "timeRemaining": "07:50",
+    "secondsRemaining": 470,
     "running": false,
     "inIntermission": true
    },
