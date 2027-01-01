@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:03:39+09:00",
+ "generated_at": "2027-01-01T09:34:29+09:00",
  "games": [
   {
    "id": 2026020642,
@@ -153,29 +153,29 @@
    "startTimeUTC": "2026-12-31T23:00:00Z",
    "awayTeam": {
     "abbrev": "COL",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "UTA",
     "score": 0
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "15:20",
-    "secondsRemaining": 920,
+    "timeRemaining": "15:19",
+    "secondsRemaining": 919,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020648,
-   "gameState": "FUT",
+   "gameState": "PRE",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T01:00:00Z",
    "awayTeam": {
