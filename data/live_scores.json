@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:38:13+09:00",
+ "generated_at": "2027-01-02T05:54:01+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -21,10 +21,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:53",
-    "secondsRemaining": 293,
-    "running": true,
-    "inIntermission": false
+    "timeRemaining": "12:21",
+    "secondsRemaining": 741,
+    "running": false,
+    "inIntermission": true
    },
    "gameOutcome": null
   },
@@ -48,10 +48,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "04:42",
-    "secondsRemaining": 282,
+    "timeRemaining": "10:50",
+    "secondsRemaining": 650,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   },
