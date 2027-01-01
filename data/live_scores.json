@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:51:47+09:00",
+ "generated_at": "2027-01-02T05:07:16+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -14,23 +14,23 @@
     "abbrev": "NSH",
     "score": 3
    },
-   "period": 1,
+   "period": 2,
    "periodDescriptor": {
-    "number": 1,
+    "number": 2,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "14:12",
-    "secondsRemaining": 852,
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
     "running": false,
-    "inIntermission": true
+    "inIntermission": false
    },
    "gameOutcome": null
   },
   {
    "id": 2026020651,
-   "gameState": "PRE",
+   "gameState": "LIVE",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T20:00:00Z",
    "awayTeam": {
@@ -41,9 +41,18 @@
     "abbrev": "CHI",
     "score": 0
    },
-   "period": null,
-   "periodDescriptor": null,
-   "clock": null,
+   "period": 1,
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "clock": {
+    "timeRemaining": "20:00",
+    "secondsRemaining": 1200,
+    "running": false,
+    "inIntermission": false
+   },
    "gameOutcome": null
   },
   {
