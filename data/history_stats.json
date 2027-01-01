@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T07:43:15+09:00",
+ "generated_at": "2027-01-01T11:07:25+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 171,
-   "hit_model": 0.6829268292682927
+   "n_games": 172,
+   "hit_model": 0.680161943319838
   },
   "games": [
    {
@@ -6439,6 +6439,40 @@
     "end": "REG",
     "start_kst": "2027-01-01T05:00:00+09:00",
     "dog": "VGK"
+   },
+   {
+    "id": "2026020647",
+    "date": "2026-12-31",
+    "match": "COL @ UTA",
+    "ai": [
+     {
+      "mk": "t25",
+      "key": "away",
+      "label": "COL 2.5 초과",
+      "p": null,
+      "odds": null,
+      "res": "lose"
+     }
+    ],
+    "outcome": {
+     "two:home": true,
+     "two:away": false,
+     "three:home": true,
+     "three:away": false,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": false,
+     "t35:home": false,
+     "t35:away": false,
+     "dog:dog": true
+    },
+    "home": "UTA",
+    "away": "COL",
+    "hs": 2,
+    "as": 1,
+    "end": "REG",
+    "start_kst": "2027-01-01T08:00:00+09:00",
+    "dog": "UTA"
    }
   ]
  }
