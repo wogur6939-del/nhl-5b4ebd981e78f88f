@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:08:57+09:00",
+ "generated_at": "2027-01-02T08:27:41+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -32,7 +32,7 @@
   },
   {
    "id": 2026020651,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T20:00:00Z",
    "awayTeam": {
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020652,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T21:00:00Z",
    "awayTeam": {
@@ -70,7 +70,7 @@
    },
    "homeTeam": {
     "abbrev": "ANA",
-    "score": 1
+    "score": 2
    },
    "period": 3,
    "periodDescriptor": {
@@ -79,8 +79,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:56",
-    "secondsRemaining": 716,
+    "timeRemaining": "04:29",
+    "secondsRemaining": 269,
     "running": false,
     "inIntermission": false
    },
@@ -88,7 +88,7 @@
   },
   {
    "id": 2026020653,
-   "gameState": "LIVE",
+   "gameState": "CRIT",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T21:00:00Z",
    "awayTeam": {
@@ -106,9 +106,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "11:10",
-    "secondsRemaining": 670,
-    "running": true,
+    "timeRemaining": "01:01",
+    "secondsRemaining": 61,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
@@ -120,11 +120,11 @@
    "startTimeUTC": "2027-01-01T23:00:00Z",
    "awayTeam": {
     "abbrev": "MIN",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 0
+    "score": 1
    },
    "period": 1,
    "periodDescriptor": {
@@ -133,9 +133,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "19:52",
-    "secondsRemaining": 1192,
-    "running": true,
+    "timeRemaining": "08:22",
+    "secondsRemaining": 502,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
