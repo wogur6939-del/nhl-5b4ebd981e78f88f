@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:12:31+09:00",
+ "generated_at": "2027-01-02T06:34:08+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -8,7 +8,7 @@
    "startTimeUTC": "2027-01-01T19:00:00Z",
    "awayTeam": {
     "abbrev": "FLA",
-    "score": 2
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "NSH",
@@ -21,8 +21,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:17",
-    "secondsRemaining": 1037,
+    "timeRemaining": "07:08",
+    "secondsRemaining": 428,
     "running": false,
     "inIntermission": false
    },
@@ -35,11 +35,11 @@
    "startTimeUTC": "2027-01-01T20:00:00Z",
    "awayTeam": {
     "abbrev": "BOS",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "CHI",
-    "score": 1
+    "score": 3
    },
    "period": 2,
    "periodDescriptor": {
@@ -48,8 +48,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "16:43",
-    "secondsRemaining": 1003,
+    "timeRemaining": "06:25",
+    "secondsRemaining": 385,
     "running": true,
     "inIntermission": false
    },
@@ -75,8 +75,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:05",
-    "secondsRemaining": 1025,
+    "timeRemaining": "06:28",
+    "secondsRemaining": 388,
     "running": false,
     "inIntermission": false
    },
@@ -89,7 +89,7 @@
    "startTimeUTC": "2027-01-01T21:00:00Z",
    "awayTeam": {
     "abbrev": "PHI",
-    "score": 0
+    "score": 1
    },
    "homeTeam": {
     "abbrev": "SJS",
@@ -102,8 +102,8 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "17:21",
-    "secondsRemaining": 1041,
+    "timeRemaining": "04:40",
+    "secondsRemaining": 280,
     "running": true,
     "inIntermission": false
    },
