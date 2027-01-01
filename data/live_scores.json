@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:33:21+09:00",
+ "generated_at": "2027-01-02T08:39:25+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020652,
-   "gameState": "CRIT",
+   "gameState": "FINAL",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T21:00:00Z",
    "awayTeam": {
@@ -70,7 +70,7 @@
    },
    "homeTeam": {
     "abbrev": "ANA",
-    "score": 2
+    "score": 3
    },
    "period": 3,
    "periodDescriptor": {
@@ -79,12 +79,14 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "00:50",
-    "secondsRemaining": 50,
-    "running": true,
+    "timeRemaining": "00:00",
+    "secondsRemaining": 0,
+    "running": false,
     "inIntermission": false
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020653,
@@ -126,7 +128,7 @@
    },
    "homeTeam": {
     "abbrev": "PIT",
-    "score": 1
+    "score": 2
    },
    "period": 1,
    "periodDescriptor": {
@@ -135,9 +137,9 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "05:53",
-    "secondsRemaining": 353,
-    "running": true,
+    "timeRemaining": "02:27",
+    "secondsRemaining": 147,
+    "running": false,
     "inIntermission": false
    },
    "gameOutcome": null
