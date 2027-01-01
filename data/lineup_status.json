@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T02:08:00+09:00",
+ "at": "2027-01-02T02:14:03+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,35 @@
   "n": 192,
   "mean_overlap": 17.833
  },
- "dfo": {},
+ "dfo": {
+  "ANA": {
+   "ok": true,
+   "src": "Zach Cavanagh",
+   "at": "2026-12-31T19:11:38.112Z",
+   "matched": true,
+   "bad": []
+  },
+  "NJD": {
+   "ok": true,
+   "src": "Amanda Stein",
+   "at": "2027-01-01T04:48:19.378Z",
+   "matched": true,
+   "bad": []
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Max Miller",
+   "at": "2027-01-01T04:17:01.302Z",
+   "matched": true,
+   "bad": []
+  },
+  "PHI": {
+   "ok": true,
+   "src": "Jackie Spiegel",
+   "at": "2027-01-01T04:46:55.844Z",
+   "matched": true,
+   "bad": []
+  }
+ },
  "todo": []
 }
