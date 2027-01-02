@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T08:39:25+09:00",
+ "generated_at": "2027-01-02T10:41:35+09:00",
  "log": {
   "summary": {
    "note": "기록이 쌓이는 중입니다. 경기 전에 저장한 AI 픽을 경기 결과와 맞춰 봅니다.",
-   "n_games": 178,
-   "hit_model": 0.6814516129032258
+   "n_games": 179,
+   "hit_model": 0.6827309236947792
   },
   "games": [
    {
@@ -6632,6 +6632,40 @@
     "end": "REG",
     "start_kst": "2027-01-02T06:00:00+09:00",
     "dog": "ANA"
+   },
+   {
+    "id": "2026020654",
+    "date": "2027-01-01",
+    "match": "MIN @ PIT",
+    "ai": [
+     {
+      "mk": "three",
+      "key": "away",
+      "label": "MIN 정규승",
+      "p": null,
+      "odds": null,
+      "res": "win"
+     }
+    ],
+    "outcome": {
+     "two:home": false,
+     "two:away": true,
+     "three:home": false,
+     "three:away": true,
+     "three:draw": false,
+     "t25:home": false,
+     "t25:away": true,
+     "t35:home": false,
+     "t35:away": true,
+     "dog:dog": false
+    },
+    "home": "PIT",
+    "away": "MIN",
+    "hs": 2,
+    "as": 5,
+    "end": "REG",
+    "start_kst": "2027-01-02T08:00:00+09:00",
+    "dog": "PIT"
    }
   ]
  }

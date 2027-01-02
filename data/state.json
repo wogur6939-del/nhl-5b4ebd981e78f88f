@@ -5,7 +5,7 @@
   "2027-01-01T15:05:58+00:00"
  ],
  "quota_left": 489,
- "all_final": false,
+ "all_final": true,
  "odds_roll": "2027-01-01T10:44:10+00:00",
  "odds_pre": "2027-01-01T15:05:58+00:00",
  "tt_error": null,
