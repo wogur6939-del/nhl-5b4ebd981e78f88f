@@ -1,5 +1,5 @@
 {
- "at": "2027-01-03T03:14:51+09:00",
+ "at": "2027-01-03T03:23:59+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 195,
   "mean_overlap": 17.826
  },
- "dfo": {},
+ "dfo": {
+  "DAL": {
+   "ok": true,
+   "src": "Robert Tiffin",
+   "at": "2027-01-02T16:39:42.828Z",
+   "matched": true,
+   "bad": []
+  },
+  "CHI": {
+   "ok": true,
+   "src": "Last Game (2027-01-01)",
+   "at": "2027-01-02T14:17:42.804Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
