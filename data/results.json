@@ -62931,5 +62931,70 @@
   "ga": 5,
   "winner": "NYR",
   "end": "REG"
+ },
+ {
+  "id": 2026020650,
+  "season": 2026,
+  "type": 2,
+  "day": "2027-01-01",
+  "ny_day": "2027-01-01",
+  "home": "NSH",
+  "away": "FLA",
+  "gf": 3,
+  "ga": 3,
+  "winner": "NSH",
+  "end": "SO"
+ },
+ {
+  "id": 2026020651,
+  "season": 2026,
+  "type": 2,
+  "day": "2027-01-01",
+  "ny_day": "2027-01-01",
+  "home": "CHI",
+  "away": "BOS",
+  "gf": 3,
+  "ga": 2,
+  "winner": "CHI",
+  "end": "REG"
+ },
+ {
+  "id": 2026020652,
+  "season": 2026,
+  "type": 2,
+  "day": "2027-01-01",
+  "ny_day": "2027-01-01",
+  "home": "ANA",
+  "away": "NJD",
+  "gf": 3,
+  "ga": 1,
+  "winner": "ANA",
+  "end": "REG"
+ },
+ {
+  "id": 2026020653,
+  "season": 2026,
+  "type": 2,
+  "day": "2027-01-01",
+  "ny_day": "2027-01-01",
+  "home": "SJS",
+  "away": "PHI",
+  "gf": 1,
+  "ga": 2,
+  "winner": "PHI",
+  "end": "REG"
+ },
+ {
+  "id": 2026020654,
+  "season": 2026,
+  "type": 2,
+  "day": "2027-01-01",
+  "ny_day": "2027-01-01",
+  "home": "PIT",
+  "away": "MIN",
+  "gf": 2,
+  "ga": 5,
+  "winner": "MIN",
+  "end": "REG"
  }
 ]
