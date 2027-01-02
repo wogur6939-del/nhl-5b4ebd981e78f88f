@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T22:32:38+09:00",
+ "at": "2027-01-02T22:35:40+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,35 +11,6 @@
   "n": 195,
   "mean_overlap": 17.826
  },
- "dfo": {
-  "FLA": {
-   "ok": true,
-   "src": "Rob Darragh",
-   "at": "2027-01-01T18:43:39.072Z",
-   "matched": true,
-   "bad": []
-  },
-  "MTL": {
-   "ok": true,
-   "src": "Last Game (2026-12-31)",
-   "at": "2027-01-01T15:34:06.587Z",
-   "matched": false,
-   "bad": []
-  },
-  "DET": {
-   "ok": true,
-   "src": "Ansar Khan",
-   "at": "2027-01-01T16:18:29.248Z",
-   "matched": true,
-   "bad": []
-  },
-  "EDM": {
-   "ok": true,
-   "src": "Last Game (2026-12-30)",
-   "at": "2026-12-31T13:06:53.398Z",
-   "matched": false,
-   "bad": []
-  }
- },
+ "dfo": {},
  "todo": []
 }
