@@ -1,5 +1,5 @@
 {
- "at": "2027-01-03T02:06:56+09:00",
+ "at": "2027-01-03T02:22:02+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,109 @@
   "n": 195,
   "mean_overlap": 17.826
  },
- "dfo": {},
- "todo": []
+ "dfo": {
+  "TBL": {
+   "ok": true,
+   "src": "Eduardo Encina",
+   "at": "2027-01-02T00:42:05.415Z",
+   "matched": true,
+   "bad": []
+  },
+  "BUF": {
+   "ok": true,
+   "src": "Mike Harrington",
+   "at": "2027-01-01T21:46:59.395Z",
+   "matched": true,
+   "bad": []
+  },
+  "WSH": {
+   "ok": true,
+   "src": "Last Game (2026-12-31)",
+   "at": "2027-01-01T15:37:37.318Z",
+   "matched": false,
+   "bad": []
+  },
+  "OTT": {
+   "ok": true,
+   "src": "@Senatorst",
+   "at": "2027-01-02T15:50:19.409Z",
+   "matched": true,
+   "bad": []
+  },
+  "CAR": {
+   "ok": true,
+   "src": "Walt Ruff",
+   "at": "2027-01-02T15:43:06.780Z",
+   "matched": true,
+   "bad": []
+  },
+  "NSH": {
+   "ok": true,
+   "src": "Last Game (2027-01-01)",
+   "at": "2027-01-02T14:15:56.175Z",
+   "matched": false,
+   "bad": []
+  },
+  "CBJ": {
+   "ok": true,
+   "src": "Mark Scheig",
+   "at": "2027-01-02T15:36:20.186Z",
+   "matched": true,
+   "bad": []
+  },
+  "BOS": {
+   "ok": true,
+   "src": "Last Game (2027-01-01)",
+   "at": "2027-01-02T14:17:00.650Z",
+   "matched": false,
+   "bad": []
+  },
+  "MIN": {
+   "ok": true,
+   "src": "Last Game (2027-01-01)",
+   "at": "2027-01-02T14:25:59.977Z",
+   "matched": false,
+   "bad": []
+  },
+  "STL": {
+   "ok": true,
+   "src": "St. Louis Blues",
+   "at": "2027-01-02T17:09:30.590Z",
+   "matched": true,
+   "bad": []
+  },
+  "WPG": {
+   "ok": true,
+   "src": "Connor Hrabchak",
+   "at": "2027-01-02T15:43:37.839Z",
+   "matched": true,
+   "bad": []
+  },
+  "CGY": {
+   "ok": true,
+   "src": "Derek Wills",
+   "at": "2027-01-02T17:11:16.441Z",
+   "matched": false,
+   "bad": [
+    "Alex Gallant"
+   ]
+  },
+  "SJS": {
+   "ok": true,
+   "src": "Last Game (2027-01-01)",
+   "at": "2027-01-02T14:25:07.779Z",
+   "matched": false,
+   "bad": []
+  },
+  "TOR": {
+   "ok": true,
+   "src": "Jonas Siegel",
+   "at": "2027-01-01T23:25:13.131Z",
+   "matched": true,
+   "bad": []
+  }
+ },
+ "todo": [
+  "2026020661"
+ ]
 }
