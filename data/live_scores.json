@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:02:12+09:00",
+ "generated_at": "2027-01-02T09:59:41+09:00",
  "games": [
   {
    "id": 2026020650,
@@ -61,7 +61,7 @@
   },
   {
    "id": 2026020652,
-   "gameState": "FINAL",
+   "gameState": "OFF",
    "gameType": 2,
    "startTimeUTC": "2027-01-01T21:00:00Z",
    "awayTeam": {
@@ -124,7 +124,7 @@
    "startTimeUTC": "2027-01-01T23:00:00Z",
    "awayTeam": {
     "abbrev": "MIN",
-    "score": 1
+    "score": 3
    },
    "homeTeam": {
     "abbrev": "PIT",
@@ -137,10 +137,10 @@
     "maxRegulationPeriods": 3
    },
    "clock": {
-    "timeRemaining": "20:00",
-    "secondsRemaining": 1200,
+    "timeRemaining": "02:46",
+    "secondsRemaining": 166,
     "running": false,
-    "inIntermission": false
+    "inIntermission": true
    },
    "gameOutcome": null
   }
