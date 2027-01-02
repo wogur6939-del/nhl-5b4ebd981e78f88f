@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T21:52:52+09:00",
+ "at": "2027-01-02T22:11:10+09:00",
  "errors": [],
  "catch_up": {
   "days": 0,
@@ -11,6 +11,21 @@
   "n": 195,
   "mean_overlap": 17.826
  },
- "dfo": {},
+ "dfo": {
+  "FLA": {
+   "ok": true,
+   "src": "Rob Darragh",
+   "at": "2027-01-01T18:43:39.072Z",
+   "matched": true,
+   "bad": []
+  },
+  "MTL": {
+   "ok": true,
+   "src": "Last Game (2026-12-31)",
+   "at": "2027-01-01T15:34:06.587Z",
+   "matched": false,
+   "bad": []
+  }
+ },
  "todo": []
 }
