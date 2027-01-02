@@ -8963,7 +8963,7 @@
    "home": "PIT",
    "away": "MIN",
    "start": "2027-01-01T23:00:00Z",
-   "state": "LIVE",
+   "state": "CRIT",
    "at": "2027-01-02T07:31:44+09:00",
    "r": {
     "home": {
