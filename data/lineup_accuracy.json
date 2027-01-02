@@ -1,17 +1,17 @@
 {
  "prev": {
-  "n": 344,
-  "sum": 5759,
-  "mean_overlap": 16.741
+  "n": 354,
+  "sum": 5927,
+  "mean_overlap": 16.743
  },
  "dfo": {
-  "n": 192,
-  "sum": 3424,
-  "mean_overlap": 17.833
+  "n": 195,
+  "sum": 3476,
+  "mean_overlap": 17.826
  },
  "nhl": {
-  "n": 336,
-  "sum": 6041,
-  "mean_overlap": 17.979
+  "n": 346,
+  "sum": 6220,
+  "mean_overlap": 17.977
  }
 }
